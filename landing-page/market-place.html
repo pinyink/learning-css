@@ -1,0 +1,2158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devnest — Premium Digital Products for Developers & Businesses</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fafafa;
+  --bg-alt:#ffffff;
+  --bg-dark:#0a0e1a;
+  --fg:#0a0e1a;
+  --fg-soft:#2a3142;
+  --muted:#5a6478;
+  --border:#e9e9ec;
+  --border-dark:#1f2433;
+  --accent:#ff6b35;
+  --accent-hover:#e85618;
+  --accent-soft:#fff3ec;
+  --accent-glow:rgba(255,107,53,.35);
+  --success:#16a34a;
+  --warning:#f59e0b;
+  --card:#ffffff;
+  --shadow-sm:0 1px 2px rgba(10,14,26,.04), 0 1px 3px rgba(10,14,26,.06);
+  --shadow:0 4px 24px rgba(10,14,26,.06), 0 1px 2px rgba(10,14,26,.04);
+  --shadow-lg:0 24px 60px rgba(10,14,26,.10), 0 8px 24px rgba(10,14,26,.06);
+  --shadow-xl:0 40px 80px rgba(10,14,26,.14);
+  --radius-sm:10px;
+  --radius:16px;
+  --radius-lg:24px;
+  --radius-xl:32px;
+}
+
+*{scroll-behavior:smooth;}
+body{
+  font-family:'Manrope',sans-serif;
+  background:var(--bg);
+  color:var(--fg);
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4,h5,h6,.display-font{font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:-.02em;color:var(--fg);}
+.mono{font-family:'JetBrains Mono',monospace;}
+
+/* ============ NAVBAR ============ */
+.navbar-custom{
+  background:rgba(250,250,250,.85);
+  backdrop-filter:saturate(180%) blur(20px);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:1px solid rgba(233,233,236,.7);
+  padding:.85rem 0;
+  transition:all .3s ease;
+  z-index:1030;
+}
+.navbar-custom.scrolled{
+  background:rgba(255,255,255,.95);
+  box-shadow:0 1px 0 rgba(10,14,26,.04), 0 8px 24px rgba(10,14,26,.04);
+}
+.brand-logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-family:'Plus Jakarta Sans',sans-serif;
+  font-weight:800;font-size:1.35rem;color:var(--fg);
+  text-decoration:none;letter-spacing:-.03em;
+}
+.brand-mark{
+  width:36px;height:36px;border-radius:10px;
+  background:var(--bg-dark);
+  display:grid;place-items:center;
+  position:relative;overflow:hidden;
+}
+.brand-mark::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(135deg,var(--accent) 0%, #ff8a5b 100%);
+  opacity:.95;
+}
+.brand-mark i{
+  position:relative;color:#fff;font-size:1.1rem;
+}
+.brand-logo span{color:var(--accent);}
+.nav-link-custom{
+  color:var(--fg-soft)!important;
+  font-weight:500;font-size:.93rem;
+  padding:.5rem .9rem!important;
+  border-radius:8px;
+  transition:all .2s ease;
+}
+.nav-link-custom:hover{color:var(--fg)!important;background:rgba(10,14,26,.04);}
+.btn-custom{
+  font-family:'Plus Jakarta Sans',sans-serif;
+  font-weight:600;font-size:.92rem;
+  padding:.65rem 1.25rem;border-radius:10px;
+  transition:all .25s cubic-bezier(.4,0,.2,1);
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  border:none;cursor:pointer;
+  white-space:nowrap;
+}
+.btn-primary-custom{
+  background:var(--accent);color:#fff;
+  box-shadow:0 1px 2px rgba(255,107,53,.3), 0 4px 12px rgba(255,107,53,.25);
+}
+.btn-primary-custom:hover{
+  background:var(--accent-hover);color:#fff;
+  transform:translateY(-1px);
+  box-shadow:0 4px 8px rgba(255,107,53,.3), 0 8px 24px rgba(255,107,53,.35);
+}
+.btn-outline-custom{
+  background:transparent;color:var(--fg);
+  border:1.5px solid var(--border);
+}
+.btn-outline-custom:hover{
+  background:var(--bg-dark);color:#fff;border-color:var(--bg-dark);
+  transform:translateY(-1px);
+}
+.btn-ghost{
+  background:transparent;color:var(--fg-soft);
+  padding:.5rem .8rem;
+}
+.btn-ghost:hover{color:var(--fg);background:rgba(10,14,26,.04);}
+.btn-lg-custom{padding:.85rem 1.6rem;font-size:1rem;border-radius:12px;}
+
+/* ============ HERO ============ */
+.hero{
+  padding:5rem 0 6rem;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;
+  top:-200px;right:-200px;width:700px;height:700px;
+  background:radial-gradient(circle, rgba(255,107,53,.08) 0%, transparent 70%);
+  pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;
+  bottom:-300px;left:-200px;width:600px;height:600px;
+  background:radial-gradient(circle, rgba(10,14,26,.04) 0%, transparent 70%);
+  pointer-events:none;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.4rem .85rem;border-radius:100px;
+  background:#fff;border:1px solid var(--border);
+  font-size:.82rem;font-weight:600;color:var(--fg-soft);
+  box-shadow:var(--shadow-sm);
+  margin-bottom:1.5rem;
+}
+.hero-eyebrow .dot{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--success);
+  box-shadow:0 0 0 3px rgba(22,163,74,.18);
+  animation:pulse 2s ease-in-out infinite;
+}
+@keyframes pulse{
+  0%,100%{box-shadow:0 0 0 3px rgba(22,163,74,.18);}
+  50%{box-shadow:0 0 0 6px rgba(22,163,74,.05);}
+}
+.hero h1{
+  font-size:clamp(2.4rem,5.2vw,4.1rem);
+  font-weight:800;line-height:1.05;
+  margin-bottom:1.5rem;
+}
+.hero h1 .accent-text{
+  color:var(--accent);
+  position:relative;display:inline-block;
+}
+.hero h1 .accent-text::after{
+  content:"";position:absolute;
+  left:-2px;right:-2px;bottom:6px;height:14px;
+  background:rgba(255,107,53,.18);
+  z-index:-1;border-radius:4px;
+}
+.hero .lead{
+  font-size:1.15rem;color:var(--muted);
+  max-width:540px;margin-bottom:2rem;line-height:1.65;
+}
+.hero-cta-group{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:2.5rem;}
+.trust-indicator{
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+  padding-top:1.5rem;border-top:1px solid var(--border);
+  max-width:540px;
+}
+.trust-indicator .label{
+  font-size:.82rem;color:var(--muted);font-weight:500;
+}
+.trust-avatars{display:flex;}
+.trust-avatars img{
+  width:32px;height:32px;border-radius:50%;
+  border:2px solid var(--bg);
+  margin-left:-10px;object-fit:cover;
+}
+.trust-avatars img:first-child{margin-left:0;}
+.trust-stars{display:flex;align-items:center;gap:.3rem;}
+.trust-stars i{color:var(--warning);font-size:.85rem;}
+.trust-stars span{font-size:.82rem;color:var(--muted);font-weight:600;}
+
+/* ============ HERO SHOWCASE ============ */
+.hero-showcase{
+  position:relative;padding:1rem 0 2rem;
+}
+.browser-mockup{
+  background:#fff;border-radius:14px;
+  box-shadow:var(--shadow-xl);
+  border:1px solid var(--border);
+  overflow:hidden;
+  position:relative;
+  transform:perspective(1500px) rotateY(-6deg) rotateX(2deg);
+  transition:transform .6s ease;
+}
+.hero-showcase:hover .browser-mockup{
+  transform:perspective(1500px) rotateY(-3deg) rotateX(1deg);
+}
+.browser-bar{
+  display:flex;align-items:center;gap:8px;
+  padding:12px 16px;background:#f6f6f8;
+  border-bottom:1px solid var(--border);
+}
+.browser-dots{display:flex;gap:6px;}
+.browser-dots span{
+  width:11px;height:11px;border-radius:50%;
+}
+.browser-dots span:nth-child(1){background:#ff5f57;}
+.browser-dots span:nth-child(2){background:#ffbd2e;}
+.browser-dots span:nth-child(3){background:#28c840;}
+.browser-url{
+  flex:1;background:#fff;border-radius:6px;
+  padding:5px 12px;font-size:.75rem;color:var(--muted);
+  font-family:'JetBrains Mono',monospace;
+  border:1px solid var(--border);
+  display:flex;align-items:center;gap:6px;
+}
+.browser-url i{font-size:.7rem;color:var(--success);}
+.browser-content{
+  background:linear-gradient(180deg,#fafbfc 0%,#f3f4f6 100%);
+  padding:0;
+}
+.dash-header{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 18px;background:#fff;border-bottom:1px solid var(--border);
+}
+.dash-title{font-size:.85rem;font-weight:700;color:var(--fg);}
+.dash-actions{display:flex;gap:6px;align-items:center;}
+.dash-actions .pill{
+  font-size:.7rem;padding:3px 8px;border-radius:6px;
+  background:#f3f4f6;color:var(--muted);font-weight:500;
+}
+.dash-actions .pill.accent{background:var(--accent-soft);color:var(--accent);}
+.dash-body{display:grid;grid-template-columns:140px 1fr;min-height:340px;}
+.dash-sidebar{
+  background:var(--bg-dark);padding:14px 10px;
+  display:flex;flex-direction:column;gap:4px;
+}
+.dash-sidebar .item{
+  display:flex;align-items:center;gap:8px;
+  padding:8px 10px;border-radius:8px;
+  font-size:.75rem;color:#9aa3b2;
+}
+.dash-sidebar .item.active{background:rgba(255,255,255,.07);color:#fff;}
+.dash-sidebar .item i{font-size:.85rem;}
+.dash-sidebar .divider{height:1px;background:rgba(255,255,255,.07);margin:8px 0;}
+.dash-main{padding:16px;display:flex;flex-direction:column;gap:12px;}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+.stat-card{
+  background:#fff;border:1px solid var(--border);
+  border-radius:10px;padding:10px 12px;
+}
+.stat-card .lbl{font-size:.65rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em;}
+.stat-card .val{font-size:1.05rem;font-weight:800;color:var(--fg);margin-top:2px;font-family:'Plus Jakarta Sans';}
+.stat-card .trend{font-size:.65rem;color:var(--success);font-weight:600;}
+.stat-card .trend.down{color:#dc2626;}
+.chart-card{
+  background:#fff;border:1px solid var(--border);
+  border-radius:10px;padding:12px;flex:1;
+  display:flex;flex-direction:column;
+}
+.chart-card .head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;}
+.chart-card .ttl{font-size:.75rem;font-weight:700;color:var(--fg);}
+.chart-card .tag{font-size:.65rem;color:var(--muted);}
+.chart-bars{
+  flex:1;display:flex;align-items:flex-end;gap:6px;
+  padding-top:8px;
+}
+.chart-bars .bar{
+  flex:1;background:linear-gradient(180deg,var(--accent) 0%,#ff8a5b 100%);
+  border-radius:3px 3px 0 0;min-height:8px;
+  opacity:.85;
+}
+.chart-bars .bar.muted{background:#e9e9ec;}
+
+/* Floating cards */
+.float-card{
+  position:absolute;background:#fff;
+  border:1px solid var(--border);
+  border-radius:12px;padding:.75rem .9rem;
+  box-shadow:var(--shadow-lg);
+  display:flex;align-items:center;gap:.65rem;
+  font-size:.78rem;font-weight:600;color:var(--fg);
+  z-index:3;
+}
+.float-card .icon-box{
+  width:32px;height:32px;border-radius:8px;
+  display:grid;place-items:center;
+  font-size:.9rem;color:#fff;
+}
+.float-card-1{top:-12px;right:-20px;animation:floatA 5s ease-in-out infinite;}
+.float-card-2{bottom:30px;left:-30px;animation:floatB 6s ease-in-out infinite;}
+.float-card-3{bottom:-18px;right:30px;animation:floatA 7s ease-in-out infinite;}
+@keyframes floatA{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+@keyframes floatB{0%,100%{transform:translateY(0);}50%{transform:translateY(8px);}}
+
+.tech-badges-float{
+  position:absolute;top:30%;left:-40px;
+  display:flex;flex-direction:column;gap:.5rem;z-index:2;
+}
+.tech-chip{
+  background:#fff;border:1px solid var(--border);
+  padding:.35rem .7rem;border-radius:100px;
+  font-size:.7rem;font-weight:700;color:var(--fg);
+  font-family:'JetBrains Mono',monospace;
+  box-shadow:var(--shadow);
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.tech-chip .dot-sm{width:6px;height:6px;border-radius:50%;background:var(--accent);}
+
+/* ============ TRUST BAR ============ */
+.trust-bar{
+  background:var(--bg-dark);
+  padding:2rem 0;
+  color:#fff;
+  position:relative;overflow:hidden;
+}
+.trust-bar::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 20% 50%, rgba(255,107,53,.1) 0%, transparent 50%);
+}
+.trust-bar .container{position:relative;}
+.trust-bar-items{
+  display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem;
+  align-items:center;
+}
+.trust-bar-item{
+  display:flex;align-items:center;gap:.85rem;
+  border-right:1px solid rgba(255,255,255,.08);
+  padding-right:1rem;
+}
+.trust-bar-item:last-child{border-right:none;}
+.trust-bar-item .icon{
+  width:42px;height:42px;border-radius:10px;
+  background:rgba(255,255,255,.06);
+  display:grid;place-items:center;font-size:1.1rem;color:var(--accent);
+  flex-shrink:0;
+}
+.trust-bar-item .txt .num{font-size:1.15rem;font-weight:800;font-family:'Plus Jakarta Sans';}
+.trust-bar-item .txt .lbl{font-size:.78rem;color:#9aa3b2;font-weight:500;}
+
+/* ============ SECTION GENERIC ============ */
+section{padding:5.5rem 0;}
+.section-eyebrow{
+  display:inline-block;
+  font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:.85rem;
+}
+.section-title{
+  font-size:clamp(1.9rem,3.2vw,2.6rem);
+  font-weight:800;line-height:1.15;
+  margin-bottom:1rem;
+}
+.section-subtitle{
+  font-size:1.05rem;color:var(--muted);
+  max-width:600px;margin:0 auto;
+}
+.section-header{text-align:center;margin-bottom:3.5rem;}
+.section-header.text-start{margin-bottom:2.5rem;}
+.section-header.text-start .section-subtitle{margin:0;}
+
+/* ============ CATEGORIES ============ */
+.category-card{
+  background:#fff;border:1px solid var(--border);
+  border-radius:var(--radius);padding:1.5rem;
+  transition:all .3s ease;
+  height:100%;position:relative;overflow:hidden;
+  text-decoration:none;color:inherit;
+  display:flex;flex-direction:column;
+}
+.category-card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:3px;
+  background:var(--accent);
+  transform:scaleX(0);transform-origin:left;
+  transition:transform .35s ease;
+}
+.category-card:hover{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-lg);
+  border-color:transparent;
+}
+.category-card:hover::before{transform:scaleX(1);}
+.category-icon{
+  width:48px;height:48px;border-radius:12px;
+  background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:1.3rem;
+  margin-bottom:1rem;
+  transition:all .3s ease;
+}
+.category-card:hover .category-icon{
+  background:var(--accent);color:#fff;
+  transform:rotate(-5deg) scale(1.05);
+}
+.category-card h4{font-size:1.05rem;font-weight:700;margin-bottom:.4rem;}
+.category-card p{font-size:.85rem;color:var(--muted);margin-bottom:.85rem;flex:1;}
+.category-count{
+  font-size:.75rem;font-weight:600;color:var(--fg-soft);
+  display:flex;align-items:center;justify-content:space-between;
+  padding-top:.85rem;border-top:1px solid var(--border);
+}
+.category-count .arrow{
+  width:24px;height:24px;border-radius:6px;
+  background:var(--bg);display:grid;place-items:center;
+  transition:all .3s ease;
+}
+.category-card:hover .category-count .arrow{background:var(--accent);color:#fff;}
+
+/* ============ PRODUCT CARDS ============ */
+.product-card{
+  background:#fff;border:1px solid var(--border);
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  transition:all .35s cubic-bezier(.4,0,.2,1);
+  height:100%;display:flex;flex-direction:column;
+  position:relative;
+}
+.product-card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow-lg);
+  border-color:transparent;
+}
+.product-image{
+  position:relative;aspect-ratio:16/10;overflow:hidden;
+  background:linear-gradient(135deg,#f3f4f6 0%,#e9e9ec 100%);
+}
+.product-image img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .6s ease;
+}
+.product-card:hover .product-image img{transform:scale(1.04);}
+.product-image::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 60%,rgba(10,14,26,.15) 100%);
+  pointer-events:none;
+}
+.product-cat-badge{
+  position:absolute;top:12px;left:12px;
+  background:rgba(255,255,255,.95);backdrop-filter:blur(8px);
+  color:var(--fg);font-size:.7rem;font-weight:700;
+  padding:.3rem .65rem;border-radius:6px;
+  text-transform:uppercase;letter-spacing:.04em;
+  z-index:2;
+}
+.product-discount-badge{
+  position:absolute;top:12px;right:12px;
+  background:var(--accent);color:#fff;
+  font-size:.7rem;font-weight:700;
+  padding:.3rem .55rem;border-radius:6px;
+  z-index:2;
+}
+.product-body{padding:1.25rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+.product-card h3{font-size:1.05rem;font-weight:700;margin-bottom:.4rem;}
+.product-card .desc{font-size:.85rem;color:var(--muted);margin-bottom:.85rem;line-height:1.55;}
+.product-tech{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.9rem;}
+.tech-badge{
+  font-size:.68rem;font-weight:600;
+  padding:.2rem .55rem;border-radius:5px;
+  background:var(--bg);color:var(--fg-soft);
+  font-family:'JetBrains Mono',monospace;
+  border:1px solid var(--border);
+}
+.product-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.85rem 0;border-top:1px solid var(--border);
+  margin-top:auto;
+}
+.product-rating{display:flex;align-items:center;gap:.3rem;font-size:.8rem;font-weight:600;}
+.product-rating i{color:var(--warning);font-size:.85rem;}
+.product-rating .sales{color:var(--muted);font-weight:500;margin-left:.2rem;}
+.product-price{display:flex;align-items:baseline;gap:.4rem;}
+.product-price .current{font-size:1.2rem;font-weight:800;color:var(--fg);font-family:'Plus Jakarta Sans';}
+.product-price .original{font-size:.82rem;color:var(--muted);text-decoration:line-through;}
+.product-actions{padding:0 1.35rem 1.25rem;}
+.product-actions .btn{width:100%;}
+.product-actions .btn-outline-custom{padding:.6rem 1rem;font-size:.88rem;}
+
+/* ============ PRODUCT DETAIL HIGHLIGHT ============ */
+.detail-section{background:linear-gradient(180deg,#fff 0%,var(--bg) 100%);}
+.detail-card{
+  background:#fff;border:1px solid var(--border);
+  border-radius:var(--radius-xl);
+  overflow:hidden;
+  box-shadow:var(--shadow-lg);
+}
+.detail-image-wrap{
+  position:relative;background:var(--bg-dark);
+  aspect-ratio:4/3;overflow:hidden;
+}
+.detail-image-wrap img{width:100%;height:100%;object-fit:cover;}
+.detail-image-wrap::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(255,107,53,.15) 0%,transparent 60%);
+  z-index:1;pointer-events:none;
+}
+.detail-image-overlay{
+  position:absolute;bottom:1.25rem;left:1.25rem;right:1.25rem;
+  display:flex;justify-content:space-between;align-items:flex-end;
+  z-index:2;
+}
+.detail-image-overlay .live-pill{
+  background:rgba(255,255,255,.95);backdrop-filter:blur(8px);
+  padding:.45rem .8rem;border-radius:8px;
+  font-size:.75rem;font-weight:600;color:var(--fg);
+  display:flex;align-items:center;gap:.4rem;
+}
+.detail-image-overlay .live-pill .dot{
+  width:6px;height:6px;border-radius:50%;background:var(--success);
+  animation:pulse 2s ease-in-out infinite;
+}
+.detail-image-overlay .stats-pill{
+  background:rgba(10,14,26,.7);backdrop-filter:blur(8px);
+  color:#fff;padding:.45rem .8rem;border-radius:8px;
+  font-size:.75rem;font-weight:600;
+}
+.detail-content{padding:2.5rem;}
+.best-seller-badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:linear-gradient(135deg,var(--accent) 0%,#ff8a5b 100%);
+  color:#fff;font-size:.72rem;font-weight:700;
+  padding:.4rem .85rem;border-radius:100px;
+  letter-spacing:.08em;text-transform:uppercase;
+  margin-bottom:1rem;
+  box-shadow:0 4px 12px rgba(255,107,53,.3);
+}
+.detail-content h2{font-size:1.9rem;font-weight:800;margin-bottom:.85rem;line-height:1.2;}
+.detail-content .detail-desc{color:var(--muted);font-size:1rem;margin-bottom:1.5rem;line-height:1.7;}
+.detail-features{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem 1.5rem;
+  margin-bottom:1.5rem;
+}
+.detail-feature{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:.88rem;color:var(--fg-soft);font-weight:500;
+}
+.detail-feature .check{
+  width:20px;height:20px;border-radius:6px;
+  background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:.7rem;flex-shrink:0;
+}
+.detail-tech{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.5rem;}
+.detail-tech .tech-badge{font-size:.75rem;padding:.3rem .65rem;}
+.detail-meta-row{
+  display:flex;align-items:center;gap:1.5rem;
+  padding:1.25rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+  margin-bottom:1.5rem;
+}
+.detail-rating{display:flex;align-items:center;gap:.5rem;}
+.detail-rating .stars{display:flex;gap:.15rem;}
+.detail-rating .stars i{color:var(--warning);font-size:.95rem;}
+.detail-rating .num{font-weight:700;}
+.detail-rating .count{color:var(--muted);font-size:.85rem;}
+.detail-divider{width:1px;height:24px;background:var(--border);}
+.detail-sales{display:flex;align-items:center;gap:.4rem;font-size:.85rem;color:var(--muted);}
+.detail-sales i{color:var(--accent);}
+.detail-price-row{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+.detail-price{display:flex;align-items:baseline;gap:.5rem;}
+.detail-price .current{font-size:2.2rem;font-weight:800;color:var(--fg);font-family:'Plus Jakarta Sans';line-height:1;}
+.detail-price .original{font-size:1.1rem;color:var(--muted);text-decoration:line-through;}
+.detail-price-off{
+  background:rgba(22,163,74,.1);color:var(--success);
+  font-size:.75rem;font-weight:700;padding:.25rem .55rem;border-radius:6px;
+}
+.detail-cta-row{display:flex;gap:.75rem;flex-wrap:wrap;}
+.detail-cta-row .btn{flex:1;min-width:160px;}
+
+/* ============ WHY CHOOSE US ============ */
+.why-section{background:var(--bg-alt);}
+.feature-card{
+  background:#fff;border:1px solid var(--border);
+  border-radius:var(--radius-lg);padding:2rem 1.75rem;
+  height:100%;transition:all .3s ease;
+  position:relative;overflow:hidden;
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.feature-card .icon-wrap{
+  width:54px;height:54px;border-radius:14px;
+  background:var(--bg);display:grid;place-items:center;
+  font-size:1.5rem;color:var(--accent);
+  margin-bottom:1.25rem;
+  transition:all .3s ease;
+}
+.feature-card:hover .icon-wrap{
+  background:var(--accent);color:#fff;
+  transform:scale(1.05);
+}
+.feature-card h4{font-size:1.15rem;font-weight:700;margin-bottom:.5rem;}
+.feature-card p{color:var(--muted);font-size:.92rem;margin:0;line-height:1.6;}
+
+/* ============ TECH SECTION ============ */
+.tech-section{background:var(--bg-dark);color:#fff;padding:5.5rem 0;position:relative;overflow:hidden;}
+.tech-section::before{
+  content:"";position:absolute;
+  top:50%;left:50%;transform:translate(-50%,-50%);
+  width:900px;height:500px;
+  background:radial-gradient(ellipse,rgba(255,107,53,.08) 0%,transparent 70%);
+  pointer-events:none;
+}
+.tech-section .section-title{color:#fff;}
+.tech-section .section-eyebrow{color:var(--accent);}
+.tech-section .section-subtitle{color:#9aa3b2;}
+.tech-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:3rem;position:relative;
+}
+.tech-item{
+  background:rgba(255,255,255,.03);
+  border:1px solid rgba(255,255,255,.07);
+  border-radius:14px;padding:1.75rem 1rem;
+  text-align:center;transition:all .3s ease;
+}
+.tech-item:hover{
+  background:rgba(255,255,255,.06);
+  border-color:rgba(255,107,53,.3);
+  transform:translateY(-4px);
+}
+.tech-item .tech-icon{
+  width:54px;height:54px;margin:0 auto 1rem;
+  background:rgba(255,255,255,.05);
+  border-radius:12px;display:grid;place-items:center;
+  font-family:'JetBrains Mono',monospace;
+  font-weight:700;font-size:1.05rem;color:#fff;
+}
+.tech-item .tech-name{font-size:.95rem;font-weight:600;color:#fff;}
+.tech-item .tech-desc{font-size:.75rem;color:#9aa3b2;margin-top:.25rem;}
+
+/* ============ HOW IT WORKS ============ */
+.steps-section{background:var(--bg-alt);}
+.step-card{
+  text-align:center;padding:2rem 1.5rem;
+  position:relative;
+}
+.step-number{
+  display:inline-block;
+  font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:2.4rem;font-weight:800;
+  background:linear-gradient(135deg,var(--accent) 0%,#ff8a5b 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  margin-bottom:.85rem;line-height:1;
+}
+.step-card h4{font-size:1.2rem;font-weight:700;margin-bottom:.5rem;}
+.step-card p{color:var(--muted);font-size:.92rem;margin:0;line-height:1.6;}
+.step-line{
+  position:absolute;top:50%;right:-20px;width:40px;height:2px;
+  background:linear-gradient(90deg,var(--border) 0%,transparent 100%);
+  display:none;
+}
+@media(min-width:768px){
+  .step-line{display:block;}
+}
+
+/* ============ TESTIMONIALS ============ */
+.testimonial-card{
+  background:#fff;border:1px solid var(--border);
+  border-radius:var(--radius-lg);padding:2rem;
+  height:100%;transition:all .3s ease;
+  display:flex;flex-direction:column;
+}
+.testimonial-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.testimonial-rating{display:flex;gap:.15rem;margin-bottom:1rem;}
+.testimonial-rating i{color:var(--warning);font-size:.95rem;}
+.testimonial-text{
+  font-size:1rem;color:var(--fg-soft);
+  line-height:1.7;margin-bottom:1.5rem;flex:1;
+  font-weight:500;
+}
+.testimonial-author{display:flex;align-items:center;gap:.85rem;}
+.testimonial-author img{width:46px;height:46px;border-radius:50%;object-fit:cover;}
+.testimonial-author .name{font-weight:700;font-size:.95rem;color:var(--fg);}
+.testimonial-author .role{font-size:.82rem;color:var(--muted);}
+.testimonial-quote-mark{
+  position:absolute;top:1.5rem;right:1.5rem;
+  font-size:3rem;color:var(--accent-soft);
+  font-family:Georgia,serif;line-height:1;
+}
+
+/* ============ PRICING ============ */
+.pricing-section{background:linear-gradient(180deg,var(--bg) 0%,#fff 100%);}
+.pricing-card{
+  background:#fff;border:1.5px solid var(--border);
+  border-radius:var(--radius-xl);padding:2.25rem;
+  height:100%;display:flex;flex-direction:column;
+  transition:all .35s ease;position:relative;
+}
+.pricing-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.pricing-card.featured{
+  border-color:var(--accent);
+  background:linear-gradient(180deg,#fff 0%,var(--accent-soft) 100%);
+  box-shadow:0 24px 60px rgba(255,107,53,.15);
+}
+.pricing-popular{
+  position:absolute;top:-14px;left:50%;transform:translateX(-50%);
+  background:var(--accent);color:#fff;
+  font-size:.72rem;font-weight:700;
+  padding:.35rem 1rem;border-radius:100px;
+  letter-spacing:.08em;text-transform:uppercase;
+  box-shadow:0 4px 12px rgba(255,107,53,.35);
+}
+.pricing-name{font-size:.85rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.5rem;}
+.pricing-card h3{font-size:1.4rem;font-weight:800;margin-bottom:1rem;}
+.pricing-price{display:flex;align-items:baseline;gap:.4rem;margin-bottom:.4rem;}
+.pricing-price .amt{font-size:2.8rem;font-weight:800;color:var(--fg);font-family:'Plus Jakarta Sans';line-height:1;}
+.pricing-price .period{font-size:1rem;color:var(--muted);font-weight:500;}
+.pricing-desc{font-size:.88rem;color:var(--muted);margin-bottom:1.75rem;}
+.pricing-features{list-style:none;padding:0;margin:0 0 1.75rem;}
+.pricing-features li{
+  display:flex;align-items:flex-start;gap:.6rem;
+  padding:.55rem 0;font-size:.9rem;color:var(--fg-soft);
+  border-bottom:1px solid var(--border);
+}
+.pricing-features li:last-child{border-bottom:none;}
+.pricing-features li i{color:var(--accent);font-size:.95rem;margin-top:.15rem;}
+.pricing-features li.disabled{color:var(--muted);opacity:.6;}
+.pricing-features li.disabled i{color:var(--muted);}
+.pricing-card .btn{margin-top:auto;width:100%;}
+
+/* ============ FAQ ============ */
+.faq-section{background:var(--bg-alt);}
+.faq-wrap{max-width:820px;margin:0 auto;}
+.faq-item{
+  background:#fff;border:1px solid var(--border);
+  border-radius:14px;margin-bottom:.85rem;
+  overflow:hidden;transition:all .3s ease;
+}
+.faq-item.active{
+  box-shadow:var(--shadow);
+  border-color:rgba(255,107,53,.3);
+}
+.faq-question{
+  width:100%;background:none;border:none;
+  padding:1.25rem 1.5rem;
+  display:flex;align-items:center;justify-content:space-between;
+  text-align:left;font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:1rem;font-weight:600;color:var(--fg);
+  cursor:pointer;
+}
+.faq-question .arrow-icon{
+  width:28px;height:28px;border-radius:7px;
+  background:var(--bg);color:var(--fg-soft);
+  display:grid;place-items:center;flex-shrink:0;margin-left:1rem;
+  transition:all .3s ease;
+}
+.faq-item.active .faq-question .arrow-icon{
+  background:var(--accent);color:#fff;transform:rotate(180deg);
+}
+.faq-answer{
+  max-height:0;overflow:hidden;
+  transition:max-height .4s ease;
+}
+.faq-answer-inner{
+  padding:0 1.5rem 1.25rem;
+  color:var(--muted);font-size:.92rem;line-height:1.7;
+}
+
+/* ============ FINAL CTA ============ */
+.final-cta{
+  padding:5rem 0;
+  background:var(--bg-dark);color:#fff;
+  position:relative;overflow:hidden;
+}
+.final-cta::before{
+  content:"";position:absolute;
+  top:-100px;right:-100px;width:500px;height:500px;
+  background:radial-gradient(circle,rgba(255,107,53,.18) 0%,transparent 70%);
+}
+.final-cta::after{
+  content:"";position:absolute;
+  bottom:-200px;left:-100px;width:500px;height:500px;
+  background:radial-gradient(circle,rgba(255,107,53,.1) 0%,transparent 70%);
+}
+.final-cta .container{position:relative;}
+.final-cta-content{
+  max-width:680px;margin:0 auto;text-align:center;
+}
+.final-cta h2{
+  font-size:clamp(2rem,4vw,3rem);
+  font-weight:800;color:#fff;
+  margin-bottom:1rem;line-height:1.15;
+}
+.final-cta p{font-size:1.1rem;color:#9aa3b2;margin-bottom:2rem;}
+.final-cta .hero-eyebrow{
+  background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.1);color:#fff;
+}
+
+/* ============ FOOTER ============ */
+.footer{
+  background:#070a12;color:#9aa3b2;
+  padding:4rem 0 2rem;
+}
+.footer-brand{margin-bottom:1.5rem;}
+.footer .brand-logo{color:#fff;}
+.footer-desc{font-size:.9rem;line-height:1.7;margin-bottom:1.5rem;max-width:300px;}
+.footer-social{display:flex;gap:.5rem;}
+.footer-social a{
+  width:36px;height:36px;border-radius:8px;
+  background:rgba(255,255,255,.05);color:#9aa3b2;
+  display:grid;place-items:center;font-size:1rem;
+  transition:all .3s ease;text-decoration:none;
+}
+.footer-social a:hover{background:var(--accent);color:#fff;transform:translateY(-2px);}
+.footer h5{
+  color:#fff;font-size:.85rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.08em;
+  margin-bottom:1.25rem;
+}
+.footer ul{list-style:none;padding:0;margin:0;}
+.footer ul li{margin-bottom:.6rem;}
+.footer ul li a{
+  color:#9aa3b2;text-decoration:none;font-size:.9rem;
+  transition:all .2s ease;
+}
+.footer ul li a:hover{color:var(--accent);padding-left:4px;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.07);
+  margin-top:3rem;padding-top:2rem;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;
+}
+.footer-bottom p{font-size:.85rem;margin:0;}
+.footer-bottom-links{display:flex;gap:1.5rem;}
+.footer-bottom-links a{font-size:.85rem;}
+
+/* ============ ANIMATIONS ============ */
+.reveal{
+  opacity:0;transform:translateY(20px);
+  transition:opacity .7s ease, transform .7s ease;
+}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+/* ============ RESPONSIVE ============ */
+@media(max-width:991px){
+  .trust-bar-items{grid-template-columns:repeat(2,1fr);gap:1rem;}
+  .trust-bar-item{border-right:none;padding-right:0;}
+  .trust-bar-item:nth-child(odd){border-right:1px solid rgba(255,255,255,.08);}
+  .tech-grid{grid-template-columns:repeat(3,1fr);}
+  .detail-features{grid-template-columns:1fr;}
+  .hero-showcase{margin-top:3rem;}
+  .navbar-collapse{
+    background:#fff;border-radius:14px;padding:1rem;
+    margin-top:.5rem;box-shadow:var(--shadow-lg);
+    border:1px solid var(--border);
+  }
+}
+@media(max-width:767px){
+  body{font-size:15px;}
+  section{padding:4rem 0;}
+  .hero{padding:3rem 0 4rem;}
+  .trust-bar-items{grid-template-columns:1fr;}
+  .trust-bar-item{border-right:none!important;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.08);}
+  .trust-bar-item:last-child{border-bottom:none;}
+  .tech-grid{grid-template-columns:repeat(2,1fr);}
+  .detail-content{padding:1.75rem;}
+  .detail-content h2{font-size:1.5rem;}
+  .browser-mockup{transform:none;}
+  .float-card-1,.float-card-2,.float-card-3,.tech-badges-float{display:none;}
+  .detail-meta-row{flex-wrap:wrap;gap:1rem;}
+  .footer-bottom{flex-direction:column;text-align:center;}
+}
+@media(max-width:480px){
+  .tech-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:2rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-custom">
+  <div class="container">
+    <a class="brand-logo" href="#">
+      <span class="brand-mark"><i class="bi bi-code-slash"></i></span>
+      Dev<span>nest</span>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <i class="bi bi-list fs-4"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#categories">Categories</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#pricing">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#docs">Documentation</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#faq">FAQ</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2">
+        <a href="#" class="btn btn-ghost btn-custom">Login</a>
+        <a href="#products" class="btn btn-primary-custom btn-custom">Browse Products</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="reveal">
+          <span class="hero-eyebrow">
+            <span class="dot"></span>
+            12 new products added this month
+          </span>
+          <h1>Premium Digital Products for <span class="accent-text">Developers</span> &amp; Businesses</h1>
+          <p class="lead">Ready-to-use applications, scripts, templates, and digital tools designed to help you build faster and launch sooner.</p>
+          <div class="hero-cta-group">
+            <a href="#products" class="btn btn-primary-custom btn-lg-custom">
+              Explore Products <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="#categories" class="btn btn-outline-custom btn-lg-custom">
+              <i class="bi bi-grid"></i> View Categories
+            </a>
+          </div>
+          <div class="trust-indicator">
+            <div class="trust-avatars">
+              <img src="https://i.pravatar.cc/64?img=11" alt="User">
+              <img src="https://i.pravatar.cc/64?img=32" alt="User">
+              <img src="https://i.pravatar.cc/64?img=15" alt="User">
+              <img src="https://i.pravatar.cc/64?img=45" alt="User">
+            </div>
+            <div>
+              <div class="trust-stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <span>4.9/5</span>
+              </div>
+              <div class="label" style="margin-top:2px;">Trusted by developers, freelancers, and businesses</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-showcase reveal">
+          <!-- Floating tech badges -->
+          <div class="tech-badges-float">
+            <span class="tech-chip"><span class="dot-sm"></span>PHP</span>
+            <span class="tech-chip"><span class="dot-sm"></span>Laravel</span>
+            <span class="tech-chip"><span class="dot-sm"></span>Symfony</span>
+            <span class="tech-chip"><span class="dot-sm"></span>Bootstrap</span>
+          </div>
+
+          <!-- Browser mockup -->
+          <div class="browser-mockup">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">
+                <i class="bi bi-lock-fill"></i>
+                app.devnest.io/dashboard
+              </div>
+              <div style="width:24px;"></div>
+            </div>
+            <div class="browser-content">
+              <div class="dash-header">
+                <div class="dash-title">Overview Analytics</div>
+                <div class="dash-actions">
+                  <span class="pill">Last 30 days</span>
+                  <span class="pill accent">Live</span>
+                </div>
+              </div>
+              <div class="dash-body">
+                <div class="dash-sidebar">
+                  <div class="item active"><i class="bi bi-grid"></i> Dashboard</div>
+                  <div class="item"><i class="bi bi-people"></i> Users</div>
+                  <div class="item"><i class="bi bi-box"></i> Products</div>
+                  <div class="item"><i class="bi bi-receipt"></i> Invoices</div>
+                  <div class="divider"></div>
+                  <div class="item"><i class="bi bi-graph-up"></i> Reports</div>
+                  <div class="item"><i class="bi bi-gear"></i> Settings</div>
+                </div>
+                <div class="dash-main">
+                  <div class="stat-row">
+                    <div class="stat-card">
+                      <div class="lbl">Revenue</div>
+                      <div class="val">$48.2k</div>
+                      <div class="trend">↑ 12.4%</div>
+                    </div>
+                    <div class="stat-card">
+                      <div class="lbl">Orders</div>
+                      <div class="val">1,284</div>
+                      <div class="trend">↑ 8.1%</div>
+                    </div>
+                    <div class="stat-card">
+                      <div class="lbl">Visitors</div>
+                      <div class="val">24.8k</div>
+                      <div class="trend down">↓ 2.3%</div>
+                    </div>
+                  </div>
+                  <div class="chart-card">
+                    <div class="head">
+                      <span class="ttl">Sales Overview</span>
+                      <span class="tag">Updated 2m ago</span>
+                    </div>
+                    <div class="chart-bars">
+                      <div class="bar muted" style="height:30%;"></div>
+                      <div class="bar muted" style="height:50%;"></div>
+                      <div class="bar" style="height:45%;"></div>
+                      <div class="bar muted" style="height:60%;"></div>
+                      <div class="bar" style="height:75%;"></div>
+                      <div class="bar muted" style="height:55%;"></div>
+                      <div class="bar" style="height:85%;"></div>
+                      <div class="bar muted" style="height:65%;"></div>
+                      <div class="bar" style="height:95%;"></div>
+                      <div class="bar" style="height:70%;"></div>
+                      <div class="bar muted" style="height:55%;"></div>
+                      <div class="bar" style="height:80%;"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating cards -->
+          <div class="float-card float-card-1">
+            <div class="icon-box" style="background:linear-gradient(135deg,#ff6b35,#ff8a5b);">
+              <i class="bi bi-lightning-charge"></i>
+            </div>
+            <div>
+              <div style="font-size:.7rem;color:var(--muted);font-weight:500;">Just Released</div>
+              <div>Laravel 11 Ready</div>
+            </div>
+          </div>
+          <div class="float-card float-card-2">
+            <div class="icon-box" style="background:linear-gradient(135deg,#0a0e1a,#2a3142);">
+              <i class="bi bi-shield-check"></i>
+            </div>
+            <div>
+              <div style="font-size:.7rem;color:var(--muted);font-weight:500;">Secure License</div>
+              <div>Lifetime Access</div>
+            </div>
+          </div>
+          <div class="float-card float-card-3">
+            <div class="icon-box" style="background:linear-gradient(135deg,#16a34a,#22c55e);">
+              <i class="bi bi-download"></i>
+            </div>
+            <div>
+              <div style="font-size:.7rem;color:var(--muted);font-weight:500;">Downloaded</div>
+              <div>24,500+ times</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST BAR ============ -->
+<section class="trust-bar py-5">
+  <div class="container">
+    <div class="trust-bar-items">
+      <div class="trust-bar-item">
+        <div class="icon"><i class="bi bi-box-seam"></i></div>
+        <div class="txt">
+          <div class="num">100+</div>
+          <div class="lbl">Digital Products</div>
+        </div>
+      </div>
+      <div class="trust-bar-item">
+        <div class="icon"><i class="bi bi-infinity"></i></div>
+        <div class="txt">
+          <div class="num">Lifetime</div>
+          <div class="lbl">Access Included</div>
+        </div>
+      </div>
+      <div class="trust-bar-item">
+        <div class="icon"><i class="bi bi-arrow-repeat"></i></div>
+        <div class="txt">
+          <div class="num">Regular</div>
+          <div class="lbl">Free Updates</div>
+        </div>
+      </div>
+      <div class="trust-bar-item">
+        <div class="icon"><i class="bi bi-code-square"></i></div>
+        <div class="txt">
+          <div class="num">Developer</div>
+          <div class="lbl">Friendly Code</div>
+        </div>
+      </div>
+      <div class="trust-bar-item">
+        <div class="icon"><i class="bi bi-lock"></i></div>
+        <div class="txt">
+          <div class="num">Secure</div>
+          <div class="lbl">Checkout Process</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="categories" id="categories">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Categories</span>
+      <h2 class="section-title">Everything You Need to Build Faster</h2>
+      <p class="section-subtitle">Explore curated categories of premium digital products built with modern technologies and best practices.</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="bi bi-window-stack"></i></div>
+          <h4>Web Applications</h4>
+          <p>Full-featured ready-to-deploy web apps.</p>
+          <div class="category-count">
+            <span>24 Products</span>
+            <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="bi bi-cloud-arrow-up"></i></div>
+          <h4>SaaS</h4>
+          <p>Multi-tenant SaaS starter kits and tools.</p>
+          <div class="category-count">
+            <span>18 Products</span>
+            <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="bi bi-layers"></i></div>
+          <h4>Laravel</h4>
+          <p>Apps and packages built on Laravel 10/11.</p>
+          <div class="category-count">
+            <span>32 Products</span>
+            <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="bi bi-hexagon"></i></div>
+          <h4>Symfony</h4>
+          <p>Enterprise-grade Symfony applications.</p>
+          <div class="category-count">
+            <span>14 Products</span>
+            <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="bi bi-file-earmark-code"></i></div>
+          <h4>PHP Scripts</h4>
+          <p>Standalone PHP scripts for any project.</p>
+          <div class="category-count">
+            <span>26 Products</span>
+            <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="bi bi-speedometer2"></i></div>
+          <h4>Admin Templates</h4>
+          <p>Dashboard UI kits with components.</p>
+          <div class="category-count">
+            <span>21 Products</span>
+            <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="bi bi-wordpress"></i></div>
+          <h4>WordPress</h4>
+          <p>Plugins and themes for WordPress sites.</p>
+          <div class="category-count">
+            <span>19 Products</span>
+            <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="bi bi-tools"></i></div>
+          <h4>Developer Tools</h4>
+          <p>CLI tools, builders, and generators.</p>
+          <div class="category-count">
+            <span>15 Products</span>
+            <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="bi bi-grid-3x3"></i></div>
+          <h4>UI Kits</h4>
+          <p>Reusable components and design systems.</p>
+          <div class="category-count">
+            <span>17 Products</span>
+            <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 reveal">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="bi bi-briefcase"></i></div>
+          <h4>Business Software</h4>
+          <p>CRM, ERP, HRMS and inventory systems.</p>
+          <div class="category-count">
+            <span>12 Products</span>
+            <span class="arrow"><i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED PRODUCTS ============ -->
+<section class="featured-products" id="products" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Featured Products</span>
+      <h2 class="section-title">Hand-Picked Premium Products</h2>
+      <p class="section-subtitle">Discover our most popular and top-rated digital products loved by thousands of developers worldwide.</p>
+    </div>
+    <div class="row g-4">
+      
+      <!-- Product 1 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="product-card">
+          <div class="product-image">
+            <span class="product-cat-badge">Laravel</span>
+            <span class="product-discount-badge">-25%</span>
+            <img src="https://picsum.photos/seed/laravel-dashboard/600/375.jpg" alt="Laravel Admin Dashboard">
+          </div>
+          <div class="product-body">
+            <h3>Laravel Admin Dashboard</h3>
+            <p class="desc">Complete admin panel with authentication, RBAC, and 50+ pre-built CRUD modules.</p>
+            <div class="product-tech">
+              <span class="tech-badge">Laravel 11</span>
+              <span class="tech-badge">Vue 3</span>
+              <span class="tech-badge">MySQL</span>
+            </div>
+            <div class="product-meta">
+              <div class="product-rating">
+                <i class="bi bi-star-fill"></i>
+                <span>4.9</span>
+                <span class="sales">(1,284 sales)</span>
+              </div>
+              <div class="product-price">
+                <span class="current">$49</span>
+                <span class="original">$65</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-actions">
+            <a href="#" class="btn btn-outline-custom">
+              View Details <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="product-card">
+          <div class="product-image">
+            <span class="product-cat-badge">Symfony</span>
+            <img src="https://picsum.photos/seed/symfony-business/600/375.jpg" alt="Symfony Business Management">
+          </div>
+          <div class="product-body">
+            <h3>Symfony Business Management</h3>
+            <p class="desc">All-in-one ERP system with invoicing, inventory, HR, and reporting modules.</p>
+            <div class="product-tech">
+              <span class="tech-badge">Symfony 7</span>
+              <span class="tech-badge">Twig</span>
+              <span class="tech-badge">PostgreSQL</span>
+            </div>
+            <div class="product-meta">
+              <div class="product-rating">
+                <i class="bi bi-star-fill"></i>
+                <span>4.8</span>
+                <span class="sales">(842 sales)</span>
+              </div>
+              <div class="product-price">
+                <span class="current">$79</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-actions">
+            <a href="#" class="btn btn-outline-custom">
+              View Details <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="product-card">
+          <div class="product-image">
+            <span class="product-cat-badge">PHP</span>
+            <span class="product-discount-badge">-30%</span>
+            <img src="https://picsum.photos/seed/php-inventory/600/375.jpg" alt="PHP Inventory Management">
+          </div>
+          <div class="product-body">
+            <h3>PHP Inventory Management</h3>
+            <p class="desc">Standalone inventory system with barcode scanning and stock alerts.</p>
+            <div class="product-tech">
+              <span class="tech-badge">PHP 8.3</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">Bootstrap 5</span>
+            </div>
+            <div class="product-meta">
+              <div class="product-rating">
+                <i class="bi bi-star-fill"></i>
+                <span>4.7</span>
+                <span class="sales">(1,540 sales)</span>
+              </div>
+              <div class="product-price">
+                <span class="current">$39</span>
+                <span class="original">$56</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-actions">
+            <a href="#" class="btn btn-outline-custom">
+              View Details <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="product-card">
+          <div class="product-image">
+            <span class="product-cat-badge">SaaS</span>
+            <span class="product-discount-badge">-20%</span>
+            <img src="https://picsum.photos/seed/saas-starter/600/375.jpg" alt="SaaS Starter Kit">
+          </div>
+          <div class="product-body">
+            <h3>SaaS Starter Kit</h3>
+            <p class="desc">Multi-tenant SaaS boilerplate with billing, teams, and Stripe integration.</p>
+            <div class="product-tech">
+              <span class="tech-badge">Laravel</span>
+              <span class="tech-badge">Livewire</span>
+              <span class="tech-badge">Stripe</span>
+            </div>
+            <div class="product-meta">
+              <div class="product-rating">
+                <i class="bi bi-star-fill"></i>
+                <span>5.0</span>
+                <span class="sales">(620 sales)</span>
+              </div>
+              <div class="product-price">
+                <span class="current">$89</span>
+                <span class="original">$112</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-actions">
+            <a href="#" class="btn btn-outline-custom">
+              View Details <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="product-card">
+          <div class="product-image">
+            <span class="product-cat-badge">CRM</span>
+            <img src="https://picsum.photos/seed/modern-crm/600/375.jpg" alt="Modern CRM Application">
+          </div>
+          <div class="product-body">
+            <h3>Modern CRM Application</h3>
+            <p class="desc">Customer relationship manager with pipeline, deals, and email automation.</p>
+            <div class="product-tech">
+              <span class="tech-badge">PHP 8</span>
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">REST API</span>
+            </div>
+            <div class="product-meta">
+              <div class="product-rating">
+                <i class="bi bi-star-fill"></i>
+                <span>4.8</span>
+                <span class="sales">(945 sales)</span>
+              </div>
+              <div class="product-price">
+                <span class="current">$59</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-actions">
+            <a href="#" class="btn btn-outline-custom">
+              View Details <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="product-card">
+          <div class="product-image">
+            <span class="product-cat-badge">Toolkit</span>
+            <span class="product-discount-badge">-15%</span>
+            <img src="https://picsum.photos/seed/dev-toolkit/600/375.jpg" alt="Developer Toolkit">
+          </div>
+          <div class="product-body">
+            <h3>Developer Toolkit</h3>
+            <p class="desc">Collection of 80+ PHP classes, helpers, and CLI commands for faster dev.</p>
+            <div class="product-tech">
+              <span class="tech-badge">PHP 8.3</span>
+              <span class="tech-badge">CLI</span>
+              <span class="tech-badge">Composer</span>
+            </div>
+            <div class="product-meta">
+              <div class="product-rating">
+                <i class="bi bi-star-fill"></i>
+                <span>4.9</span>
+                <span class="sales">(2,104 sales)</span>
+              </div>
+              <div class="product-price">
+                <span class="current">$29</span>
+                <span class="original">$34</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-actions">
+            <a href="#" class="btn btn-outline-custom">
+              View Details <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="text-center mt-5 reveal">
+      <a href="#" class="btn btn-primary-custom btn-lg-custom">
+        View All Products <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCT DETAIL HIGHLIGHT ============ -->
+<section class="detail-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Product Spotlight</span>
+      <h2 class="section-title">Featured Best Seller</h2>
+      <p class="section-subtitle">Our most comprehensive product, trusted by agencies and businesses worldwide.</p>
+    </div>
+
+    <div class="detail-card reveal">
+      <div class="row g-0">
+        <div class="col-lg-7">
+          <div class="detail-image-wrap">
+            <img src="https://picsum.photos/seed/laravel-business-system/900/675.jpg" alt="Laravel Business Management System">
+            <div class="detail-image-overlay">
+              <span class="live-pill">
+                <span class="dot"></span>
+                Live Preview Available
+              </span>
+              <span class="stats-pill">
+                <i class="bi bi-eye"></i> 12,840 views this week
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="detail-content">
+            <span class="best-seller-badge">
+              <i class="bi bi-star-fill"></i> Best Seller
+            </span>
+            <h2>Laravel Business Management System</h2>
+            <p class="detail-desc">A complete business management platform built with Laravel 11. Handle users, roles, invoices, reports, and REST API — all from a single, beautifully designed admin panel.</p>
+            
+            <div class="detail-features">
+              <div class="detail-feature">
+                <span class="check"><i class="bi bi-check2"></i></span>
+                User Management
+              </div>
+              <div class="detail-feature">
+                <span class="check"><i class="bi bi-check2"></i></span>
+                Role &amp; Permission
+              </div>
+              <div class="detail-feature">
+                <span class="check"><i class="bi bi-check2"></i></span>
+                Dashboard
+              </div>
+              <div class="detail-feature">
+                <span class="check"><i class="bi bi-check2"></i></span>
+                Reports
+              </div>
+              <div class="detail-feature">
+                <span class="check"><i class="bi bi-check2"></i></span>
+                Invoice Management
+              </div>
+              <div class="detail-feature">
+                <span class="check"><i class="bi bi-check2"></i></span>
+                REST API
+              </div>
+              <div class="detail-feature">
+                <span class="check"><i class="bi bi-check2"></i></span>
+                Responsive UI
+              </div>
+              <div class="detail-feature">
+                <span class="check"><i class="bi bi-check2"></i></span>
+                Documentation
+              </div>
+            </div>
+
+            <div class="detail-tech">
+              <span class="tech-badge">Laravel 11</span>
+              <span class="tech-badge">PHP 8.3</span>
+              <span class="tech-badge">MySQL 8</span>
+              <span class="tech-badge">Bootstrap 5</span>
+              <span class="tech-badge">REST API</span>
+            </div>
+
+            <div class="detail-meta-row">
+              <div class="detail-rating">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>
+                <div>
+                  <span class="num">4.9</span>
+                  <span class="count">(2,840 reviews)</span>
+                </div>
+              </div>
+              <div class="detail-divider"></div>
+              <div class="detail-sales">
+                <i class="bi bi-bag-check"></i>
+                4,200+ sales
+              </div>
+            </div>
+
+            <div class="detail-price-row">
+              <div class="detail-price">
+                <span class="current">$89</span>
+                <span class="original">$129</span>
+              </div>
+              <span class="detail-price-off">SAVE 31%</span>
+            </div>
+
+            <div class="detail-cta-row">
+              <a href="#" class="btn btn-primary-custom btn-lg-custom">
+                <i class="bi bi-bag"></i> Buy Now
+              </a>
+              <a href="#" class="btn btn-outline-custom btn-lg-custom">
+                <i class="bi bi-display"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="why-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Why Devnest</span>
+      <h2 class="section-title">Built for Serious Developers</h2>
+      <p class="section-subtitle">Every product is crafted with care, performance, and long-term maintainability in mind.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="feature-card">
+          <div class="icon-wrap"><i class="bi bi-credit-card-2-front"></i></div>
+          <h4>One-Time Purchase</h4>
+          <p>Pay once and get lifetime access. No subscriptions, no recurring fees, no hidden costs.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="feature-card">
+          <div class="icon-wrap"><i class="bi bi-file-earmark-code"></i></div>
+          <h4>Clean Source Code</h4>
+          <p>Well-structured, properly commented, and easy to customize code following industry standards.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="feature-card">
+          <div class="icon-wrap"><i class="bi bi-arrow-clockwise"></i></div>
+          <h4>Regular Updates</h4>
+          <p>Receive continuous improvements, security patches, and compatibility updates free of charge.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="feature-card">
+          <div class="icon-wrap"><i class="bi bi-terminal"></i></div>
+          <h4>Developer Friendly</h4>
+          <p>Built with modern technologies and best practices to make customization effortless.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECHNOLOGY SECTION ============ -->
+<section class="tech-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Tech Stack</span>
+      <h2 class="section-title">Built With Technologies You Already Know</h2>
+      <p class="section-subtitle">Our products use the most popular and battle-tested technologies, so you can jump right in.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-item reveal">
+        <div class="tech-icon">PHP</div>
+        <div class="tech-name">PHP 8.3</div>
+        <div class="tech-desc">Server-side language</div>
+      </div>
+      <div class="tech-item reveal">
+        <div class="tech-icon">L</div>
+        <div class="tech-name">Laravel 11</div>
+        <div class="tech-desc">PHP framework</div>
+      </div>
+      <div class="tech-item reveal">
+        <div class="tech-icon">S</div>
+        <div class="tech-name">Symfony 7</div>
+        <div class="tech-desc">PHP framework</div>
+      </div>
+      <div class="tech-item reveal">
+        <div class="tech-icon">B</div>
+        <div class="tech-name">Bootstrap 5</div>
+        <div class="tech-desc">CSS framework</div>
+      </div>
+      <div class="tech-item reveal">
+        <div class="tech-icon">JS</div>
+        <div class="tech-name">JavaScript</div>
+        <div class="tech-desc">Frontend scripting</div>
+      </div>
+      <div class="tech-item reveal">
+        <div class="tech-icon">SQL</div>
+        <div class="tech-name">MySQL</div>
+        <div class="tech-desc">Database engine</div>
+      </div>
+      <div class="tech-item reveal">
+        <div class="tech-icon">W</div>
+        <div class="tech-name">WordPress</div>
+        <div class="tech-desc">CMS platform</div>
+      </div>
+      <div class="tech-item reveal">
+        <div class="tech-icon">API</div>
+        <div class="tech-name">REST API</div>
+        <div class="tech-desc">API architecture</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="steps-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">How It Works</span>
+      <h2 class="section-title">Start in 3 Simple Steps</h2>
+      <p class="section-subtitle">From browsing to building — get up and running with your new product in minutes.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="step-card">
+          <div class="step-line"></div>
+          <div class="step-number">01</div>
+          <h4>Choose a Product</h4>
+          <p>Browse our catalog and find the product that fits your needs. Filter by category, technology, or use case.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="step-card">
+          <div class="step-line"></div>
+          <div class="step-number">02</div>
+          <h4>Purchase</h4>
+          <p>Complete a secure checkout with Stripe or PayPal. Choose the license that matches your project scope.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <h4>Download &amp; Build</h4>
+          <p>Download the source code instantly and start customizing. Full documentation is included with every product.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Testimonials</span>
+      <h2 class="section-title">Loved by Thousands of Developers</h2>
+      <p class="section-subtitle">Real feedback from real customers who use our products to build amazing things.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="testimonial-card" style="position:relative;">
+          <span class="testimonial-quote-mark">"</span>
+          <div class="testimonial-rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text">This saved me weeks of development time. The code structure was clean, well-documented, and easy to customize. Worth every penny.</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/100?img=12" alt="David Chen">
+            <div>
+              <div class="name">David Chen</div>
+              <div class="role">Full-Stack Developer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="testimonial-card" style="position:relative;">
+          <span class="testimonial-quote-mark">"</span>
+          <div class="testimonial-rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text">I've used Devnest for three client projects already. The quality is consistently high and the support team responds quickly. Highly recommended for agencies.</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/100?img=44" alt="Sarah Mitchell">
+            <div>
+              <div class="name">Sarah Mitchell</div>
+              <div class="role">Agency Founder</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="testimonial-card" style="position:relative;">
+          <span class="testimonial-quote-mark">"</span>
+          <div class="testimonial-rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text">As a non-technical founder, I was nervous about buying source code. But the documentation walked me through everything. We launched in 4 days.</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/100?img=33" alt="Marcus Johnson">
+            <div>
+              <div class="name">Marcus Johnson</div>
+              <div class="role">Startup Founder</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="pricing-section" id="pricing">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Pricing &amp; Licenses</span>
+      <h2 class="section-title">Simple, Transparent Licensing</h2>
+      <p class="section-subtitle">Choose the license that fits your project. One-time payment, lifetime access, no recurring fees.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="pricing-card">
+          <div class="pricing-name">Personal</div>
+          <h3>Personal License</h3>
+          <div class="pricing-price">
+            <span class="amt">$49</span>
+            <span class="period">/one-time</span>
+          </div>
+          <p class="pricing-desc">Perfect for personal projects and learning.</p>
+          <ul class="pricing-features">
+            <li><i class="bi bi-check2-circle"></i> Full source code access</li>
+            <li><i class="bi bi-check2-circle"></i> Use in 1 personal project</li>
+            <li><i class="bi bi-check2-circle"></i> 6 months of updates</li>
+            <li><i class="bi bi-check2-circle"></i> Email support</li>
+            <li><i class="bi bi-check2-circle"></i> Documentation included</li>
+            <li class="disabled"><i class="bi bi-x-circle"></i> Commercial use</li>
+            <li class="disabled"><i class="bi bi-x-circle"></i> Client projects</li>
+          </ul>
+          <a href="#" class="btn btn-outline-custom btn-lg-custom">Get Started</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="pricing-card featured">
+          <span class="pricing-popular">Most Popular</span>
+          <div class="pricing-name">Commercial</div>
+          <h3>Commercial License</h3>
+          <div class="pricing-price">
+            <span class="amt">$99</span>
+            <span class="period">/one-time</span>
+          </div>
+          <p class="pricing-desc">Best for freelancers and small businesses.</p>
+          <ul class="pricing-features">
+            <li><i class="bi bi-check2-circle"></i> Full source code access</li>
+            <li><i class="bi bi-check2-circle"></i> Use in 5 commercial projects</li>
+            <li><i class="bi bi-check2-circle"></i> 1 year of updates</li>
+            <li><i class="bi bi-check2-circle"></i> Priority email support</li>
+            <li><i class="bi bi-check2-circle"></i> Documentation included</li>
+            <li><i class="bi bi-check2-circle"></i> Client projects allowed</li>
+            <li><i class="bi bi-check2-circle"></i> Free installation guide</li>
+          </ul>
+          <a href="#" class="btn btn-primary-custom btn-lg-custom">Get Commercial</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="pricing-card">
+          <div class="pricing-name">Extended</div>
+          <h3>Extended License</h3>
+          <div class="pricing-price">
+            <span class="amt">$199</span>
+            <span class="period">/one-time</span>
+          </div>
+          <p class="pricing-desc">For agencies and SaaS products.</p>
+          <ul class="pricing-features">
+            <li><i class="bi bi-check2-circle"></i> Full source code access</li>
+            <li><i class="bi bi-check2-circle"></i> Unlimited commercial projects</li>
+            <li><i class="bi bi-check2-circle"></i> Lifetime updates</li>
+            <li><i class="bi bi-check2-circle"></i> Priority support (24h)</li>
+            <li><i class="bi bi-check2-circle"></i> Documentation included</li>
+            <li><i class="bi bi-check2-circle"></i> SaaS / end-product resale</li>
+            <li><i class="bi bi-check2-circle"></i> White-label removal</li>
+          </ul>
+          <a href="#" class="btn btn-outline-custom btn-lg-custom">Get Extended</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">FAQ</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Everything you need to know about our products, licensing, and support.</p>
+    </div>
+    <div class="faq-wrap reveal">
+      
+      <div class="faq-item">
+        <button class="faq-question">
+          What do I get after purchasing?
+          <span class="arrow-icon"><i class="bi bi-chevron-down"></i></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            After completing your purchase, you instantly receive an email with a download link to the full source code, documentation, and license key. You'll also get access to your customer dashboard where you can download future updates, manage your licenses, and contact support if needed.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do I get the source code?
+          <span class="arrow-icon"><i class="bi bi-chevron-down"></i></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes. Every product includes the complete, unobfuscated source code. You can read, modify, and extend it to fit your needs. The code is well-structured, properly commented, and follows industry best practices so customization is straightforward.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Is lifetime access included?
+          <span class="arrow-icon"><i class="bi bi-chevron-down"></i></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Absolutely. Your purchase grants lifetime access to the product, including all future updates within your license's update period. Personal licenses include 6 months of updates, Commercial includes 1 year, and Extended licenses receive lifetime updates.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you provide updates?
+          <span class="arrow-icon"><i class="bi bi-chevron-down"></i></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes. We regularly update all products to ensure compatibility with the latest framework versions, security patches, and new features. Extended license holders get lifetime updates, while other licenses can renew their update period at a 50% discount.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can I customize the product?
+          <span class="arrow-icon"><i class="bi bi-chevron-down"></i></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Of course. All products are designed to be developer-friendly and fully customizable. You get clean, structured source code with documentation that explains the architecture, configuration, and customization points. Modify colors, layout, features, and integrations freely.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can I use the product for client projects?
+          <span class="arrow-icon"><i class="bi bi-chevron-down"></i></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes, but the license tier matters. Personal licenses are for personal use only. Commercial licenses allow up to 5 client projects, while Extended licenses allow unlimited client projects and even end-product resale (SaaS included).
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you provide documentation?
+          <span class="arrow-icon"><i class="bi bi-chevron-down"></i></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Every product ships with comprehensive documentation covering installation, configuration, architecture, customization, and deployment. Most products also include video walkthroughs, code snippets, and an active community forum where you can ask questions.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What payment methods are supported?
+          <span class="arrow-icon"><i class="bi bi-chevron-down"></i></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            We accept all major credit and debit cards through Stripe, PayPal payments, and bank transfers for Enterprise orders. All transactions are encrypted and processed through secure PCI-compliant gateways. We also offer a 14-day money-back guarantee if a product doesn't meet your expectations.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta">
+  <div class="container">
+    <div class="final-cta-content reveal">
+      <span class="hero-eyebrow">
+        <span class="dot"></span>
+        Ready to start building?
+      </span>
+      <h2>Build Faster. Launch Sooner.</h2>
+      <p>Get production-ready digital products and tools without starting everything from scratch. Join thousands of developers who ship faster with Devnest.</p>
+      <div class="hero-cta-group justify-content-center">
+        <a href="#products" class="btn btn-primary-custom btn-lg-custom">
+          Explore Products <i class="bi bi-arrow-right"></i>
+        </a>
+        <a href="#pricing" class="btn btn-outline-custom btn-lg-custom" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);color:#fff;">
+          View Pricing
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand">
+          <a class="brand-logo" href="#">
+            <span class="brand-mark"><i class="bi bi-code-slash"></i></span>
+            Dev<span>nest</span>
+          </a>
+        </div>
+        <p class="footer-desc">Premium digital products for developers and businesses. Build faster, launch sooner, scale with confidence.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="#" aria-label="Discord"><i class="bi bi-discord"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h5>Products</h5>
+        <ul>
+          <li><a href="#">Web Applications</a></li>
+          <li><a href="#">SaaS Templates</a></li>
+          <li><a href="#">Laravel Apps</a></li>
+          <li><a href="#">PHP Scripts</a></li>
+          <li><a href="#">Admin Dashboards</a></li>
+          <li><a href="#">UI Kits</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h5>Categories</h5>
+        <ul>
+          <li><a href="#">Laravel</a></li>
+          <li><a href="#">Symfony</a></li>
+          <li><a href="#">WordPress</a></li>
+          <li><a href="#">Developer Tools</a></li>
+          <li><a href="#">Business Software</a></li>
+          <li><a href="#">Templates</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h5>Resources</h5>
+        <ul>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Tutorials</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Changelog</a></li>
+          <li><a href="#">Roadmap</a></li>
+          <li><a href="#">Community</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">License Info</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Devnest. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookies</a>
+        <a href="#">Licenses</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Navbar scroll effect
+const navbar = document.querySelector('.navbar-custom');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 20) {
+    navbar.classList.add('scrolled');
+  } else {
+    navbar.classList.remove('scrolled');
+  }
+});
+
+// Reveal on scroll
+const revealElements = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+revealElements.forEach(el => observer.observe(el));
+
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item => {
+  const question = item.querySelector('.faq-question');
+  const answer = item.querySelector('.faq-answer');
+  
+  question.addEventListener('click', () => {
+    const isActive = item.classList.contains('active');
+    
+    // Close all
+    document.querySelectorAll('.faq-item').forEach(other => {
+      other.classList.remove('active');
+      other.querySelector('.faq-answer').style.maxHeight = null;
+    });
+    
+    // Open clicked if it was closed
+    if (!isActive) {
+      item.classList.add('active');
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    }
+  });
+});
+
+// Open first FAQ by default
+const firstFaq = document.querySelector('.faq-item');
+if (firstFaq) {
+  firstFaq.classList.add('active');
+  firstFaq.querySelector('.faq-answer').style.maxHeight = firstFaq.querySelector('.faq-answer').scrollHeight + 'px';
+}
+
+// Close mobile menu on link click
+document.querySelectorAll('#navMain .nav-link').forEach(link => {
+  link.addEventListener('click', () => {
+    const navCollapse = document.querySelector('#navMain');
+    if (navCollapse.classList.contains('show')) {
+      new bootstrap.Collapse(navCollapse).hide();
+    }
+  });
+});
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const targetId = this.getAttribute('href');
+    if (targetId === '#' || targetId.length < 2) return;
+    const target = document.querySelector(targetId);
+    if (target) {
+      e.preventDefault();
+      const offset = 80;
+      const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
