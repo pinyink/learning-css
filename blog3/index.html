@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nasional.id - Portal Berita Digital Modern</title>
+    <meta name="description" content="Portal berita digital modern dengan tata letak profesional, warna biru dominan, dan konten informatif">
+    <meta author="Nasional.id">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Custom Styles -->
+    <style>
+      :root {
+        --primary-navy: #123B66;
+        --primary-blue: #1769AA;
+        --accent-blue: #36A9E1;
+        --background: #F3F7FB;
+        --white: #FFFFFF;
+        --heading: #172B4D;
+        --body-text: #475569;
+        --border: #E2E8F0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--background);
+        color: var(--body-text);
+        margin: 0;
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Inter', sans-serif;
+        color: var(--heading);
+        margin-top: 0;
+        font-weight: 700;
+      }
+
+      /* ============ TOP BAR ============ */
+      .top-bar {
+        background: var(--primary-navy);
+        color: var(--white);
+        font-size: 0.875rem;
+        padding: 0.75rem 1rem;
+      }
+
+      .top-bar .social-links a {
+        color: var(--white);
+        margin-left: 0.5rem;
+        transition: color 0.3s;
+      }
+
+      .top-bar .social-links a:hover {
+        color: var(--accent-blue);
+      }
+
+      .top-bar .contact-info span {
+        margin-right: 1.5rem;
+        margin-left: 1.5rem;
+        display: inline-block;
+      }
+
+      /* ============ HEADER & NAVBAR ============ */
+      .navbar-brand {
+        font-weight: 800;
+        color: var(--primary-navy);
+        font-size: 1.75rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .navbar-brand span {
+        color: var(--accent-blue);
+      }
+
+      .nav-link {
+        color: var(--body-text) !important;
+        font-weight: 500;
+        transition: color 0.3s;
+        position: relative;
+      }
+
+      .nav-link:hover,
+      .nav-link.active {
+        color: var(--primary-navy) !important;
+      }
+
+      .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--accent-blue);
+        transition: width 0.3s;
+      }
+
+      .nav-link.active::after {
+        width: 100%;
+      }
+
+      .sticky-nav {
+        position: sticky;
+        top: 0;
+        background: var(--white);
+        z-index: 100;
+        box-shadow: 0 2px 12px rgba(18, 59, 102, 0.1);
+      }
+
+      .mobile-nav-trigger {
+        display: none;
+        font-size: 1.5rem;
+        color: var(--primary-navy);
+        cursor: pointer;
+      }
+
+      .dropdown-menu {
+        border: none;
+        border-radius: 0;
+        box-shadow: 0 8px 24px rgba(18, 59, 102, 0.15);
+        padding: 0.5rem 0;
+      }
+
+      .dropdown-item {
+        padding: 0.75rem 1rem;
+        font-weight: 500;
+        transition: background 0.3s;
+      }
+
+      .dropdown-item:hover {
+        background: rgba(23, 105, 170, 0.1);
+        color: var(--primary-navy);
+      }
+
+      /* ============ HERO SECTION ============ */
+      .hero-section {
+        position: relative;
+        color: var(--white);
+        overflow: hidden;
+      }
+
+      .hero-bg {
+        width: 100%;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+      }
+
+      .hero-bg::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(rgba(18, 59, 102, 0.6), rgba(18, 59, 102, 0.6));
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        padding: 3rem 0;
+      }
+
+      .hero-badge {
+        display: inline-block;
+        background: var(--accent-blue);
+        color: var(--primary-navy);
+        padding: 0.25rem 0.75rem;
+        border-radius: 4px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 1rem;
+      }
+
+      .hero-title {
+        font-size: 3rem;
+        line-height: 1.2;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-desc {
+        font-size: 1.25rem;
+        margin-bottom: 2rem;
+        max-width: 500px;
+      }
+
+      .hero-meta {
+        font-size: 0.875rem;
+        color: rgba(255, 255, 255, 0.7);
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-prev,
+      .hero-next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 40px;
+        height: 40px;
+        background: rgba(255, 255, 255, 0.2);
+        border: none;
+        border-radius: 50%;
+        color: var(--white);
+        font-size: 1.25rem;
+        cursor: pointer;
+        z-index: 10;
+        transition: background 0.3s;
+        opacity: 0;
+      }
+
+      .hero-prev:hover,
+      .hero-next:hover {
+        background: var(--accent-blue);
+      }
+
+      .hero-prev {
+        left: 2rem;
+      }
+
+      .hero-next {
+        right: 2rem;
+      }
+
+      .hero-dots {
+        position: absolute;
+        bottom: 2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 0.5rem;
+        z-index: 10;
+      }
+
+      .hero-dot {
+        width: 10px;
+        height: 10px;
+        background: rgba(255, 255, 255, 0.5);
+        border-radius: 50%;
+        border: none;
+        cursor: pointer;
+        transition: background 0.3s, transform 0.3s;
+      }
+
+      .hero-dot.active,
+      .hero-dot:hover {
+        background: var(--white);
+        transform: scale(1.3);
+      }
+
+      .hero-section:hover .hero-prev,
+      .hero-section:hover .hero-next {
+        opacity: 1;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .breaking-marquee {
+          animation: none;
+          overflow: visible;
+          white-space: nowrap;
+        }
+        .hero-prev,
+        .hero-next {
+          display: none;
+        }
+      }
+
+      /* ============ LATEST BLOG SECTION ============ */
+      .latest-news-section {
+        padding: 5rem 0;
+      }
+
+      .section-header {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .section-subtitle {
+        color: var(--primary-navy);
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 1rem;
+        display: inline-block;
+      }
+
+      .see-all-btn {
+        font-size: 0.875rem;
+        color: var(--primary-navy);
+        border: 1px solid var(--primary-navy);
+        padding: 0.5rem 1.25rem;
+        border-radius: 4px;
+        margin-top: 0.5rem;
+        transition: all 0.3s;
+      }
+
+      .see-all-btn:hover {
+        background: var(--primary-navy);
+        color: var(--white);
+      }
+
+      .latest-articles {
+        gap: 1.5rem;
+      }
+
+      .blog-card {
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        overflow: hidden;
+        transition: transform 0.3s, box-shadow 0.3s;
+        height: 100%;
+      }
+
+      .blog-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 32px rgba(18, 59, 102, 0.15);
+      }
+
+      .blog-card .card-img-top {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        transition: transform 0.3s;
+      }
+
+      .blog-card:hover .card-img-top {
+        transform: scale(1.05);
+      }
+
+      .blog-card .category-tag {
+        display: inline-block;
+        background: rgba(23, 105, 170, 0.1);
+        color: var(--primary-blue);
+        padding: 0.25rem 0.5rem;
+        border-radius: 4px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin: 1rem;
+      }
+
+      .blog-card .card-body {
+        padding: 1rem;
+      }
+
+      .blog-card .card-title {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+        line-height: 1.4;
+        min-height: 2.8rem;
+      }
+
+      .blog-card .card-text {
+        font-size: 0.875rem;
+        color: var(--muted);
+        margin-bottom: 0.75rem;
+        line-height: 1.5;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+
+      .blog-card .card-footer {
+        padding: 0 1rem 1rem;
+        border-top: 1px solid var(--border);
+      }
+
+      .blog-card .author-info {
+        font-size: 0.75rem;
+        color: var(--muted);
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      /* ============ FEATURED / EDITOR'S CHOICE ============ */
+      .featured-section {
+        padding: 5rem 0;
+        background: var(--white);
+      }
+
+      .editor-featured {
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        margin-bottom: 2rem;
+      }
+
+      .editor-featured img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+      }
+
+      .editor-info {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: rgba(18, 59, 102, 0.8);
+        color: var(--white);
+        padding: 1rem;
+      }
+
+      .editor-info .category {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.25rem;
+      }
+
+      .editor-info .title {
+        font-size: 1.5rem;
+        margin-bottom: 0.25rem;
+      }
+
+      .editor-info .author {
+        font-size: 0.875rem;
+      }
+
+      .editor-supporting {
+        background: var(--white);
+        border-radius: 12px;
+        overflow: hidden;
+        margin-bottom: 1.5rem;
+        border: 1px solid var(--border);
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+
+      .editor-supporting:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(18, 59, 102, 0.1);
+      }
+
+      .editor-supporting img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .editor-supporting .body {
+        padding: 1rem;
+      }
+
+      .editor-supporting .category {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.25rem;
+        display: inline-block;
+        background: rgba(23, 105, 170, 0.1);
+        color: var(--primary-blue);
+        padding: 0.1rem 0.5rem;
+        border-radius: 4px;
+      }
+
+      .editor-supporting .title {
+        font-size: 1.1rem;
+        margin-bottom: 0.25rem;
+        line-height: 1.4;
+      }
+
+      .editor-supporting .author {
+        font-size: 0.75rem;
+        color: var(--muted);
+      }
+
+      /* ============ CATEGORY BLOG ============ */
+      .category-section {
+        padding: 5rem 0;
+      }
+
+      .category-nav {
+        display: flex;
+        gap: 0.5rem;
+        justify-content: center;
+        margin-bottom: 2rem;
+        flex-wrap: wrap;
+      }
+
+      .category-btn {
+        font-size: 0.875rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        padding: 0.5rem 1rem;
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--body-text);
+        border-radius: 20px;
+        cursor: pointer;
+        transition: all 0.3s;
+      }
+
+      .category-btn.active,
+      .category-btn:hover {
+        background: var(--primary-navy);
+        border-color: var(--primary-navy);
+        color: var(--white);
+      }
+
+      .category-grid {
+        gap: 1.5rem;
+      }
+
+      .category-card {
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1.5rem;
+        height: 100%;
+        transition: border-color 0.3s, transform 0.3s;
+      }
+
+      .category-card:hover {
+        border-color: var(--primary-blue);
+        transform: translateY(-2px);
+      }
+
+      .category-card .category-icon {
+        width: 40px;
+        height: 40px;
+        background: rgba(23, 105, 170, 0.1);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1rem;
+      }
+
+      .category-card .category-title {
+        font-size: 1.25rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .category-card .category-text {
+        font-size: 0.875rem;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      /* ============ NEWSLETTER SECTION ============ */
+      .newsletter-section {
+        padding: 5rem 0;
+        background: var(--primary-navy);
+        color: var(--white);
+      }
+
+      .newsletter-section .section-title,
+      .newsletter-section .section-subtitle,
+      .newsletter-section p {
+        color: var(--white);
+      }
+
+      .newsletter-section .section-subtitle {
+        color: var(--accent-blue);
+      }
+
+      .newsletter-form {
+        max-width: 500px;
+      }
+
+      .newsletter-form .form-control {
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 30px 0 0 30px;
+        height: 52px;
+        padding: 0 1.25rem;
+        font-size: 1rem;
+        color: var(--white);
+        background: transparent;
+      }
+
+      .newsletter-form .form-control::placeholder {
+        color: rgba(255, 255, 255, 0.5);
+      }
+
+      .newsletter-form .form-control:focus {
+        border-color: var(--accent-blue);
+        box-shadow: none;
+      }
+
+      .newsletter-form .btn {
+        border: 1px solid var(--accent-blue);
+        border-radius: 0 30px 30px 0;
+        height: 52px;
+        padding: 0 1.5rem;
+        background: var(--accent-blue);
+        color: var(--primary-navy);
+        font-weight: 600;
+        font-size: 0.875rem;
+        transition: all 0.3s;
+      }
+
+      .newsletter-form .btn:hover {
+        background: var(--primary-navy);
+        border-color: var(--primary-navy);
+        color: var(--white);
+      }
+
+      /* ============ FOOTER ============ */
+      .footer {
+        background: var(--primary-navy);
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      .footer a {
+        color: rgba(255, 255, 255, 0.7);
+        transition: color 0.3s;
+      }
+
+      .footer a:hover {
+        color: var(--accent-blue);
+      }
+
+      .footer-heading {
+        color: var(--white);
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+      }
+
+      .footer-links nav ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer-links nav ul li {
+        margin-bottom: 0.75rem;
+      }
+
+      .footer-links nav ul li a {
+        font-size: 0.875rem;
+        transition: color 0.3s;
+      }
+
+      .footer-links nav ul li a:hover {
+        color: var(--accent-blue);
+      }
+
+      .footer-contact .contact-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+        margin-bottom: 0.75rem;
+        font-size: 0.875rem;
+      }
+
+      .footer-contact .contact-item i {
+        color: var(--accent-blue);
+        margin-top: 0.1rem;
+        flex-shrink: 0;
+      }
+
+      .footer-bottom {
+        background: var(--primary-navy);
+        padding: 2rem 0;
+      }
+
+      .footer-bottom .copyright {
+        font-size: 0.875rem;
+        color: rgba(255, 255, 255, 0.5);
+      }
+
+      /* ============ LOCATION MAP ============ */
+      .location-map {
+        border-radius: 12px;
+        overflow: hidden;
+        height: 300px;
+        border: 1px solid var(--border);
+      }
+
+      .location-map iframe {
+        width: 100%;
+        height: 100%;
+      }
+
+      /* ============ RESPONSIVE ============ */
+      @media (max-width: 1440px) {
+        .hero-title { font-size: 2.75rem; }
+      }
+
+      @media (max-width: 1024px) {
+        .hero-title { font-size: 2.25rem; }
+        .hero-section { min-height: 400px; }
+        .blog-card { margin-bottom: 1rem; }
+        .latest-articles .row > [class*="col"]:nth-child(3n+1) { clear: left; }
+      }
+
+      @media (max-width: 768px) {
+        .top-bar { text-align: center; }
+        .top-bar .social-links,
+        .top-bar .contact-info {
+          margin-bottom: 0.75rem;
+          order: 2;
+        }
+        .top-bar .social-links a,
+        .top-bar .contact-info span {
+          margin: 0 0.25rem;
+        }
+        .navbar-toggler {
+          padding: 0.5rem;
+        }
+        .hero-title { font-size: 1.75rem; }
+        .hero-section { min-height: 300px; }
+        .hero-prev,
+        .hero-next { display: none; }
+        .hero-dots { bottom: 1rem; }
+        .newsletter-form { margin-top: 1rem; }
+        .footer .row > [class*="col"]:nth-child(4n+1) { clear: left; }
+      }
+
+      @media (max-width: 430px) {
+        .hero-title { font-size: 1.5rem; }
+        .section-title { font-size: 1.5rem; }
+        .blog-card .card-title { font-size: 1rem; }
+        .blog-card .card-text { font-size: 0.75rem; }
+        .footer .col-lg-3 { flex-basis: 100%; max-width: 100%; }
+        .footer .col-lg-3.col-md-6:first-child { order: 1; }
+        .footer .col-lg-3.col-md-6:last-child { order: 2; }
+      }
+
+      /* Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: var(--background);
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: var(--muted);
+        border-radius: 4px;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--primary-navy);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-7">
+            <span class="me-3"><i class="fas fa-calendar-days me-1"></i> Selasa, 9 Desember 2026</span>
+            <span class="me-3"><i class="fas fa-user-tie me-1"></i> Redaksi Nasional.id</span>
+            <span><i class="fas fa-envelope me-1"></i> editor@nationalas.id</span>
+          </div>
+          <div class="col-md-5 text-end">
+            <div class="social-links">
+              <a href="#" class="me-2"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="me-2"><i class="fab fa-twitter-x"></i></a>
+              <a href="#" class="me-2"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="me-2"><i class="fab fa-youtube"></i></a>
+            </div>
+            <span class="ms-3"><i class="fas fa-rss me-1"></i> Subscribe</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="py-3 sticky-nav">
+      <div class="container">
+        <div class="row g-0 align-items-center">
+          <div class="col-3 col-lg-2">
+            <a href="#" class="navbar-brand">
+              <span>Nasional</span>.id
+            </a>
+          </div>
+          <div class="col-6 col-lg-5">
+            <form class="d-flex ms-3" role="search">
+              <input class="form-control me-2" type="search" placeholder="Cari berita..." aria-label="Search">
+              <button class="btn btn-outline-primary" type="submit">Go</button>
+            </form>
+          </div>
+          <div class="col-3 col-lg-2 text-end">
+            <a href="#" class="text-muted small"><i class="fas fa-search me-1"></i> Arsip</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg" style="background: var(--white); box-shadow: 0 2px 12px rgba(18,59,102,0.1);">
+      <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item"><a class="nav-link active" href="#">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Nasional</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Daerah</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Pemerintahan</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Ekonomi</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Teknologi</a></tyle</i></a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Pendidikan</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Kesehatan</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Opini</a></li>
+          </ul>
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="#">Lingkungan</a></li>
+                <li><a class="dropdown-item" href="#">Hukum</a></li>
+                <li><a class="dropdown-item" href="#">Olahraga</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Lainnya</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero-section">
+      <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&h=400&fit=crop');">
+        <div class="hero-content container">
+          <span class="hero-badge">TERBARU</span>
+          <h1 class="hero-title mb-3">Dampak Perubahan Iklim Terasa di Seluruh Indonesia</h1>
+          <p class="hero-desc mb-4">Redaksi Nasional.id - Berdasarkan data BMKG, ekstrem cuaca terjadi 3 kali lipat dalam setahun terakhir. Dampaknya mulai terasa pada sektor pertanian, air, dan kehidupan sehari-hari di banyak wilayah.</p>
+          <div class="hero-meta">
+            <i class="fas fa-user me-2"></i> Budi Santosa
+            <i class="fas fa-clock me-2"></i> 8 menit yang lalu
+          </div>
+          <div class="hero-dots">
+            <button class="hero-dot active" data-index="0" aria-label="Slide 1"></button>
+            <button class="hero-dot" data-index="1" aria-label="Slide 2"></button>
+            <button class="hero-dot" data-index="2" aria-label="Slide 3"></button>
+          </div>
+          <button class="hero-prev" aria-label="Slide sebelumnya">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="hero-next" aria-label="Slide selanjutnya">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LATEST BLOG SECTION ============ -->
+    <section class="latest-news-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-title">Artikel Terbaru</span>
+          <span class="section-subtitle">Terbit terbaru dari redaksi</span>
+        </div>
+        <a href="#" class="see-all-btn">Lihat Semua</a>
+
+        <div class="latest-articles row g-4">
+          <!-- Blog Card 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="blog-card">
+              <img src="https://picsum.photos/seed/artikel1/400/250" class="card-img-top" alt="Berita 1" loading="lazy" decoding="async">
+              <div class="card-body">
+                <span class="category-tag">Nasional</span>
+                <h5 class="card-title">Dampak Perubahan Iklim Terasa di Seluruh Indonesia</h5>
+                <p class="card-text">Redaksi Nasional.id - Berdasarkan data BMKG, ekstrem cuaca terjadi 3 kali lipat dalam setahun terakhir. Dampaknya mulai terasa pada sektor pertanian...</p>
+              </div>
+              <div class="card-footer">
+                <small class="text-muted">
+                  <i class="fas fa-user me-1"></i> Redaksi Nasional.id
+                  <i class="fas fa-clock me-1"></i> 15 menit yang lalu
+                </small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Card 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="blog-card">
+              <img src="https://picsum.photos/seed/artikel2/400/250" class="card-img-top" alt="Berita 2" loading="lazy" decoding="async">
+              <div class="card-body">
+                <span class="category-tag">Ekonomi</span>
+                <h5 class="card-title">Harga Minyak Goreng Turun, Ini Penjelasan Kemenperin</h5>
+                <p class="card-text">Redaksi Nasional.id - Harga minyak goreng di pasar tradisional turun hingga Rp14.000 per liter sesudah Kemenperin melakukan penyesuaian subsidi...</p>
+              </div>
+              <div class="card-footer">
+                <small class="text-muted">
+                  <i class="fas fa-user me-1"></i> Redaksi Ekonomi
+                  <i class="fas fa-clock me-1"></i> 25 menit yang lalu
+                </small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Card 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="blog-card">
+              <img src="https://picsum.photos/seed/artikel3/400/250" class="card-img-top" alt="Berita 3" loading="lazy" decoding="async">
+              <div class="card-body">
+                <span class="category-tag">Teknologi</span>
+                <h5 class="card-title">Rilis Samsung Galaxy S11 dengan Fitur AI Canggih</h5>
+                <p class="card-text">Redaksi Nasional.id - Samsung resmi merilis Galaxy S11 dengan pembaruan signifikan pada kamera yang dilengkapi fitur pengeditan foto berbasis AI...</p>
+              </div>
+              <div class="card-footer">
+                <small class="text-muted">
+                  <i class="fas fa-user me-1"></i> Redaksi Teknologi
+                  <i class="fas fa-clock me-1"></i> 42 menit yang lalu
+                </small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Card 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="blog-card">
+              <img src="https://picsum.photos/seed/artikel4/400/250" class="card-img-top" alt="Berita 4" loading="lazy" decoding="async">
+              <div class="card-body">
+                <span class="category-tag">Kesehatan</span>
+                <h5 class="card-title">5 Makanan yang Wajib Diberikan Anak Anak Sekolah</h5>
+                <p class="card-text">Redaksi Nasional.id - Gizi yang seimbang sangat penting untuk pertumbuhan dan pengembangan anak sekolah usia 6-12 tahun. Berikut adalah daftar makanan...</p>
+              </div>
+              <div class="card-footer">
+                <small class="text-muted">
+                  <i class="fas fa-user me-1"></i> Redaksi Kesehatan
+                  <i class="fas fa-clock me-1"></i> 1 jam yang lalu
+                </small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Card 5 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="blog-card">
+              <img src="https://picsum.photos/seed/artikel5/400/250" class="card-img-top" alt="Berita 5" loading="lazy" decoding="async">
+              <div class="card-body">
+                <span class="category-tag">Pendidikan</span>
+                <h5 class="card-title">Guru dan Kementerian sepakat gaji naik 15%</h5>
+                <p class="card-text">Redaksi Nasional.id - Kementerian Pendidikan dan Kebudayaan sepakat dengan organisasi guru mengenai peningkatan gaji sebesar 15% mulai tahun anggaran depan...</p>
+              </div>
+              <div class="card-footer">
+                <small class="text-muted">
+                  <i class="fas fa-user me-1"></i> Redaksi Pendidikan
+                  <i class="fas fa-clock me-1"></i> 2 jam yang lalu
+                </small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Card 6 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="blog-card">
+              <img src="https://picsum.photos/seed/artikel6/400/250" class="card-img-top" alt="Berita 6" loading="lazy" decoding="async">
+              <div class="card-body">
+                <span class="category-tag">Opini</span>
+                <h5 class="card-title">Mengapa Kita Butuh Sastra untuk Memahami Dunia</h5>
+                <p class="card-text">Redaksi Nasional.id - Sastra bukan sekadar hiburan, tetapi jendela untuk melihat berbagai perspektif manusia, budaya, dan filsafat hidup yang kaya...</p>
+              </div>
+              <div class="card-footer">
+                <small class="text-muted">
+                  <i class="fas fa-user me-1"></i> Redaksi Opini
+                  <i class="fas fa-clock me-1"></i> 3 jam yang lalu
+                </small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED / EDITOR'S CHOICE ============ -->
+    <section class="featured-section">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <h2><i class="fas fa-star me-2"></i>Editor's Pick</h2>
+          <p class="mb-0">Artikel terbaik kami untuk membaca akhir pekan</p>
+        </div>
+
+        <!-- Main Featured -->
+        <div class="row g-4">
+          <!-- Main Featured -->
+          <div class="col-12 col-lg-6">
+            <div class="editor-featured">
+              <img src="https://picsum.photos/seed/featured1/1200/400" alt="Editor's Pick 1" loading="lazy" decoding="async">
+              <div class="editor-info">
+                <span class="category">Teknologi</span>
+                <h3 class="title">Breakthrough AI di Dunia Medis</h3>
+                <p class="author">Oleh Dr. Sarah Williams</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Supporting Articles -->
+          <div class="col-12 col-lg-3">
+            <div class="editor-supporting">
+              <img src="https://picsum.photos/seed/featured2/800/350" alt="Editor's Pick 2" loading="lazy" decoding="async">
+              <div class="body">
+                <span class="category-tag">Ekonomi</span>
+                <h4 class="editor-title mt-3">Start-up Unicorn Baru di Indonesia</h4>
+                <p class="editor-text">Lima start-up Indonesia terpilih daftar Unicorn terbaik dunia oleh Andreessen Horowitz...</p>
+                <div class="author-box">
+                  <img src="https://ui-avatars.com/api/?name=Andika&background=123B66&color=fff&size=20&bold=true" alt="" width="25">
+                  <span>Andika Putra</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-3">
+            <div class="editor-supporting">
+              <img src="https://picsum.photos/seed/featured3/800/350" alt="Editor's Pick 3" loading="lazy" decoding="async">
+              <div class="body">
+                <span class="category-tag">Kesehatan</span>
+                <h4 class="editor-title mt-3">Ragam Gejala Vitamin D Kurang</h4>
+                <p class="editor-text">Kurangnya vitamin D bisa menyebabkan berbagai gejala mulai dari fatigue hingga imunitet menurun pada populasi lanjut usia...</p>
+                <div class="author-box">
+                  <img src="https://ui-avatars.com/api/?name=Dokter&background=123B66&color=fff&size=20&bold=true" alt="" width="25">
+                  <span>Drs. Budi</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATEGORY BLOG ============ -->
+    <section class="category-section">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Category Nav -->
+          <div class="col-12">
+            <div class="category-nav">
+              <button class="category-btn active">Berita</button>
+              <button class="category-btn">Teknologi</button>
+              <button class="category-btn">Pendidikan</button>
+              <button class="category-btn">Kesehatan</button>
+              <button class="category-btn">Ekonomi</button>
+              <button class="category-btn">Opini</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row category-grid g-4">
+          <!-- Nasional -->
+          <div class="col-12 col-md-6">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="fas fa-newspaper"></i>
+              </div>
+              <h4 class="category-title">Nasional</h4>
+              <p class="category-text">Berdasarkan data BMKG, ekstrem cuaca terjadi 3 kali lipat lipat dalam setahun terakhir. Dampaknya merentangkan pada sektor pertanian dan peternakan di berbagai provinsi...</p>
+              <small class="d-block mt-2"><i class="fas fa-clock me-1"></i> 15 menit yang lalu</small>
+            </div>
+          </div>
+
+          <!-- Daerah -->
+          <div class="col-12 col-md-6">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <h4 class="category-title">Daerah</h4>
+              <p class="category-text">Kemenpar akan meluncurkan paket liburan keluarga baru dengan harga promo musim liburan. Paket mencakup resort di Bali, Yogyakarta, dan...</p>
+              <small class="d-block mt-2"><i class="fas fa-clock me-1"></i> 25 menit yang lalu</small>
+            </div>
+          </div>
+
+          <!-- Pemerintahan -->
+          <div class="col-12 col-md-6">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="fas fa-gavel"></i>
+              </div>
+              <h4 class="category-title">Pemerintahan</h4>
+              <p class="category-text">Kabinet baru ini terdiri dari 34 Menteri dan 9 Wakil Menteri dengan latar belakang berbagai bidang mulai dari ekonomi, pertahanan, hingga kesehatan...</p>
+              <small class="d-block mt-2"><i class="fas fa-clock me-1"></i> 42 menit yang lalu</small>
+            </div>
+          </div>
+
+          <!-- Ekonomi -->
+          <div class="col-12 col-md-6">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="fas fa-coins"></i>
+              </div>
+              <h4 class="category-title">Ekonomi</h4>
+              <p class="category-text">Kementerian Perindustrian menjamin stabilisasi harga beras sampai akhir tahun dengan distribusi logistik yang optimal ke seluruh outlet swalayan...</p>
+              <small class="d-block mt-2"><i class="fas fa-clock me-1"></i> 1 jam yang lalu</small>
+            </div>
+          </div>
+
+          <!-- Kesehatan -->
+          <div class="col-12 col-md-6">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="fas fa-stethoscope"></i>
+              </div>
+              <h4 class="category-title">Kesehatan</h4>
+              <p class="category-text">Kurangnya vitamin D bisa menyebabkan berbagai gejala mulai dari fatigue, kelemahan otot hingga penurunan imunitet pada populasi yang terpapar sinar matahari terlalu lama...</p>
+              <small class="d-block mt-2"><i class="fas fa-clock me-1"></i> 1 jam yang lalu</small>
+            </div>
+          </div>
+
+          <!-- Opini -->
+          <div class="col-12 col-md-6">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="fas fa-comment"></i>
+              </div>
+              <h4 class="category-title">Opini</h4>
+              <p class="category-text">Sastra bukan sekadar hiburan melainkan jendela esensial untuk memahami dunia kompleks ini. Melalui karya-karya sastra...</p>
+              <small class="d-block mt-2"><i class="fas fa-clock me-1"></i> 2 jam yang lalu</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4 text-center">
+          <button class="btn btn-outline-primary">Lihat Selengkapnya</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER SECTION ============ -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6 col-12">
+            <div class="mb-4 mb-lg-0">
+              <span class="section-subtitle">Newsletter</span>
+              <h2 class="section-title mb-3">Dapatkan Berita Terbaru ke Email</h2>
+              <p>Masukkan email Anda dan dapatkan berita terpercaya, akurat, dan terupdate setiap hari langsung ke inbox Anda.</p>
+            </div>
+          </div>
+          <div class="col-lg-5 col-12">
+            <form class="newsletter-form">
+              <div class="form-floating">
+                <input type="email" class="form-control" placeholder="masukkan email" required>
+                <label>Alamat email</label>
+              </div>
+              <button class="btn w-100 mt-3" type="submit">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Kolom 1: About -->
+          <div class="col-lg-3 col-md-6">
+            <div class="mb-4">
+              <a href="#" class="navbar-brand" style="color: white; font-weight: 800;">
+                <span>Nasional</span>.id
+              </a>
+              <p class="mt-3" style="font-size: 0.875rem; line-height: 1.6;">Portal berita digital nasional yang menyajikan berita terpercaya, akurat, dan terupdate setiap saat.</p>
+            </div>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter-x"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <!-- Kolom 2: Quick Links -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-heading">Navigasi</h5>
+            <ul class="nav flex-column">
+              <li><a href="#" style="font-size: 0.875rem; color: rgba(255,255,255,0.7);">Beranda</a></li>
+              <li><a href="#" style="font-size: 0.875rem; color: rgba(255,255,255,0.7);">Nasional</a></li>
+              <li><a href="#" style="font-size: 0.875rem; color: rgba(255,255,255,0.7);">Daerah</a></li>
+              <li><a href="#" style="font-size: 0.875rem; color: rgba(255,255,255,0.7);">Pemerintahan</a></li>
+              <li><a href="#" style="font-size: 0.875rem; color: rgba(255,255,255,0.7);">Ekonomi</a></li>
+            </ul>
+          </div>
+
+          <!-- Kolom 3: Contact Information -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-heading">Contact</h5>
+            <div class="footer-contact">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Jl. Merdeka No. 12, Jakarta Pusat 10110</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+62 21 1234 5678</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>editor@nationalas.id</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <span>Senin - Jumat: 08:00 - 17:00 WIB</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom 4: Location Map -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Lokasi Kantor</h5>
+            <div class="location-map">
+              <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=106.79016-6.200289%2C106.84814-6.144426&layer=mapnik&marker=6.17463%2C106.81547" style="border: 0" allowfullscreen></iframe>
+            </div>
+            <div class="mt-3 text-center">
+              <a href="#" class="small" style="color: rgba(255,255,255,0.7);">Lihat peta besar di OpenStreetMap</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bagian bawah footer -->
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <p class="text-center" style="font-size: 0.875rem;">
+                &copy; <span id="current-year">2026</span> Nacional.id - Hak Cipta Dilindungi
+                <br>
+                <a href="#" style="color: rgba(255,255,255,0.5);" title="Privacy Policy">Privacy Policy</a>
+                |
+                <a href="#" style="color: rgba(255,255,255,0.5);" title="Terms of Service">Terms of Service</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script>
+      // Set current year dynamically
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+
+      // Hero slider manual navigation
+      document.addEventListener('DOMContentLoaded', function() {
+        const dots = document.querySelectorAll('.hero-dot');
+        const slides = [
+          'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&h=400&fit=crop',
+          'https://images.unsplash.com/photo-1514525253161-4f11w5d00b0e?w=1200&h=400&fit=crop',
+          'https://images.unsplash.com/photo-1526849295873-81f11e4be0e5?w=1200&h=400&fit=crop'
+        ];
+        let currentSlide = 0;
+
+        function updateSlide(index) {
+          currentSlide = index;
+          document.querySelector('.hero-bg').style.backgroundImage = `url('${slides[index]}')`;
+          dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === index);
+          });
+        }
+
+        dots.forEach(dot => {
+          dot.addEventListener('click', () => {
+            const index = parseInt(dot.getAttribute('data-index'));
+            updateSlide(index);
+          });
+        });
+
+        // Auto play
+        let autoPlay = setInterval(() => {
+          currentSlide = (currentSlide + 1) % slides.length;
+          updateSlide(currentSlide);
+        }, 5000);
+
+        // Pause on hover
+        const heroSection = document.querySelector('.hero-section');
+        if (heroSection) {
+          heroSection.addEventListener('mouseenter', () => {
+            clearInterval(autoPlay);
+          });
+          heroSection.addEventListener('mouseleave', () => {
+            autoPlay = setInterval(() => {
+              currentSlide = (currentSlide + 1) % slides.length;
+              updateSlide(currentSlide);
+            }, 5000);
+          });
+        }
+
+        // Nav arrow click
+        document.querySelectorAll('.hero-prev, .hero-next').forEach(btn => {
+          btn.addEventListener('click', () => {
+            if (btn.classList.contains('hero-prev')) {
+              currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+            } else {
+              currentSlide = (currentSlide + 1) % slides.length;
+            }
+            updateSlide(currentSlide);
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

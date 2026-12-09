@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nasional.id - Portal Berita Digital</title>
+  <meta name="description" content="Nasional.id: kabar terpercaya dari Sabang sampai Merauke. Berita nasional, ekonomi, teknologi, pendidikan, kesehatan, dan opini.">
+  <meta name="theme-color" content="#123B66">
+  <link rel="canonical" href="https://nasional.id/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nasional.id - Portal Berita Digital">
+  <meta property="og:description" content="Kabar terpercaya dari Sabang sampai Merauke.">
+  <meta property="og:image" content="https://picsum.photos/id/188/1200/630">
+  <meta property="og:url" content="https://nasional.id/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Nasional.id">
+  <meta property="og:image:alt" content="Pemandangan kota dari ketinggian">
+  <meta name="twitter:title" content="Nasional.id - Portal Berita Digital">
+  <meta name="twitter:description" content="Kabar terpercaya dari Sabang sampai Merauke.">
+  <meta name="robots" content="index,follow">
+  <link rel="preload" as="image" href="https://picsum.photos/id/188/1600/900">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <style>
+    :root{
+      --ink:#123B66;
+      --blue:#1769AA;
+      --accent:#36A9E1;
+      --bg:#F3F7FB;
+      --white:#FFFFFF;
+      --heading:#172B4D;
+      --body:#475569;
+      --border:#E2E8F0;
+      --muted:#64748B;
+      --r:12px;
+      --pad:clamp(16px,4vw,56px);
+      --step-small:clamp(.8125rem,.79rem + .12vw,.9rem);
+      --step-body:clamp(1.0625rem,1rem + .28vw,1.1875rem);
+      --step-lead:clamp(1.15rem,1.05rem + .5vw,1.5rem);
+      --step-head:clamp(1.9rem,1.2rem + 2.9vw,3.4rem);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;overflow-x:hidden}
+    body{
+      font-family:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+      font-weight:400;
+      background:var(--bg);
+      color:var(--body);
+      margin:0;
+      overflow-x:hidden;
+      -webkit-font-smoothing:antialiased;
+      text-rendering:optimizeLegibility;
+    }
+    h1,h2,h3,h4,h5,h6{color:var(--heading);margin:0;line-height:1.15;font-weight:700}
+    a{color:var(--blue);text-decoration:none}
+    img{max-width:100%;display:block}
+    ::selection{background:var(--accent);color:var(--ink)}
+
+    .display{font-stretch:62%;font-weight:800;letter-spacing:-.02em;line-height:.95;text-transform:uppercase}
+    .wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+
+    .section{padding:clamp(64px,10vw,140px) 0}
+    section[id]{scroll-margin-top:96px}
+    .section-white{background:var(--white)}
+
+    .btn-solid{
+      display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+      background:var(--ink);color:#fff;border:0;border-radius:0;
+      padding:.85rem 1.5rem;font-weight:600;font-size:var(--step-small);
+      cursor:pointer;transition:background .25s,transform .25s,color .25s;
+    }
+    .btn-solid:hover{background:var(--accent);color:var(--ink)}
+    .btn-ghost{
+      display:inline-flex;align-items:center;gap:.5rem;
+      background:transparent;color:var(--ink);border:0;border-bottom:2px solid var(--ink);
+      padding:.5rem 0;font-weight:600;font-size:var(--step-small);cursor:pointer;
+      transition:color .25s,border-color .25s;
+    }
+    .btn-ghost:hover{color:var(--accent);border-color:var(--accent)}
+    .btn-accent{
+      display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+      background:var(--accent);color:#0a1d33;border:0;border-radius:0;
+      padding:.9rem 1.6rem;font-weight:700;font-size:var(--step-small);
+      cursor:pointer;transition:background .25s,color .25s,transform .25s;
+    }
+    .btn-accent:hover{background:#fff;color:var(--ink)}
+    :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    .skip-link{position:absolute;left:-9999px;top:0;z-index:2000;background:var(--ink);color:#fff;
+      padding:.8rem 1.2rem;font-weight:600}
+    .skip-link:focus{left:1rem;top:1rem;color:#fff}
+
+    /* ===== Masthead monument ===== */
+    .masthead{background:var(--ink);color:#fff;position:relative;overflow:hidden;
+      padding:clamp(14px,2vw,24px) 0 clamp(18px,2.6vw,32px)}
+    .masthead-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;
+      flex-wrap:wrap;font-size:var(--step-small);color:rgba(255,255,255,.72)}
+    .masthead-top .m-left{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
+    .masthead-top .m-right{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+    .masthead-top a{color:rgba(255,255,255,.86);transition:color .25s}
+    .masthead-top a:hover{color:var(--accent)}
+    .live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#4ade80;
+      margin-right:.45rem}
+
+    .wordmark{font-stretch:62%;font-weight:900;text-transform:uppercase;line-height:.78;
+      letter-spacing:-.035em;margin:clamp(8px,1.4vw,18px) 0 0;overflow:hidden}
+    .wordmark span{display:block;will-change:transform;transform:translateY(115%);
+      transition:transform .95s cubic-bezier(.16,.84,.3,1)}
+    body.ready .wordmark .l1{transform:none}
+    body.ready .wordmark .l2{transform:none;transition-delay:.11s}
+    .wordmark .l1{color:#fff;font-size:clamp(2.6rem,12vw,8.5rem)}
+    .wordmark .l2{color:var(--accent);font-size:clamp(2.6rem,12vw,8.5rem)}
+
+    .masthead-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;
+      flex-wrap:wrap;margin-top:clamp(10px,1.8vw,20px);
+      opacity:0;transform:translateY(14px);transition:opacity .7s .45s,transform .7s .45s}
+    body.ready .masthead-foot{opacity:1;transform:none}
+    .masthead-tag{max-width:46ch;font-size:var(--step-lead);color:rgba(255,255,255,.82);line-height:1.4}
+    .masthead-tag strong{color:#fff;font-weight:600}
+
+    /* ===== Sticky nav ===== */
+    .nav-wrap{position:sticky;top:0;z-index:1030;background:var(--white);
+      transition:box-shadow .3s}
+    .nav-wrap.stuck{box-shadow:0 14px 34px rgba(18,59,102,.12)} /* taste-skill-ignore: sticky bar */
+    .nav-wrap .navbar{padding:.55rem 0}
+    .nav-brand-mini{font-stretch:70%;font-weight:800;font-size:1.3rem;color:var(--ink);
+      letter-spacing:-.02em;text-transform:uppercase}
+    .nav-brand-mini b{color:var(--accent);font-weight:800}
+    .nav-cats .nav-link{color:var(--body);font-weight:500;font-size:var(--step-small);
+      position:relative;padding:.5rem .1rem;margin:0 .55rem}
+    .nav-cats .nav-link::after{content:'';position:absolute;left:0;right:0;bottom:.1rem;
+      height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+    .nav-cats .nav-link:hover,.nav-cats .nav-link.active{color:var(--ink)}
+    .nav-cats .nav-link:hover::after,.nav-cats .nav-link.active::after{transform:scaleX(1)}
+    .nav-search{display:flex;align-items:center;background:var(--bg);border-radius:0;
+      padding:.35rem .5rem;margin-left:auto}
+    .nav-search input{border:0;background:transparent;outline:none;font-family:inherit;
+      font-size:var(--step-small);color:var(--heading);padding:.35rem .45rem;width:150px}
+    .nav-search button{border:0;background:transparent;color:var(--ink);cursor:pointer;padding:.35rem .5rem}
+    .nav-cta{margin-left:1rem}
+    .nav-search-mobile{margin:.9rem 0 .5rem;background:var(--bg);padding:.4rem .55rem}
+    .nav-search-mobile input{width:100%}
+    .nav-sub-mobile{width:100%;margin-top:.6rem}
+    .navbar-toggler{border:0;padding:.4rem .5rem;font-size:1.3rem;color:var(--ink)}
+    .navbar-toggler:focus{box-shadow:none}
+    .dropdown-menu{border:0;border-radius:0;box-shadow:0 22px 44px rgba(18,59,102,.16);padding:.4rem 0} /* taste-skill-ignore: menu overlay */
+    .dropdown-item{padding:.7rem 1.1rem;font-weight:500;font-size:var(--step-small);color:var(--body)}
+    .dropdown-item:hover{background:var(--bg);color:var(--ink)}
+
+    /* ===== Lead slider ===== */
+    .lead{padding-top:clamp(24px,4vw,44px)}
+    .lead-slider{position:relative;border-radius:var(--r);overflow:hidden;touch-action:pan-y;
+      min-height:clamp(380px,58vh,640px);background:#0d2b4b;isolation:isolate}
+    .slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility .8s;
+      display:flex;flex-direction:column;justify-content:flex-end}
+    .slide.active{opacity:1;visibility:visible;z-index:2}
+    .slide-media{position:absolute;inset:0;background-size:cover;background-position:center;
+      transform:scale(1.03)}
+    .slide.active .slide-media{animation:drift 9s ease-out forwards}
+    @keyframes drift{from{transform:scale(1.03)}to{transform:scale(1.11)}}
+    .slide-scrim{position:absolute;inset:0;background:rgba(9,28,50,.28)}
+    .slide-inner{position:relative;z-index:3;width:100%;max-width:100%;
+      padding:clamp(22px,4vw,52px);background:rgba(9,28,50,.68)}
+    .slide-cat{display:inline-flex;align-items:center;gap:.5rem;font-size:var(--step-small);
+      font-weight:700;color:#fff}
+    .slide-cat::before{content:'';width:22px;height:3px;background:var(--accent);display:inline-block}
+    .slide-title{color:#fff;font-stretch:66%;font-weight:800;letter-spacing:-.02em;
+      font-size:clamp(1.7rem,1rem + 2.9vw,3.5rem);line-height:1.02;margin:.7rem 0 .8rem;max-width:18ch}
+    .slide-desc{color:rgba(255,255,255,.86);font-size:var(--step-body);line-height:1.5;
+      max-width:50ch;margin:0 0 1.1rem}
+    .slide-meta{display:flex;align-items:center;gap:.35rem 1.1rem;flex-wrap:wrap;
+      font-size:var(--step-small);color:rgba(255,255,255,.74);margin-bottom:1.3rem}
+    .slide-meta i{color:var(--accent);margin-right:.35rem}
+    .s-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;
+      width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+      background:rgba(255,255,255,.16);color:#fff;font-size:1.05rem;
+      display:flex;align-items:center;justify-content:center;
+      transition:background .25s,color .25s}
+    .s-arrow:hover{background:var(--accent);color:var(--ink)}
+    .s-prev{left:clamp(10px,2vw,22px)}
+    .s-next{right:clamp(10px,2vw,22px)}
+    .s-dots{position:absolute;right:clamp(22px,4vw,52px);bottom:clamp(22px,4vw,52px);z-index:5;
+      display:flex;gap:.55rem}
+    .s-dot{width:9px;height:9px;border-radius:50%;border:0;cursor:pointer;padding:0;
+      background:rgba(255,255,255,.45);transition:background .25s,transform .25s}
+    .s-dot.active{background:var(--accent);transform:scale(1.35)}
+    .s-dot:hover{background:#fff}
+
+    /* ===== Section headers ===== */
+    .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;
+      flex-wrap:wrap;margin-bottom:clamp(24px,3vw,40px)}
+    .sec-title{font-stretch:72%;font-weight:800;font-size:var(--step-head);
+      letter-spacing:-.02em;line-height:1;color:var(--heading)}
+    .sec-sub{color:var(--body);font-size:var(--step-body);margin-top:.7rem;max-width:52ch}
+
+    /* ===== Filter chips ===== */
+    .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:clamp(22px,3vw,34px)}
+    .chip{font-family:inherit;font-size:var(--step-small);font-weight:600;color:var(--body);
+      background:var(--bg);border:0;border-radius:0;
+      padding:.5rem 1rem;cursor:pointer;transition:background .2s,color .2s}
+    .chip:hover{background:#e6eef7;color:var(--ink)}
+    .chip.active{background:var(--ink);color:#fff}
+
+    /* ===== Article card ===== */
+    .card-ed{background:var(--white);border-radius:var(--r);overflow:hidden;height:100%;
+      display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
+    .card-ed:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(18,59,102,.15)} /* taste-skill-ignore: hover-only lift */
+    .card-media{aspect-ratio:16/10;overflow:hidden;background:var(--border)}
+    .card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+    .card-ed:hover .card-media img{transform:scale(1.06)}
+    .card-body{padding:1.15rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+    .card-cat{font-size:var(--step-small);font-weight:700;color:var(--blue);
+      display:inline-flex;align-items:center;gap:.45rem;margin-bottom:.55rem}
+    .card-cat::before{content:'';width:14px;height:3px;background:var(--accent);display:inline-block}
+    .card-title{font-stretch:78%;font-weight:700;font-size:clamp(1.12rem,1rem + .5vw,1.32rem);
+      line-height:1.18;color:var(--heading);margin:0 0 .55rem}
+    .card-title a{color:inherit}
+    .card-ed:hover .card-title a{color:var(--blue)}
+    .card-excerpt{font-size:1rem;line-height:1.55;color:var(--body);margin:0 0 1.1rem}
+    .card-meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;
+      gap:.6rem;font-size:var(--step-small);color:var(--muted)}
+    .card-meta .m-author{display:flex;align-items:center;gap:.4rem}
+    .card-meta i{color:var(--accent)}
+    .empty-state{display:none;text-align:center;padding:3rem 1rem;color:var(--muted)}
+    .empty-state.show{display:block}
+    .empty-state i{font-size:2rem;color:var(--border);margin-bottom:1rem;display:block}
+
+    /* Feature lead card */
+    .card-feature{display:grid;grid-template-columns:1fr}
+    .feature-media{position:relative;overflow:hidden;background:var(--border);aspect-ratio:16/9}
+    .feature-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+    .card-feature:hover .feature-media img{transform:scale(1.05)}
+    .feature-body{padding:clamp(1.3rem,3vw,2.6rem);display:flex;flex-direction:column;justify-content:center}
+    .feature-title{font-stretch:72%;font-weight:800;font-size:clamp(1.55rem,1rem + 2vw,2.5rem);
+      line-height:1.06;letter-spacing:-.02em;color:var(--heading);margin:.55rem 0 .8rem;max-width:22ch}
+    .feature-title a{color:inherit}
+    .card-feature:hover .feature-title a{color:var(--blue)}
+    .feature-body .card-excerpt{font-size:var(--step-body);max-width:52ch;margin-bottom:1rem}
+    .feature-body .card-meta{justify-content:flex-start;gap:1.4rem;margin-top:0;margin-bottom:1.2rem}
+    @media (min-width:992px){
+      .card-feature{grid-template-columns:1.12fr 1fr;align-items:stretch}
+      .feature-media{aspect-ratio:auto;height:100%;min-height:360px}
+    }
+
+    /* ===== Editor's pick ===== */
+    .pick-media{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:1/1;background:var(--border)}
+    .pick-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+    .pick-media:hover img{transform:scale(1.05)}
+    .pick-tag{position:absolute;top:1rem;left:1rem;background:var(--ink);color:#fff;
+      font-size:var(--step-small);font-weight:700;padding:.45rem .8rem}
+    .pick-body{height:100%;display:flex;flex-direction:column;justify-content:center}
+    .pick-title{font-stretch:66%;font-weight:800;font-size:clamp(1.9rem,1.2rem + 2.6vw,3.3rem);
+      line-height:1;letter-spacing:-.02em;color:var(--heading);margin:.8rem 0 1rem;max-width:16ch}
+    .pick-desc{font-size:var(--step-body);line-height:1.55;color:var(--body);max-width:44ch;margin-bottom:1.4rem}
+    .pick-author{display:flex;align-items:center;gap:.7rem;margin-bottom:1.6rem;color:var(--muted);font-size:var(--step-small)}
+    .pick-author img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+    .pick-author b{color:var(--heading);display:block;font-size:var(--step-small)}
+    .pick-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+    .support{display:flex;gap:1.1rem;align-items:center;padding-top:1.3rem;height:100%}
+    .support-media{flex:0 0 42%;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;background:var(--border)}
+    .support-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+    .support:hover .support-media img{transform:scale(1.06)}
+    .support-cat{font-size:var(--step-small);font-weight:700;color:var(--blue);margin-bottom:.35rem}
+    .support-title{font-stretch:80%;font-weight:700;font-size:1.08rem;line-height:1.22;color:var(--heading)}
+    .support-title a{color:inherit}
+    .support:hover .support-title a{color:var(--blue)}
+
+    /* ===== Categories ===== */
+    .cat-item{display:flex;flex-direction:column;justify-content:space-between;gap:1.6rem;
+      height:100%;background:var(--white);border-radius:var(--r);padding:1.5rem;
+      color:var(--heading);transition:background .3s,color .3s,transform .3s}
+    .cat-item:hover{background:var(--ink);color:#fff;transform:translateY(-4px)}
+    .cat-item .ci-top{display:flex;align-items:center;justify-content:space-between}
+    .cat-item .ci-icon{font-size:1.15rem;color:var(--accent);transition:color .3s}
+    .cat-item:hover .ci-icon{color:var(--accent)}
+    .cat-name{font-stretch:74%;font-weight:800;font-size:1.5rem;line-height:1}
+    .cat-item:hover .cat-name{color:#fff}
+    .cat-count{font-size:var(--step-small);color:var(--muted);margin-top:.4rem}
+    .cat-item:hover .cat-count{color:rgba(255,255,255,.7)}
+    .cat-arrow{color:var(--muted);font-size:.9rem;transition:transform .3s,color .3s}
+    .cat-item:hover .cat-arrow{color:#fff;transform:translate(3px,-3px)}
+
+    /* ===== Newsletter / CTA inverted ===== */
+    .cta-invert{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+    .cta-invert .wrap{position:relative;z-index:1}
+    .cta-title{font-stretch:64%;font-weight:900;font-size:clamp(2.3rem,1.2rem + 5vw,4.8rem);
+      line-height:.92;letter-spacing:-.03em;color:#fff;max-width:15ch;margin-bottom:1.2rem}
+    .cta-lead{font-size:var(--step-lead);color:rgba(255,255,255,.8);max-width:50ch;margin-bottom:2rem}
+    .cta-form{display:flex;gap:0;max-width:560px;flex-wrap:wrap}
+    .cta-form input{flex:1 1 240px;min-width:0;border:1px solid rgba(255,255,255,.28);
+      background:rgba(255,255,255,.06);color:#fff;font-family:inherit;font-size:var(--step-body);
+      padding:1rem 1.15rem;border-radius:0;outline:none;transition:border-color .25s}
+    .cta-form input::placeholder{color:rgba(255,255,255,.5)}
+    .cta-form input:focus{border-color:var(--accent)}
+    .cta-form button{flex:0 0 auto}
+    .cta-msg{font-size:var(--step-small);margin-top:.9rem;min-height:1.2rem;font-weight:600}
+    .cta-msg.err{color:#fca5a5}
+    .cta-msg.ok{color:#86efac}
+
+    /* ===== Footer ===== */
+    .site-footer{background:#0d2b4b;color:rgba(255,255,255,.72);position:relative;
+      padding-top:clamp(56px,7vw,96px)}
+    .site-footer a{color:rgba(255,255,255,.72);transition:color .25s}
+    .site-footer a:hover{color:var(--accent)}
+    .f-brand{font-stretch:68%;font-weight:800;font-size:1.7rem;color:#fff;letter-spacing:-.02em;text-transform:uppercase}
+    .f-brand b{color:var(--accent)}
+    .f-desc{font-size:1rem;line-height:1.6;max-width:34ch;margin:1rem 0 1.4rem}
+    .f-social{display:flex;gap:.9rem}
+    .f-social a{width:38px;height:38px;display:flex;align-items:center;justify-content:center;
+      background:rgba(255,255,255,.08);color:#fff;font-size:.95rem;transition:background .25s,color .25s}
+    .f-social a:hover{background:var(--accent);color:var(--ink)}
+    .f-head{color:#fff;font-size:var(--step-small);font-weight:700;letter-spacing:.02em;
+      text-transform:uppercase;margin-bottom:1.2rem}
+    .f-list{list-style:none;padding:0;margin:0}
+    .f-list li{margin-bottom:.7rem;font-size:var(--step-small)}
+    .f-contact .ci{display:flex;gap:.7rem;margin-bottom:.85rem;font-size:var(--step-small);line-height:1.5}
+    .f-contact .ci i{color:var(--accent);margin-top:.15rem;flex:0 0 auto}
+    .f-map{border-radius:var(--r);overflow:hidden;height:clamp(200px,30vw,240px);background:#0a2440}
+    .f-map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.2) contrast(1.02)}
+    .f-directions{display:inline-flex;align-items:center;gap:.4rem;margin-top:.8rem;
+      font-size:var(--step-small);font-weight:600;color:var(--accent)}
+    .f-directions:hover{color:#fff}
+    .footer-mark{font-stretch:60%;font-weight:900;text-transform:uppercase;letter-spacing:-.04em;
+      line-height:.72;color:rgba(255,255,255,.14);white-space:nowrap;overflow:hidden;
+      font-size:clamp(2.6rem,15.2vw,14rem);margin-top:clamp(40px,6vw,80px)}
+    .f-legal{padding:2.4rem 0 2rem;margin-top:clamp(32px,5vw,64px);
+      display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+      font-size:var(--step-small);color:rgba(255,255,255,.5)}
+    .f-legal a{color:rgba(255,255,255,.62)}
+
+    /* ===== Article + document modals ===== */
+    .modal-content{border:0;border-radius:var(--r);overflow:hidden}
+    .modal-header{border:0;background:var(--ink);color:#fff;padding:1.05rem 1.4rem}
+    .modal-title{font-stretch:80%;font-weight:800;font-size:1.15rem;color:#fff}
+    .modal-header .btn-close{filter:invert(1) grayscale(1);opacity:.8}
+    .modal-body{padding:0}
+    .am-img{aspect-ratio:16/9;overflow:hidden;background:var(--border)}
+    .am-img img{width:100%;height:100%;object-fit:cover}
+    .am-body{padding:1.4rem 1.5rem 1.7rem}
+    .am-cat{font-size:var(--step-small);font-weight:700;color:var(--blue);margin-bottom:.5rem;
+      display:inline-flex;align-items:center;gap:.45rem}
+    .am-cat::before{content:'';width:14px;height:3px;background:var(--accent);display:inline-block}
+    .am-title{font-stretch:74%;font-weight:800;font-size:clamp(1.4rem,1rem + 1.4vw,2rem);
+      line-height:1.1;margin:.2rem 0 .8rem}
+    .am-text{font-size:1rem;line-height:1.65;color:var(--body);margin:0 0 1rem}
+    .am-meta{display:flex;gap:1.2rem;flex-wrap:wrap;font-size:var(--step-small);color:var(--muted)}
+    .doc-body{padding:1.4rem 1.5rem 1.8rem;font-size:.98rem;line-height:1.65;color:var(--body)}
+    .doc-body h4{font-size:1.05rem;margin:1.1rem 0 .4rem}
+    .doc-body p{margin:0 0 .8rem}
+    .bookmark-on{color:var(--accent)}
+
+    /* ===== Reveal ===== */
+    .reveal{opacity:0;transform:translateY(26px);transition:opacity .75s ease,transform .75s ease}
+    .reveal.in{opacity:1;transform:none}
+    .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+
+    /* ===== Responsive ===== */
+    @media (max-width:991.98px){
+      .nav-cta{display:none}
+      .masthead-foot{flex-direction:column;align-items:flex-start}
+      .footer-mark{font-size:17.5vw}
+      .nav-cats{width:100%;margin-bottom:.3rem}
+      .nav-cats .nav-item{width:100%}
+      .nav-cats .nav-link{margin:0;padding:.62rem .2rem}
+      .nav-cats .nav-link::after{display:none}
+      .nav-cats .nav-link.active{color:var(--blue)}
+    }
+    @media (max-width:767.98px){
+      .slide-inner{max-width:100%}
+      .s-dots{bottom:clamp(18px,4vw,26px);right:auto;left:clamp(22px,4vw,52px)}
+      .s-arrow{width:40px;height:40px;top:14px;transform:none}
+      .pick-title{max-width:100%}
+      .support{padding-top:1rem}
+      .footer-mark{font-size:20vw}
+    }
+    @media (max-width:430px){
+      .slide{min-height:440px}
+      .slide-title{max-width:100%}
+      .cta-form button{width:100%}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .wordmark span{transform:none !important;transition:none !important}
+      .masthead-foot{opacity:1 !important;transform:none !important;transition:none !important}
+      .slide.active .slide-media{animation:none}
+      .reveal{opacity:1 !important;transform:none !important;transition:none !important}
+      .live-dot{animation:none}
+    }
+  </style>
+  <noscript><style>.wordmark span{transform:none}.masthead-foot{opacity:1;transform:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <!-- Masthead monument -->
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead-top">
+        <div class="m-left">
+          <span><span class="live-dot"></span><span id="live-date">Memuat tanggal…</span></span>
+          <span class="d-none d-md-inline">Edisi Digital</span>
+        </div>
+        <div class="m-right">
+          <a href="#tentang">Tentang</a>
+          <a href="#kontak">Kontak</a>
+          <a href="#newsletter"><i class="fa-solid fa-envelope me-1"></i>Berlangganan</a>
+          <span class="d-flex align-items-center gap-2">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </span>
+        </div>
+      </div>
+
+      <h1 class="wordmark" aria-label="Nasional.id">
+        <span class="l1">Nasional</span>
+        <span class="l2">.id</span>
+      </h1>
+
+      <div class="masthead-foot">
+        <p class="masthead-tag mb-0"><strong>Kabar yang dipercaya</strong>, dari Sabang sampai Merauke, disunting dengan integritas, disajikan tanpa kebisingan.</p>
+        <a href="#terbaru" class="btn-accent">Baca edisi hari ini <i class="fa-solid fa-arrow-down"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky nav -->
+  <nav class="nav-wrap navbar navbar-expand-lg" id="siteNav" aria-label="Navigasi utama">
+    <div class="wrap w-100">
+      <a class="nav-brand-mini d-lg-none" href="#top">Nasional<b>.id</b></a>
+      <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav nav-cats me-auto">
+          <li class="nav-item"><a class="nav-link active" href="#top" aria-current="page">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link nav-filter" href="#terbaru" data-filter="nasional">Nasional</a></li>
+          <li class="nav-item"><a class="nav-link nav-filter" href="#terbaru" data-filter="ekonomi">Ekonomi</a></li>
+          <li class="nav-item"><a class="nav-link nav-filter" href="#terbaru" data-filter="teknologi">Teknologi</a></li>
+          <li class="nav-item"><a class="nav-link nav-filter" href="#terbaru" data-filter="pendidikan">Pendidikan</a></li>
+          <li class="nav-item"><a class="nav-link nav-filter" href="#terbaru" data-filter="kesehatan">Kesehatan</a></li>
+          <li class="nav-item"><a class="nav-link nav-filter" href="#terbaru" data-filter="opini">Opini</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Lainnya</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#kategori">Daerah</a></li>
+              <li><a class="dropdown-item" href="#kategori">Pemerintahan</a></li>
+              <li><a class="dropdown-item" href="#kategori">Olahraga</a></li>
+              <li><a class="dropdown-item" href="#kategori">Lingkungan</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="nav-search d-none d-xl-flex js-search" id="navSearch" role="search">
+          <input type="search" id="navSearchInput" class="js-search-input" placeholder="Cari berita…" aria-label="Cari berita">
+          <button type="submit" aria-label="Cari"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+        <a href="#newsletter" class="btn-accent nav-cta">Berlangganan</a>
+        <form class="nav-search nav-search-mobile js-search d-lg-none" role="search">
+          <input type="search" class="js-search-input" placeholder="Cari berita…" aria-label="Cari berita">
+          <button type="submit" aria-label="Cari"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+        <a href="#newsletter" class="btn-accent nav-sub-mobile d-lg-none">Berlangganan</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+  <!-- Lead slider -->
+  <section class="lead" aria-label="Berita utama">
+    <div class="wrap">
+      <div class="lead-slider" id="leadSlider" aria-roledescription="carousel" aria-label="Berita utama">
+
+        <article class="slide active" data-index="0" aria-hidden="false">
+          <div class="slide-media" style="background-image:url('https://picsum.photos/id/188/1600/900')"></div>
+          <div class="slide-scrim"></div>
+          <div class="slide-inner">
+            <h2 class="slide-title">Hujan Ekstrem, Kota Pesisir Siaga</h2>
+            <p class="slide-desc">BMKG mencatat curah hujan tiga kali lipat di atas normal. Pemerintah kota menyiapkan jalur evakuasi dan pompa air di titik rawan.</p>
+            <div class="slide-meta">
+              <span class="slide-cat">Nasional</span>
+              <span><i class="fa-regular fa-clock"></i>8 menit lalu</span>
+              <span><i class="fa-regular fa-user"></i>Redaksi Nasional</span>
+            </div>
+            <a href="#terbaru" class="btn-accent">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="slide" data-index="1" aria-hidden="true">
+          <div class="slide-media" style="background-image:url('https://picsum.photos/id/344/1600/900')"></div>
+          <div class="slide-scrim"></div>
+          <div class="slide-inner">
+            <h2 class="slide-title">Pasar Menguat di Awal Pekan</h2>
+            <p class="slide-desc">Indeks saham gabungan menembus level baru, ditopang sektor energi dan perbankan di tengah aliran modal asing yang kembali masuk.</p>
+            <div class="slide-meta">
+              <span class="slide-cat">Ekonomi</span>
+              <span><i class="fa-regular fa-clock"></i>32 menit lalu</span>
+              <span><i class="fa-regular fa-user"></i>Redaksi Ekonomi</span>
+            </div>
+            <a href="#terbaru" class="btn-accent">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="slide" data-index="2" aria-hidden="true">
+          <div class="slide-media" style="background-image:url('https://picsum.photos/id/238/1600/900')"></div>
+          <div class="slide-scrim"></div>
+          <div class="slide-inner">
+            <h2 class="slide-title">Chip Buatan Lokal Menembus Pasar</h2>
+            <p class="slide-desc">Perusahaan rintisan dalam negeri merilis prosesor kecerdasan buatan pertama yang dirancang dan dirakit di Indonesia.</p>
+            <div class="slide-meta">
+              <span class="slide-cat">Teknologi</span>
+              <span><i class="fa-regular fa-clock"></i>1 jam lalu</span>
+              <span><i class="fa-regular fa-user"></i>Redaksi Teknologi</span>
+            </div>
+            <a href="#terbaru" class="btn-accent">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <button class="s-arrow s-prev" type="button" aria-label="Berita sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="s-arrow s-next" type="button" aria-label="Berita selanjutnya"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="s-dots" role="tablist" aria-label="Pilih berita utama">
+          <button class="s-dot active" type="button" role="tab" data-goto="0" aria-label="Berita 1" aria-selected="true"></button>
+          <button class="s-dot" type="button" role="tab" data-goto="1" aria-label="Berita 2" aria-selected="false"></button>
+          <button class="s-dot" type="button" role="tab" data-goto="2" aria-label="Berita 3" aria-selected="false"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest articles -->
+  <section class="section" id="terbaru">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <h2 class="sec-title">Artikel Terbaru</h2>
+          <p class="sec-sub">Laporan pilihan redaksi, diperbarui sepanjang hari dari seluruh penjuru negeri.</p>
+        </div>
+        <a href="#terbaru" class="btn-ghost">Lihat semua <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="chips reveal d1" role="group" aria-label="Saring artikel menurut rubrik">
+        <button class="chip active" data-filter="all" aria-pressed="true">Semua</button>
+        <button class="chip" data-filter="nasional" aria-pressed="false">Nasional</button>
+        <button class="chip" data-filter="ekonomi" aria-pressed="false">Ekonomi</button>
+        <button class="chip" data-filter="teknologi" aria-pressed="false">Teknologi</button>
+        <button class="chip" data-filter="kesehatan" aria-pressed="false">Kesehatan</button>
+        <button class="chip" data-filter="pendidikan" aria-pressed="false">Pendidikan</button>
+        <button class="chip" data-filter="opini" aria-pressed="false">Opini</button>
+      </div>
+
+      <div class="row g-4" id="articleGrid">
+        <div class="col-12 article-col" data-cat="nasional">
+          <article class="card-ed card-feature reveal">
+            <div class="feature-media"><img src="https://picsum.photos/id/826/1200/900" alt="Perahu di kanal antara gudang bata" loading="lazy" width="1200" height="900"></div>
+            <div class="feature-body">
+              <span class="card-cat">Nasional</span>
+              <h3 class="feature-title"><a href="#" class="js-read">Hujan Ekstrem, Kota Pesisir Siaga Banjir</a></h3>
+              <p class="card-excerpt">Curah hujan tiga kali lipat di atas normal memaksa pemerintah kota menyiagakan pompa air dan jalur evakuasi di titik rawan.</p>
+              <div class="card-meta">
+                <span class="m-author"><i class="fa-regular fa-user"></i>Redaksi Nasional</span>
+                <span><i class="fa-regular fa-clock"></i> 15 menit lalu</span>
+              </div>
+              <a href="#terbaru" class="btn-ghost js-read">Baca selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 article-col" data-cat="ekonomi">
+          <article class="card-ed reveal d1">
+            <div class="card-media"><img src="https://picsum.photos/id/322/800/500" alt="Gang sempit berdinding tanah liat" loading="lazy" width="800" height="500"></div>
+            <div class="card-body">
+              <span class="card-cat">Ekonomi</span>
+              <h3 class="card-title"><a href="#" class="js-read">Rupiah Menguat, Pasar Sambut Positif</a></h3>
+              <p class="card-excerpt">Nilai tukar menembus level psikologis baru seiring masuknya modal asing ke sektor produktif.</p>
+              <div class="card-meta">
+                <span class="m-author"><i class="fa-regular fa-user"></i>Redaksi Ekonomi</span>
+                <span><i class="fa-regular fa-clock"></i> 28 menit</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 article-col" data-cat="teknologi">
+          <article class="card-ed reveal d2">
+            <div class="card-media"><img src="https://picsum.photos/id/288/800/500" alt="Tepi air kota tua dengan menara gereja" loading="lazy" width="800" height="500"></div>
+            <div class="card-body">
+              <span class="card-cat">Teknologi</span>
+              <h3 class="card-title"><a href="#" class="js-read">Startup Lokal Rilis Chip AI Buatan Sendiri</a></h3>
+              <p class="card-excerpt">Prosesor kecerdasan buatan pertama yang dirancang di dalam negeri masuk tahap produksi massal.</p>
+              <div class="card-meta">
+                <span class="m-author"><i class="fa-regular fa-user"></i>Redaksi Teknologi</span>
+                <span><i class="fa-regular fa-clock"></i> 42 menit</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 article-col" data-cat="kesehatan">
+          <article class="card-ed reveal">
+            <div class="card-media"><img src="https://picsum.photos/id/49/800/500" alt="Desa lereng bukit putih dengan kincir angin" loading="lazy" width="800" height="500"></div>
+            <div class="card-body">
+              <span class="card-cat">Kesehatan</span>
+              <h3 class="card-title"><a href="#" class="js-read">Pola Tidur Sehat untuk Produktivitas</a></h3>
+              <p class="card-excerpt">Studi terbaru mengaitkan kualitas tidur dengan fokus kerja dan kesehatan jantung jangka panjang.</p>
+              <div class="card-meta">
+                <span class="m-author"><i class="fa-regular fa-user"></i>Redaksi Kesehatan</span>
+                <span><i class="fa-regular fa-clock"></i> 1 jam</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 article-col" data-cat="pendidikan">
+          <article class="card-ed reveal d1">
+            <div class="card-media"><img src="https://picsum.photos/id/1065/800/500" alt="Gang batu menuju laut" loading="lazy" width="800" height="500"></div>
+            <div class="card-body">
+              <span class="card-cat">Pendidikan</span>
+              <h3 class="card-title"><a href="#" class="js-read">Kurikulum Baru Fokus Literasi Digital</a></h3>
+              <p class="card-excerpt">Sekolah mulai menerapkan modul berpikir kritis dan keamanan data sejak jenjang menengah pertama.</p>
+              <div class="card-meta">
+                <span class="m-author"><i class="fa-regular fa-user"></i>Redaksi Pendidikan</span>
+                <span><i class="fa-regular fa-clock"></i> 2 jam</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4 article-col" data-cat="opini">
+          <article class="card-ed reveal d2">
+            <div class="card-media"><img src="https://picsum.photos/id/344/800/500" alt="Siluet kota keemasan di tepi air" loading="lazy" width="800" height="500"></div>
+            <div class="card-body">
+              <span class="card-cat">Opini</span>
+              <h3 class="card-title"><a href="#" class="js-read">Jurnalisme di Tengah Banjir Informasi</a></h3>
+              <p class="card-excerpt">Ketika kecepatan mengalahkan ketepatan, tugas redaksi adalah memilih diam sebelum memverifikasi.</p>
+              <div class="card-meta">
+                <span class="m-author"><i class="fa-regular fa-user"></i>Redaksi Opini</span>
+                <span><i class="fa-regular fa-clock"></i> 3 jam</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="empty-state" id="emptyState" role="status">
+        <i class="fa-regular fa-newspaper"></i>
+        <p class="mb-0">Belum ada artikel pada rubrik ini. Silakan pilih rubrik lain.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editor's pick -->
+  <section class="section section-white" id="pilihan">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title">Bacaan Akhir Pekan</h2>
+        </div>
+        <a href="#pilihan" class="btn-ghost">Arsip pilihan <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="row g-4 g-lg-5 align-items-center reveal">
+        <div class="col-lg-6">
+          <div class="pick-media">
+            <img src="https://picsum.photos/id/238/1200/1200" alt="Panorama kota dari ketinggian" loading="lazy" width="1200" height="1200">
+            <span class="pick-tag">Laporan Khusus</span>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="pick-body">
+            <h3 class="pick-title"><a href="#" class="js-read">Kecerdasan Buatan dan Etika Redaksi</a></h3>
+            <span class="card-cat">Teknologi</span>
+            <p class="pick-desc">Ketika mesin mulai menulis, siapa yang bertanggung jawab atas kebenaran? Sebuah penelusuran tentang batas antara alat dan penulis di ruang berita modern.</p>
+            <div class="pick-author">
+              <img src="https://ui-avatars.com/api/?name=Sarah+W&background=123B66&color=fff&bold=true" alt="Foto Prof. Sarah Williem" width="38" height="38">
+              <span><b>Prof. Sarah Williem</b>Kontributor Senior</span>
+            </div>
+            <div class="pick-actions">
+              <a href="#" class="btn-solid js-read">Baca artikel <i class="fa-solid fa-arrow-right"></i></a>
+              <button type="button" class="btn-ghost js-save" aria-pressed="false"><i class="fa-regular fa-bookmark"></i> Simpan untuk nanti</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-1">
+        <div class="col-md-6 reveal d1">
+          <article class="support">
+            <div class="support-media"><img src="https://picsum.photos/id/188/600/450" alt="Atap desa tua bersalju dari ketinggian" loading="lazy" width="600" height="450"></div>
+            <div>
+              <div class="support-cat">Ekonomi</div>
+              <h3 class="support-title"><a href="#" class="js-read">Ekonomi Hijau, Peluang Baru dari Transisi Energi</a></h3>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 reveal d2">
+          <article class="support">
+            <div class="support-media"><img src="https://picsum.photos/id/288/600/450" alt="Tepi air kota tua di pagi hari" loading="lazy" width="600" height="450"></div>
+            <div>
+              <div class="support-cat">Kesehatan</div>
+              <h3 class="support-title"><a href="#" class="js-read">Menjaga Waras di Era Layar yang Tak Pernah Padam</a></h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section" id="kategori">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <h2 class="sec-title">Jelajahi Rubrik</h2>
+          <p class="sec-sub">Delapan kanal, satu standar: akurasi sebelum kecepatan.</p>
+        </div>
+      </div>
+
+      <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4">
+        <div class="col reveal">
+          <a href="#terbaru" class="cat-item">
+            <div class="ci-top"><span class="ci-icon"><i class="fa-solid fa-newspaper"></i></span><span class="cat-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
+            <div><div class="cat-name">Nasional</div><div class="cat-count">128 artikel</div></div>
+          </a>
+        </div>
+        <div class="col reveal d1">
+          <a href="#terbaru" class="cat-item">
+            <div class="ci-top"><span class="ci-icon"><i class="fa-solid fa-chart-line"></i></span><span class="cat-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
+            <div><div class="cat-name">Ekonomi</div><div class="cat-count">94 artikel</div></div>
+          </a>
+        </div>
+        <div class="col reveal d2">
+          <a href="#terbaru" class="cat-item">
+            <div class="ci-top"><span class="ci-icon"><i class="fa-solid fa-microchip"></i></span><span class="cat-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
+            <div><div class="cat-name">Teknologi</div><div class="cat-count">76 artikel</div></div>
+          </a>
+        </div>
+        <div class="col reveal d3">
+          <a href="#terbaru" class="cat-item">
+            <div class="ci-top"><span class="ci-icon"><i class="fa-solid fa-graduation-cap"></i></span><span class="cat-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
+            <div><div class="cat-name">Pendidikan</div><div class="cat-count">63 artikel</div></div>
+          </a>
+        </div>
+        <div class="col reveal">
+          <a href="#terbaru" class="cat-item">
+            <div class="ci-top"><span class="ci-icon"><i class="fa-solid fa-heart-pulse"></i></span><span class="cat-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
+            <div><div class="cat-name">Kesehatan</div><div class="cat-count">58 artikel</div></div>
+          </a>
+        </div>
+        <div class="col reveal d1">
+          <a href="#terbaru" class="cat-item">
+            <div class="ci-top"><span class="ci-icon"><i class="fa-solid fa-comment-dots"></i></span><span class="cat-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
+            <div><div class="cat-name">Opini</div><div class="cat-count">41 artikel</div></div>
+          </a>
+        </div>
+        <div class="col reveal d2">
+          <a href="#terbaru" class="cat-item">
+            <div class="ci-top"><span class="ci-icon"><i class="fa-solid fa-map-location-dot"></i></span><span class="cat-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
+            <div><div class="cat-name">Daerah</div><div class="cat-count">87 artikel</div></div>
+          </a>
+        </div>
+        <div class="col reveal d3">
+          <a href="#terbaru" class="cat-item">
+            <div class="ci-top"><span class="ci-icon"><i class="fa-solid fa-landmark"></i></span><span class="cat-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
+            <div><div class="cat-name">Pemerintahan</div><div class="cat-count">52 artikel</div></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section cta-invert" id="newsletter">
+    <div class="wrap">
+      <div class="row g-4 align-items-end">
+        <div class="col-lg-7 reveal">
+          <h2 class="cta-title">Kabar pagi, langsung ke inbox.</h2>
+          <p class="cta-lead">Satu surel setiap pagi: lima berita yang menentukan hari Anda, tanpa kebisingan, tanpa iklan yang mengganggu.</p>
+        </div>
+        <div class="col-lg-5 reveal d1">
+          <form class="cta-form" id="newsletterForm" novalidate>
+            <input type="email" id="emailInput" name="email" placeholder="Alamat email Anda" aria-label="Alamat email" required>
+            <button type="submit" class="btn-accent">Berlangganan</button>
+          </form>
+          <div class="cta-msg" id="newsletterMsg" role="status" aria-live="polite"></div>
+          <p class="mt-3 mb-0" style="font-size:var(--step-small);color:rgba(255,255,255,.5)">Kami menghormati privasi Anda. Berhenti berlangganan kapan saja.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="kontak">
+    <div class="wrap">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-3 col-md-6" id="tentang">
+          <div class="f-brand mb-0">Nasional<b>.id</b></div>
+          <p class="f-desc">Portal berita digital yang menyajikan laporan terpercaya, akurat, dan terverifikasi, dari ruang redaksi di jantung ibu kota.</p>
+          <div class="f-social">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <div class="f-head">Jelajahi</div>
+          <ul class="f-list">
+            <li><a href="#top">Beranda</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#terbaru">Artikel</a></li>
+            <li><a href="#kategori">Kategori</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+            <li><a href="#" class="js-doc" data-doc="privacy">Kebijakan Privasi</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="f-head">Redaksi</div>
+          <div class="f-contact">
+            <div class="ci"><i class="fa-solid fa-location-dot"></i><span>Jl. Medan Merdeka Barat No. 9, Jakarta Pusat 10110</span></div>
+            <div class="ci"><i class="fa-solid fa-phone"></i><span>+62 21 1234 5678</span></div>
+            <div class="ci"><i class="fa-solid fa-envelope"></i><span>redaksi@nasional.id</span></div>
+            <div class="ci"><i class="fa-regular fa-clock"></i><span>Senin–Jumat, 08.00–17.00 WIB</span></div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="f-head">Lokasi Kantor</div>
+          <div class="f-map">
+            <iframe title="Peta lokasi kantor Nasional.id di Jakarta Pusat" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=106.8150%2C6.1680%2C106.8400%2C6.1900&amp;layer=mapnik&amp;marker=6.1754%2C106.8272"></iframe>
+          </div>
+          <a class="f-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Jl.%20Medan%20Merdeka%20Barat%20No.9%2C%20Jakarta%20Pusat" target="_blank" rel="noopener">
+            <i class="fa-solid fa-diamond-turn-right"></i> Petunjuk Arah
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-mark" aria-hidden="true">Nasional.id</div>
+
+      <div class="f-legal">
+        <span>&copy; <span id="year">2026</span> Nasional.id, hak cipta dilindungi undang-undang.</span>
+        <span>
+          <a href="#" class="js-doc" data-doc="privacy">Privacy Policy</a> &middot; <a href="#" class="js-doc" data-doc="terms">Terms of Service</a> &middot; <a href="#" class="js-doc" data-doc="pedoman">Pedoman Media Siber</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function(){
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      document.addEventListener('DOMContentLoaded', function(){ document.body.classList.add('ready'); });
+
+      // Live dateline + year
+      function setDate(){
+        var d = new Date();
+        var fmt = d.toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+        var el = document.getElementById('live-date'); if(el) el.textContent = fmt;
+        var y = document.getElementById('year'); if(y) y.textContent = d.getFullYear();
+      }
+      setDate();
+
+      // Sticky nav shadow
+      var nav = document.getElementById('siteNav');
+      var onScroll = function(){ nav.classList.toggle('stuck', window.scrollY > 60); };
+      onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+      // Lead slider
+      var slider = document.getElementById('leadSlider');
+      if (slider){
+        var slides = Array.prototype.slice.call(slider.querySelectorAll('.slide'));
+        var dots = Array.prototype.slice.call(slider.querySelectorAll('.s-dot'));
+        var idx = 0, timer = null, DELAY = 6000;
+
+        function go(n){
+          idx = (n + slides.length) % slides.length;
+          slides.forEach(function(s,i){
+            s.classList.toggle('active', i===idx);
+            s.setAttribute('aria-hidden', i===idx ? 'false':'true');
+          });
+          dots.forEach(function(d,i){
+            d.classList.toggle('active', i===idx);
+            d.setAttribute('aria-selected', i===idx ? 'true':'false');
+          });
+        }
+        function next(){ go(idx+1); }
+        function prev(){ go(idx-1); }
+        function start(){ if(reduce) return; stop(); timer = setInterval(next, DELAY); }
+        function stop(){ if(timer){ clearInterval(timer); timer=null; } }
+
+        slider.querySelector('.s-next').addEventListener('click', function(){ next(); start(); });
+        slider.querySelector('.s-prev').addEventListener('click', function(){ prev(); start(); });
+        dots.forEach(function(d,i){ d.addEventListener('click', function(){ go(i); start(); }); });
+
+        slider.addEventListener('mouseenter', stop);
+        slider.addEventListener('mouseleave', start);
+        slider.addEventListener('focusin', stop);
+        slider.addEventListener('focusout', start);
+
+        // Keyboard
+        slider.addEventListener('keydown', function(e){
+          if(e.key==='ArrowRight'){ next(); start(); }
+          if(e.key==='ArrowLeft'){ prev(); start(); }
+        });
+
+        start();
+      }
+
+      // Category filter
+      var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+      var cols = Array.prototype.slice.call(document.querySelectorAll('.article-col'));
+      var empty = document.getElementById('emptyState');
+      chips.forEach(function(chip){
+        chip.addEventListener('click', function(){
+          var f = chip.getAttribute('data-filter');
+          chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+          chip.classList.add('active'); chip.setAttribute('aria-pressed','true');
+          var shown = 0;
+          cols.forEach(function(col){
+            var match = (f==='all' || col.getAttribute('data-cat')===f);
+            col.style.display = match ? '' : 'none';
+            if(match) shown++;
+          });
+          if(empty) empty.classList.toggle('show', shown===0);
+        });
+      });
+
+      // Newsletter validation
+      var form = document.getElementById('newsletterForm');
+      var msg = document.getElementById('newsletterMsg');
+      var input = document.getElementById('emailInput');
+      if(form){
+        form.addEventListener('submit', function(e){
+          e.preventDefault();
+          var v = (input.value||'').trim();
+          var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+          msg.classList.remove('ok','err');
+          if(!v){ msg.textContent='Mohon masukkan alamat email Anda.'; msg.classList.add('err'); input.focus(); return; }
+          if(!ok){ msg.textContent='Format email tidak valid. Periksa kembali.'; msg.classList.add('err'); input.focus(); return; }
+          form.reset();
+          msg.textContent='Terima kasih! Konfirmasi telah dikirim ke email Anda.'; msg.classList.add('ok');
+        });
+      }
+
+      // Search (demo interaction)
+      var search = document.getElementById('navSearch');
+      if(search){
+        search.addEventListener('submit', function(e){
+          e.preventDefault();
+          var q = document.getElementById('navSearchInput').value.trim();
+          if(q){ window.alert('Mencari: "' + q + '"'); }
+        });
+      }
+
+      // Reveal on scroll
+      var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+      if(reduce || !('IntersectionObserver' in window)){
+        reveals.forEach(function(el){ el.classList.add('in'); });
+      } else {
+        var io = new IntersectionObserver(function(entries){
+          entries.forEach(function(en){
+            if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+          });
+        }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+        reveals.forEach(function(el){ io.observe(el); });
+      }
+
+      // Close mobile drawer on link tap
+      var navMenu = document.getElementById('navMenu');
+      if(navMenu){
+        navMenu.querySelectorAll('a').forEach(function(a){
+          a.addEventListener('click', function(){
+            if(window.innerWidth < 992 && navMenu.classList.contains('show')){
+              var c = bootstrap.Collapse.getInstance(navMenu) || new bootstrap.Collapse(navMenu, {toggle:false});
+              c.hide();
+            }
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
