@@ -1,0 +1,2294 @@
+{
+ "url": "index2.html",
+ "at": "2026-12-10T02:07:55.257Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.69,
+    0.59,
+    0.48,
+    0.93,
+    0.57,
+    0.85,
+    0.99
+   ],
+   "motion": {
+    "elements": 31,
+    "css": 2,
+    "transitions": 29,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 5770,
+     "screens": 6.4,
+     "words": 440,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 12,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "900",
+      "500",
+      "500",
+      "500",
+      "500",
+      "500",
+      "1200",
+      "450"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Pasar Menguat di Awal Pekan",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 56,
+     "vw": 3.9,
+     "font": "Archivo",
+     "weight": 800,
+     "tracking": -0.02,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.31,
+     "top": 388,
+     "tag": "h2",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "NASIONAL.ID",
+     "words": 1,
+     "lines": 1,
+     "size": 40,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "NASIONAL.ID",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 31.7,
+      "vw": 2.2,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 59,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Pasar Menguat di Awal Pekan",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 388,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Artikel Terbaru",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 903,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Hujan Ekstrem, Kota Pesisir Siaga Banjir",
+      "words": 6,
+      "chars": 40,
+      "lines": 2,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.29,
+      "top": 1241,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Bacaan Akhir Pekan",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.27,
+      "top": 2880,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kecerdasan Buatan dan Etika Redaksi",
+      "words": 5,
+      "chars": 35,
+      "lines": 2,
+      "size": 52.8,
+      "vw": 3.7,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.26,
+      "top": 3081,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Jelajahi Rubrik",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 4070,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kabar pagi, langsung ke inbox.",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 76.8,
+      "vw": 5.3,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 4830,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "NASIONAL.ID",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 5667,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      16,
+      17,
+      19,
+      20,
+      21,
+      24,
+      32,
+      40,
+      53,
+      54,
+      56,
+      77
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 16,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.6
+     },
+     "measureChars": 50,
+     "max": {
+      "size": 76.8,
+      "vw": 5.3,
+      "font": "Archivo",
+      "text": "Kabar pagi, langsung ke inbox."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0.03,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f7fb",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.5,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0d2b4b",
+       "top": 241,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.17
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 1153,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#123b66",
+       "top": 4690,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.24
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ffffff",
+       "share": 0.37
+      },
+      {
+       "color": "#475569",
+       "share": 0.33
+      },
+      {
+       "color": "#172b4d",
+       "share": 0.15
+      },
+      {
+       "color": "#64748b",
+       "share": 0.08
+      },
+      {
+       "color": "#1769aa",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#36a9e1",
+      "hsl": {
+       "h": 200,
+       "s": 0.74,
+       "l": 0.55
+      },
+      "fg": "#0a1d33"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 15,
+     "inHero": 6,
+     "radius": 0,
+     "height": 38,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Lewati ke konten utama",
+      "Baca edisi hari ini",
+      "Berlangganan",
+      "Baca Selengkapnya"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 19,
+     "boxRadius": 12,
+     "squareMedia": 0,
+     "roundedMedia": 10,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 0.55
+     }
+    ],
+    "nav": {
+     "links": 9,
+     "fixed": false,
+     "height": 131,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo",
+     "font awesome 6 brands",
+     "font awesome 6 free"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 5770,
+    "margins": {
+     "left": 116,
+     "right": 116
+    },
+    "sections": [
+     {
+      "sel": "header.masthead",
+      "tag": "header",
+      "top": 0,
+      "height": 131,
+      "words": 32,
+      "media": 0,
+      "middle": 249,
+      "heading": {
+       "text": "Nasional",
+       "size": 32,
+       "tag": "h1"
+      },
+      "left": 130,
+      "right": 160,
+      "textLeft": 130,
+      "textRight": 160,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.lead",
+      "tag": "section",
+      "top": 197,
+      "height": 566,
+      "words": 33,
+      "media": 0,
+      "middle": 563,
+      "heading": {
+       "text": "Pasar Menguat di Awal Pekan",
+       "size": 56,
+       "tag": "h2"
+      },
+      "left": 138,
+      "right": 138,
+      "textLeft": 168,
+      "textRight": 747,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#terbaru.section",
+      "tag": "section",
+      "top": 763,
+      "height": 1977,
+      "words": 181,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Artikel Terbaru",
+       "size": 54,
+       "tag": "h2"
+      },
+      "left": 116,
+      "right": 116,
+      "textLeft": 116,
+      "textRight": 137,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#pilihan.section.section-white",
+      "tag": "section",
+      "top": 2740,
+      "height": 1190,
+      "words": 65,
+      "media": 3,
+      "middle": 36,
+      "heading": {
+       "text": "Bacaan Akhir Pekan",
+       "size": 54,
+       "tag": "h2"
+      },
+      "left": 116,
+      "right": 137,
+      "textLeft": 116,
+      "textRight": 137,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#kategori.section",
+      "tag": "section",
+      "top": 3930,
+      "height": 760,
+      "words": 34,
+      "media": 0,
+      "middle": 216,
+      "heading": {
+       "text": "Jelajahi Rubrik",
+       "size": 54,
+       "tag": "h2"
+      },
+      "left": 116,
+      "right": 244,
+      "textLeft": 116,
+      "textRight": 244,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter.section.cta-invert",
+      "tag": "section",
+      "top": 4690,
+      "height": 544,
+      "words": 32,
+      "media": 0,
+      "middle": 62,
+      "heading": {
+       "text": "Kabar pagi, langsung ke inbox.",
+       "size": 77,
+       "tag": "h2"
+      },
+      "left": 116,
+      "right": 116,
+      "textLeft": 116,
+      "textRight": 142,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#kontak.site-footer",
+      "tag": "footer",
+      "top": 5235,
+      "height": 535,
+      "words": 73,
+      "media": 1,
+      "middle": 101,
+      "heading": {
+       "text": "Nasional",
+       "size": 32,
+       "tag": "span"
+      },
+      "left": 116,
+      "right": 116,
+      "textLeft": 116,
+      "textRight": 116,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "NASIONAL.ID",
+      "size": 40,
+      "top": 59,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 116,
+      "n": 6
+     },
+     {
+      "x": 137,
+      "n": 4
+     },
+     {
+      "x": 547,
+      "n": 4
+     },
+     {
+      "x": 158,
+      "n": 3
+     },
+     {
+      "x": 744,
+      "n": 2
+     },
+     {
+      "x": 796,
+      "n": 2
+     },
+     {
+      "x": 958,
+      "n": 2
+     },
+     {
+      "x": 275,
+      "n": 1
+     },
+     {
+      "x": 382,
+      "n": 1
+     },
+     {
+      "x": 636,
+      "n": 1
+     },
+     {
+      "x": 835,
+      "n": 1
+     },
+     {
+      "x": 998,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 28,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.13,
+    "voidBox": {
+     "x": 0,
+     "y": 780,
+     "w": 1440,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.76,
+    0.78,
+    0.76,
+    0.83,
+    0.82,
+    0.84,
+    1
+   ],
+   "motion": {
+    "elements": 31,
+    "css": 2,
+    "transitions": 29,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 6833,
+     "screens": 6.7,
+     "words": 432,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 10,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "900",
+      "500",
+      "500",
+      "500",
+      "500",
+      "500",
+      "1200"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Pasar Menguat di Awal Pekan",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 38.3,
+     "vw": 5,
+     "font": "Archivo",
+     "weight": 800,
+     "tracking": -0.02,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.4,
+     "top": 597,
+     "tag": "h2",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "NASIONAL.ID",
+     "words": 1,
+     "lines": 1,
+     "size": 33.5,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "NASIONAL.ID",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.2,
+      "top": 43,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Pasar Menguat di Awal Pekan",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 38.3,
+      "vw": 5,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 597,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Artikel Terbaru",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 41.5,
+      "vw": 5.4,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.7,
+      "top": 985,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Hujan Ekstrem, Kota Pesisir Siaga Banjir",
+      "words": 6,
+      "chars": 40,
+      "lines": 2,
+      "size": 31.4,
+      "vw": 4.1,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 1621,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Bacaan Akhir Pekan",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 41.5,
+      "vw": 5.4,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 3434,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kecerdasan Buatan dan Etika Redaksi",
+      "words": 5,
+      "chars": 35,
+      "lines": 2,
+      "size": 39.2,
+      "vw": 5.1,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 4243,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Jelajahi Rubrik",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 41.5,
+      "vw": 5.4,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.59,
+      "top": 4897,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kabar pagi, langsung ke inbox.",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 57.6,
+      "vw": 7.5,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.51,
+      "top": 5659,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 8,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      31,
+      38,
+      39,
+      42,
+      58
+     ],
+     "sizeCount": 15,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 16,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.6
+     },
+     "measureChars": 50,
+     "max": {
+      "size": 57.6,
+      "vw": 7.5,
+      "font": "Archivo",
+      "text": "Kabar pagi, langsung ke inbox."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0.03,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f7fb",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.5,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0d2b4b",
+       "top": 314,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.17
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 1191,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#e2e8f0",
+       "top": 1191,
+       "hsl": {
+        "h": 214,
+        "s": 0.32,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#123b66",
+       "top": 5582,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.24
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ffffff",
+       "share": 0.37
+      },
+      {
+       "color": "#475569",
+       "share": 0.31
+      },
+      {
+       "color": "#172b4d",
+       "share": 0.15
+      },
+      {
+       "color": "#64748b",
+       "share": 0.08
+      },
+      {
+       "color": "#1769aa",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#f3f7fb",
+      "hsl": {
+       "h": 210,
+       "s": 0.5,
+       "l": 0.97
+      },
+      "fg": "#475569"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 5,
+     "radius": 0,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Lewati ke konten utama",
+      "Baca edisi hari ini",
+      "Baca Selengkapnya"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 17,
+     "boxRadius": 12,
+     "squareMedia": 0,
+     "roundedMedia": 8,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 0.59
+     }
+    ],
+    "nav": {
+     "links": 8,
+     "fixed": false,
+     "height": 234,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo",
+     "font awesome 6 brands",
+     "font awesome 6 free"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 6833,
+    "margins": {
+     "left": 31,
+     "right": 31
+    },
+    "sections": [
+     {
+      "sel": "header.masthead",
+      "tag": "header",
+      "top": 0,
+      "height": 234,
+      "words": 32,
+      "media": 0,
+      "middle": 37,
+      "heading": {
+       "text": "Nasional",
+       "size": 26,
+       "tag": "h1"
+      },
+      "left": 31,
+      "right": 123,
+      "textLeft": 31,
+      "textRight": 123,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.lead",
+      "tag": "section",
+      "top": 283,
+      "height": 625,
+      "words": 33,
+      "media": 0,
+      "middle": 113,
+      "heading": {
+       "text": "Pasar Menguat di Awal Pekan",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 46,
+      "right": 46,
+      "textLeft": 61,
+      "textRight": 205,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#terbaru.section",
+      "tag": "section",
+      "top": 908,
+      "height": 2450,
+      "words": 181,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Artikel Terbaru",
+       "size": 41,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#pilihan.section.section-white",
+      "tag": "section",
+      "top": 3358,
+      "height": 1463,
+      "words": 65,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Bacaan Akhir Pekan",
+       "size": 41,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#kategori.section",
+      "tag": "section",
+      "top": 4820,
+      "height": 761,
+      "words": 34,
+      "media": 0,
+      "middle": 50,
+      "heading": {
+       "text": "Jelajahi Rubrik",
+       "size": 41,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 140,
+      "textLeft": 31,
+      "textRight": 140,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter.section.cta-invert",
+      "tag": "section",
+      "top": 5582,
+      "height": 528,
+      "words": 32,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Kabar pagi, langsung ke inbox.",
+       "size": 58,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 172,
+      "textLeft": 31,
+      "textRight": 172,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#kontak.site-footer",
+      "tag": "footer",
+      "top": 6110,
+      "height": 723,
+      "words": 73,
+      "media": 1,
+      "middle": 28,
+      "heading": null,
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "NASIONAL.ID",
+      "size": 34,
+      "top": 43,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 52,
+      "n": 10
+     },
+     {
+      "x": 31,
+      "n": 9
+     },
+     {
+      "x": 417,
+      "n": 4
+     },
+     {
+      "x": 67,
+      "n": 1
+     },
+     {
+      "x": 163,
+      "n": 1
+     },
+     {
+      "x": 192,
+      "n": 1
+     },
+     {
+      "x": 557,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 27,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.95,
+    0.6,
+    0.79,
+    0.92,
+    0.87,
+    0.98,
+    0.64,
+    0.84,
+    1,
+    0.99
+   ],
+   "motion": {
+    "elements": 31,
+    "css": 2,
+    "transitions": 29,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 7950,
+     "screens": 9.4,
+     "words": 430,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 10,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "900",
+      "500",
+      "500",
+      "500",
+      "500",
+      "500",
+      "1200"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Pasar Menguat di Awal Pekan",
+     "words": 5,
+     "chars": 27,
+     "lines": 1,
+     "size": 27.3,
+     "vw": 7,
+     "font": "Archivo",
+     "weight": 800,
+     "tracking": -0.02,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.81,
+     "top": 514,
+     "tag": "h2",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "NASIONAL.ID",
+     "words": 1,
+     "lines": 1,
+     "size": 27.9,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "NASIONAL.ID",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 73,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Pasar Menguat di Awal Pekan",
+      "words": 5,
+      "chars": 27,
+      "lines": 1,
+      "size": 27.3,
+      "vw": 7,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 514,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Artikel Terbaru",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 30.5,
+      "vw": 7.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 907,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Hujan Ekstrem, Kota Pesisir Siaga Banjir",
+      "words": 6,
+      "chars": 40,
+      "lines": 2,
+      "size": 24.8,
+      "vw": 6.4,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.67,
+      "top": 1478,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Bacaan Akhir Pekan",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 30.5,
+      "vw": 7.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.57,
+      "top": 4193,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kecerdasan Buatan dan Etika Redaksi",
+      "words": 5,
+      "chars": 35,
+      "lines": 2,
+      "size": 30.4,
+      "vw": 7.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4642,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Jelajahi Rubrik",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 30.5,
+      "vw": 7.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5425,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nasional",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 5635,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Ekonomi",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.32,
+      "top": 5635,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Teknologi",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 5802,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Pendidikan",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.32,
+      "top": 5802,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Kesehatan",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 5970,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Opini",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.32,
+      "top": 5970,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Daerah",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 6137,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Pemerintahan",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.32,
+      "top": 6137,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Kabar pagi, langsung ke inbox.",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 38.7,
+      "vw": 9.9,
+      "font": "Archivo",
+      "weight": 900,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.68,
+      "top": 6339,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 16,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      25,
+      26,
+      27,
+      30,
+      31,
+      39
+     ],
+     "sizeCount": 14,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 16,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.6
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 38.7,
+      "vw": 9.9,
+      "font": "Archivo",
+      "text": "Kabar pagi, langsung ke inbox."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0.03,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f7fb",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.5,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#123b66",
+       "top": 0,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.24
+       }
+      },
+      {
+       "color": "#0d2b4b",
+       "top": 354,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.17
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 1247,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#e2e8f0",
+       "top": 4247,
+       "hsl": {
+        "h": 214,
+        "s": 0.32,
+        "l": 0.91
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ffffff",
+       "share": 0.37
+      },
+      {
+       "color": "#475569",
+       "share": 0.31
+      },
+      {
+       "color": "#172b4d",
+       "share": 0.15
+      },
+      {
+       "color": "#64748b",
+       "share": 0.08
+      },
+      {
+       "color": "#1769aa",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#f3f7fb",
+      "hsl": {
+       "h": 210,
+       "s": 0.5,
+       "l": 0.97
+      },
+      "fg": "#475569"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 5,
+     "radius": 0,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Lewati ke konten utama",
+      "Baca edisi hari ini",
+      "Baca Selengkapnya"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 19,
+     "boxRadius": 12,
+     "squareMedia": 0,
+     "roundedMedia": 8,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 0.6
+     }
+    ],
+    "nav": {
+     "links": 8,
+     "fixed": false,
+     "height": 280,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo",
+     "font awesome 6 brands",
+     "font awesome 6 free"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 7950,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "header.masthead",
+      "tag": "header",
+      "top": 0,
+      "height": 280,
+      "words": 30,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Nasional",
+       "size": 26,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 29,
+      "textLeft": 16,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.lead",
+      "tag": "section",
+      "top": 330,
+      "height": 514,
+      "words": 33,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Pasar Menguat di Awal Pekan",
+       "size": 27,
+       "tag": "h2"
+      },
+      "left": 26,
+      "right": 26,
+      "textLeft": 38,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#terbaru.section",
+      "tag": "section",
+      "top": 843,
+      "height": 3278,
+      "words": 181,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Artikel Terbaru",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 33,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#pilihan.section.section-white",
+      "tag": "section",
+      "top": 4122,
+      "height": 1239,
+      "words": 65,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Bacaan Akhir Pekan",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#kategori.section",
+      "tag": "section",
+      "top": 5361,
+      "height": 914,
+      "words": 34,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Jelajahi Rubrik",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 31,
+      "textLeft": 16,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter.section.cta-invert",
+      "tag": "section",
+      "top": 6275,
+      "height": 556,
+      "words": 32,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Kabar pagi, langsung ke inbox.",
+       "size": 39,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#kontak.site-footer",
+      "tag": "footer",
+      "top": 6831,
+      "height": 1119,
+      "words": 73,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "NASIONAL.ID",
+      "size": 28,
+      "top": 73,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 37,
+      "n": 14
+     },
+     {
+      "x": 16,
+      "n": 9
+     },
+     {
+      "x": 184,
+      "n": 2
+     },
+     {
+      "x": 52,
+      "n": 1
+     },
+     {
+      "x": 148,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 27,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "13 different font sizes (14, 16, 17, 19, 20, 21, 24, 32, 40, 53, 54, 56, 77).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "ragged-edges",
+   "width": 1440,
+   "message": "Left-aligned text starts at 12 different lines (116px, 137px, 547px, 158px, 744px, 796px, 958px); the three most used hold only 50% of it.",
+   "fix": "Pick two or three anchor lines from the grid and start every heading and paragraph on one of them."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\after\\desktop-fold.jpg",
+   "pages": [
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\after\\desktop-page-01.jpg",
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\after\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\after\\tablet-fold.jpg",
+   "pages": [
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\after\\tablet-page-01.jpg",
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\after\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\after\\mobile-fold.jpg",
+   "pages": [
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\after\\mobile-page-01.jpg",
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\after\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

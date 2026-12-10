@@ -97,8 +97,8 @@
 
     /* ===== Masthead monument ===== */
     .masthead{background:var(--ink);color:#fff;position:relative;overflow:hidden;
-      padding:clamp(14px,2vw,24px) 0 clamp(18px,2.6vw,32px)}
-    .masthead-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;
+      padding:clamp(12px,1.5vw,18px) 0 clamp(14px,1.8vw,22px)}
+    .masthead-top{display:flex;justify-content:space-between;align-items:center;gap:.75rem 1rem;
       flex-wrap:wrap;font-size:var(--step-small);color:rgba(255,255,255,.72)}
     .masthead-top .m-left{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
     .masthead-top .m-right{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
@@ -107,20 +107,24 @@
     .live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#4ade80;
       margin-right:.45rem}
 
-    .wordmark{font-stretch:62%;font-weight:900;text-transform:uppercase;line-height:.78;
-      letter-spacing:-.035em;margin:clamp(8px,1.4vw,18px) 0 0;overflow:hidden}
-    .wordmark span{display:block;will-change:transform;transform:translateY(115%);
-      transition:transform .95s cubic-bezier(.16,.84,.3,1)}
-    body.ready .wordmark .l1{transform:none}
-    body.ready .wordmark .l2{transform:none;transition-delay:.11s}
-    .wordmark .l1{color:#fff;font-size:clamp(2.6rem,12vw,8.5rem)}
-    .wordmark .l2{color:var(--accent);font-size:clamp(2.6rem,12vw,8.5rem)}
+    .masthead-main{display:flex;justify-content:space-between;align-items:center;gap:1rem 2rem;
+      flex-wrap:wrap;margin-top:clamp(10px,1.4vw,16px)}
+    .wordmark{margin:0;overflow:hidden;flex:0 0 auto}
+    .wordmark-link{display:inline-flex;align-items:center;gap:.65rem;color:#fff;
+      font-stretch:64%;font-weight:900;text-transform:uppercase;line-height:1;
+      letter-spacing:-.03em;font-size:clamp(1.625rem,2.2vw,2.25rem);
+      will-change:transform;transform:translateY(115%);
+      transition:transform .8s cubic-bezier(.16,.84,.3,1)}
+    .wordmark-link:hover{color:#fff}
+    body.ready .wordmark-link{transform:none}
+    .wordmark-link .tld{color:var(--accent)}
+    .brand-mark{display:block;width:1em;height:1em;flex:0 0 auto}
 
-    .masthead-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;
-      flex-wrap:wrap;margin-top:clamp(10px,1.8vw,20px);
-      opacity:0;transform:translateY(14px);transition:opacity .7s .45s,transform .7s .45s}
+    .masthead-foot{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;
+      flex:1 1 320px;justify-content:flex-end;
+      opacity:0;transform:translateY(10px);transition:opacity .65s .3s,transform .65s .3s}
     body.ready .masthead-foot{opacity:1;transform:none}
-    .masthead-tag{max-width:46ch;font-size:var(--step-lead);color:rgba(255,255,255,.82);line-height:1.4}
+    .masthead-tag{max-width:44ch;font-size:clamp(1.125rem,1.05rem + .28vw,1.1875rem);color:rgba(255,255,255,.82);line-height:1.4}
     .masthead-tag strong{color:#fff;font-weight:600}
 
     /* ===== Sticky nav ===== */
@@ -128,9 +132,10 @@
       transition:box-shadow .3s}
     .nav-wrap.stuck{box-shadow:0 14px 34px rgba(18,59,102,.12)} /* taste-skill-ignore: sticky bar */
     .nav-wrap .navbar{padding:.55rem 0}
-    .nav-brand-mini{font-stretch:70%;font-weight:800;font-size:1.3rem;color:var(--ink);
-      letter-spacing:-.02em;text-transform:uppercase}
-    .nav-brand-mini b{color:var(--accent);font-weight:800}
+    .nav-brand-mini{display:inline-flex;align-items:center;gap:.45rem;
+      font-stretch:66%;font-weight:900;font-size:1.125rem;color:var(--ink);
+      letter-spacing:-.025em;text-transform:uppercase;line-height:1}
+    .nav-brand-mini b{color:var(--accent);font-weight:900}
     .nav-cats .nav-link{color:var(--body);font-weight:500;font-size:var(--step-small);
       position:relative;padding:.5rem .1rem;margin:0 .55rem}
     .nav-cats .nav-link::after{content:'';position:absolute;left:0;right:0;bottom:.1rem;
@@ -304,11 +309,13 @@
 
     /* ===== Footer ===== */
     .site-footer{background:#0d2b4b;color:rgba(255,255,255,.72);position:relative;
-      padding-top:clamp(56px,7vw,96px)}
+      padding-top:clamp(44px,5vw,72px)}
     .site-footer a{color:rgba(255,255,255,.72);transition:color .25s}
     .site-footer a:hover{color:var(--accent)}
-    .f-brand{font-stretch:68%;font-weight:800;font-size:1.7rem;color:#fff;letter-spacing:-.02em;text-transform:uppercase}
-    .f-brand b{color:var(--accent)}
+    .f-brand{display:inline-flex;align-items:center;gap:.5rem;
+      font-stretch:64%;font-weight:900;font-size:1.25rem;color:#fff;
+      letter-spacing:-.025em;text-transform:uppercase;line-height:1}
+    .f-brand b{color:var(--accent);font-weight:900}
     .f-desc{font-size:1rem;line-height:1.6;max-width:34ch;margin:1rem 0 1.4rem}
     .f-social{display:flex;gap:.9rem}
     .f-social a{width:38px;height:38px;display:flex;align-items:center;justify-content:center;
@@ -325,10 +332,14 @@
     .f-directions{display:inline-flex;align-items:center;gap:.4rem;margin-top:.8rem;
       font-size:var(--step-small);font-weight:600;color:var(--accent)}
     .f-directions:hover{color:#fff}
-    .footer-mark{font-stretch:60%;font-weight:900;text-transform:uppercase;letter-spacing:-.04em;
-      line-height:.72;color:rgba(255,255,255,.14);white-space:nowrap;overflow:hidden;
-      font-size:clamp(2.6rem,15.2vw,14rem);margin-top:clamp(40px,6vw,80px)}
-    .f-legal{padding:2.4rem 0 2rem;margin-top:clamp(32px,5vw,64px);
+    .footer-mark{display:flex;align-items:center;justify-content:space-between;gap:.75rem 1.5rem;
+      flex-wrap:wrap;margin-top:clamp(28px,4vw,44px)}
+    .footer-mark-brand{display:inline-flex;align-items:center;gap:.55rem;
+      font-stretch:64%;font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:1;
+      color:rgba(255,255,255,.32);font-size:clamp(1.35rem,2.4vw,2rem)}
+    .footer-mark-brand .tld{color:rgba(54,169,225,.48)}
+    .footer-mark-note{font-size:var(--step-small);color:rgba(255,255,255,.52)}
+    .f-legal{padding:1.25rem 0 1.85rem;margin-top:0;
       display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
       font-size:var(--step-small);color:rgba(255,255,255,.5)}
     .f-legal a{color:rgba(255,255,255,.62)}
@@ -362,8 +373,8 @@
     /* ===== Responsive ===== */
     @media (max-width:991.98px){
       .nav-cta{display:none}
-      .masthead-foot{flex-direction:column;align-items:flex-start}
-      .footer-mark{font-size:17.5vw}
+      .masthead-main{flex-direction:column;align-items:flex-start}
+      .masthead-foot{flex-direction:column;align-items:flex-start;justify-content:flex-start;flex:0 0 auto;width:100%}
       .nav-cats{width:100%;margin-bottom:.3rem}
       .nav-cats .nav-item{width:100%}
       .nav-cats .nav-link{margin:0;padding:.62rem .2rem}
@@ -371,12 +382,11 @@
       .nav-cats .nav-link.active{color:var(--blue)}
     }
     @media (max-width:767.98px){
-      .slide-inner{max-width:100%}
-      .s-dots{bottom:clamp(18px,4vw,26px);right:auto;left:clamp(22px,4vw,52px)}
+      .slide-inner{max-width:100%;padding-bottom:3.4rem}
+      .s-dots{bottom:16px;right:auto;left:clamp(22px,4vw,52px)}
       .s-arrow{width:40px;height:40px;top:14px;transform:none}
       .pick-title{max-width:100%}
       .support{padding-top:1rem}
-      .footer-mark{font-size:20vw}
     }
     @media (max-width:430px){
       .slide{min-height:440px}
@@ -385,14 +395,14 @@
     }
     @media (prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
-      .wordmark span{transform:none !important;transition:none !important}
+      .wordmark-link{transform:none !important;transition:none !important}
       .masthead-foot{opacity:1 !important;transform:none !important;transition:none !important}
       .slide.active .slide-media{animation:none}
       .reveal{opacity:1 !important;transform:none !important;transition:none !important}
       .live-dot{animation:none}
     }
   </style>
-  <noscript><style>.wordmark span{transform:none}.masthead-foot{opacity:1;transform:none}.reveal{opacity:1;transform:none}</style></noscript>
+  <noscript><style>.wordmark-link{transform:none}.masthead-foot{opacity:1;transform:none}.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Lewati ke konten utama</a>
@@ -418,14 +428,17 @@
         </div>
       </div>
 
-      <h1 class="wordmark" aria-label="Nasional.id">
-        <span class="l1">Nasional</span>
-        <span class="l2">.id</span>
-      </h1>
-
-      <div class="masthead-foot">
-        <p class="masthead-tag mb-0"><strong>Kabar yang dipercaya</strong>, dari Sabang sampai Merauke, disunting dengan integritas, disajikan tanpa kebisingan.</p>
-        <a href="#terbaru" class="btn-accent">Baca edisi hari ini <i class="fa-solid fa-arrow-down"></i></a>
+      <div class="masthead-main">
+        <h1 class="wordmark">
+          <a href="#top" class="wordmark-link" aria-label="Nasional.id — Beranda">
+            <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+              <rect x="2" y="4" width="6" height="24" fill="currentColor"/>
+              <polygon points="8,4 14,4 24,28 18,28" fill="#36A9E1"/>
+              <rect x="24" y="4" width="6" height="24" fill="currentColor"/>
+            </svg>
+            <span>Nasional<span class="tld">.id</span></span>
+          </a>
+        </h1>
       </div>
     </div>
   </header>
@@ -433,7 +446,14 @@
   <!-- Sticky nav -->
   <nav class="nav-wrap navbar navbar-expand-lg" id="siteNav" aria-label="Navigasi utama">
     <div class="wrap w-100">
-      <a class="nav-brand-mini d-lg-none" href="#top">Nasional<b>.id</b></a>
+      <a class="nav-brand-mini d-lg-none" href="#top" aria-label="Nasional.id">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="20" height="20" aria-hidden="true" focusable="false">
+          <rect x="2" y="4" width="6" height="24" fill="currentColor"/>
+          <polygon points="8,4 14,4 24,28 18,28" fill="#36A9E1"/>
+          <rect x="24" y="4" width="6" height="24" fill="currentColor"/>
+        </svg>
+        <span>Nasional<b>.id</b></span>
+      </a>
       <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu">
         <i class="fa-solid fa-bars"></i>
       </button>
@@ -558,8 +578,8 @@
           <article class="card-ed card-feature reveal">
             <div class="feature-media"><img src="https://picsum.photos/id/826/1200/900" alt="Perahu di kanal antara gudang bata" loading="lazy" width="1200" height="900"></div>
             <div class="feature-body">
-              <span class="card-cat">Nasional</span>
               <h3 class="feature-title"><a href="#" class="js-read">Hujan Ekstrem, Kota Pesisir Siaga Banjir</a></h3>
+              <span class="card-cat">Nasional</span>
               <p class="card-excerpt">Curah hujan tiga kali lipat di atas normal memaksa pemerintah kota menyiagakan pompa air dan jalur evakuasi di titik rawan.</p>
               <div class="card-meta">
                 <span class="m-author"><i class="fa-regular fa-user"></i>Redaksi Nasional</span>
@@ -799,7 +819,14 @@
     <div class="wrap">
       <div class="row g-4 g-lg-5">
         <div class="col-lg-3 col-md-6" id="tentang">
-          <div class="f-brand mb-0">Nasional<b>.id</b></div>
+          <a href="#top" class="f-brand mb-0" aria-label="Nasional.id — Kembali ke atas">
+            <svg class="brand-mark" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true" focusable="false">
+              <rect x="2" y="4" width="6" height="24" fill="currentColor"/>
+              <polygon points="8,4 14,4 24,28 18,28" fill="#36A9E1"/>
+              <rect x="24" y="4" width="6" height="24" fill="currentColor"/>
+            </svg>
+            <span>Nasional<b>.id</b></span>
+          </a>
           <p class="f-desc">Portal berita digital yang menyajikan laporan terpercaya, akurat, dan terverifikasi, dari ruang redaksi di jantung ibu kota.</p>
           <div class="f-social">
             <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
@@ -843,7 +870,17 @@
         </div>
       </div>
 
-      <div class="footer-mark" aria-hidden="true">Nasional.id</div>
+      <div class="footer-mark" aria-hidden="true">
+        <span class="footer-mark-brand">
+          <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+            <rect x="2" y="4" width="6" height="24" fill="currentColor"/>
+            <polygon points="8,4 14,4 24,28 18,28" fill="rgba(54,169,225,.48)"/>
+            <rect x="24" y="4" width="6" height="24" fill="currentColor"/>
+          </svg>
+          <span>Nasional<span class="tld">.id</span></span>
+        </span>
+        <span class="footer-mark-note">Portal Berita Digital · Jakarta</span>
+      </div>
 
       <div class="f-legal">
         <span>&copy; <span id="year">2026</span> Nasional.id, hak cipta dilindungi undang-undang.</span>
