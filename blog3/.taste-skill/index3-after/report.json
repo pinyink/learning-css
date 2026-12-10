@@ -1,6 +1,6 @@
 {
  "url": "index3.html",
- "at": "2026-12-10T03:41:28.723Z",
+ "at": "2026-12-10T03:56:53.124Z",
  "allow": [],
  "viewports": [
   {
@@ -12,12 +12,12 @@
     0.64,
     0.77,
     0.79,
-    0.6,
+    0.37,
     0.75
    ],
    "motion": {
-    "elements": 31,
-    "css": 10,
+    "elements": 25,
+    "css": 4,
     "transitions": 21,
     "scripted": 0,
     "videos": 0,
@@ -29,13 +29,13 @@
      "h": 900
     },
     "page": {
-     "height": 4155,
-     "screens": 4.6,
-     "words": 455,
+     "height": 4224,
+     "screens": 4.7,
+     "words": 450,
      "img": 14,
      "video": 0,
      "canvas": 0,
-     "svg": 36,
+     "svg": 26,
      "sections": 5,
      "horizontalOverflow": 0,
      "overflowCulprits": [],
@@ -78,12 +78,12 @@
      "position": "left",
      "widthRatio": 0.47,
      "top": 350,
-     "tag": "h2",
+     "tag": "h1",
      "kind": "heading"
     },
     "h1": {
-     "text": "",
-     "words": 0,
+     "text": "Kecerdasan Buatan di Ruang Redaksi",
+     "words": 5,
      "lines": 2,
      "size": 52,
      "font": "Playfair"
@@ -107,7 +107,7 @@
       "position": "left",
       "widthRatio": 0.47,
       "top": 350,
-      "tag": "h2",
+      "tag": "h1",
       "kind": "heading"
      },
      {
@@ -190,7 +190,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.39,
-      "top": 3439,
+      "top": 3508,
       "tag": "h2",
       "kind": "heading"
      }
@@ -294,7 +294,7 @@
       },
       {
        "color": "#0d2b4b",
-       "top": 3710,
+       "top": 3779,
        "hsl": {
         "h": 211,
         "s": 0.7,
@@ -305,11 +305,11 @@
      "textColors": [
       {
        "color": "#475569",
-       "share": 0.57
+       "share": 0.58
       },
       {
        "color": "#ffffff",
-       "share": 0.29
+       "share": 0.28
       },
       {
        "color": "#172b4d",
@@ -336,10 +336,10 @@
      "lowContrast": []
     },
     "buttons": {
-     "count": 12,
-     "inHero": 11,
+     "count": 10,
+     "inHero": 9,
      "radius": 0,
-     "height": 44,
+     "height": 34,
      "withShadow": 0,
      "withGradient": 0,
      "mono": 0,
@@ -365,7 +365,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 8,
+     "squareMedia": 10,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -381,19 +381,21 @@
        "iconTopped": false,
        "rounded": false,
        "top": 2191
-      },
-      {
-       "count": 8,
-       "iconTopped": true,
-       "rounded": false,
-       "top": 3042
       }
      ]
     },
     "heroMedia": [
      {
       "type": "img",
-      "ratio": 0.53
+      "ratio": 0.49
+     },
+     {
+      "type": "img",
+      "ratio": 0.49
+     },
+     {
+      "type": "img",
+      "ratio": 0.49
      }
     ],
     "nav": {
@@ -413,7 +415,7 @@
      "w": 1440,
      "h": 900
     },
-    "pageH": 4155,
+    "pageH": 4224,
     "margins": {
      "left": 108,
      "right": 108
@@ -424,18 +426,18 @@
       "tag": "section",
       "top": 115,
       "height": 600,
-      "words": 33,
+      "words": 27,
       "media": 1,
       "middle": 0,
       "heading": {
        "text": "Kecerdasan Buatan di Ruang Redaksi",
        "size": 52,
-       "tag": "h2"
+       "tag": "h1"
       },
-      "left": 84,
-      "right": 84,
+      "left": 108,
+      "right": 108,
       "textLeft": 152,
-      "textRight": 736,
+      "textRight": 775,
       "fullBleed": false,
       "footer": false,
       "hero": true,
@@ -492,19 +494,19 @@
       "sel": "section#kategori.section",
       "tag": "section",
       "top": 2858,
-      "height": 457,
+      "height": 526,
       "words": 36,
       "media": 0,
-      "middle": 220,
+      "middle": 358,
       "heading": {
        "text": "Jelajahi Kategori",
        "size": 38,
        "tag": "h2"
       },
       "left": 108,
-      "right": 257,
+      "right": 108,
       "textLeft": 108,
-      "textRight": 257,
+      "textRight": 108,
       "fullBleed": false,
       "footer": false,
       "hero": false,
@@ -514,7 +516,7 @@
      {
       "sel": "section#newsletter.section",
       "tag": "section",
-      "top": 3315,
+      "top": 3384,
       "height": 395,
       "words": 28,
       "media": 0,
@@ -537,7 +539,7 @@
      {
       "sel": "footer#kontak.site-footer",
       "tag": "footer",
-      "top": 3710,
+      "top": 3779,
       "height": 445,
       "words": 67,
       "media": 1,
@@ -559,7 +561,14 @@
      }
     ],
     "gaps": [],
-    "h1s": [],
+    "h1s": [
+     {
+      "text": "Kecerdasan Buatan di Ruang Redaksi",
+      "size": 52,
+      "top": 350,
+      "firstScreen": true
+     }
+    ],
     "edgeText": [],
     "edges": [
      {
@@ -612,12 +621,12 @@
     0.86,
     0.92,
     0.79,
-    0.59,
+    0.43,
     0.88
    ],
    "motion": {
-    "elements": 31,
-    "css": 10,
+    "elements": 25,
+    "css": 4,
     "transitions": 21,
     "scripted": 0,
     "videos": 0,
@@ -629,13 +638,13 @@
      "h": 1024
     },
     "page": {
-     "height": 5008,
-     "screens": 4.9,
-     "words": 480,
+     "height": 4878,
+     "screens": 4.8,
+     "words": 443,
      "img": 14,
      "video": 0,
      "canvas": 0,
-     "svg": 36,
+     "svg": 26,
      "sections": 5,
      "horizontalOverflow": 0,
      "overflowCulprits": [],
@@ -661,10 +670,10 @@
      "videosNoPoster": 0
     },
     "hero": {
-     "text": "Ekonomi Digital Dorong Investasi Baru",
+     "text": "Kecerdasan Buatan di Ruang Redaksi",
      "words": 5,
-     "chars": 37,
-     "lines": 2,
+     "chars": 34,
+     "lines": 1,
      "size": 42.2,
      "vw": 5.5,
      "font": "Playfair",
@@ -677,39 +686,18 @@
      "align": "left",
      "position": "center",
      "widthRatio": 0.86,
-     "top": 413,
+     "top": 481,
      "tag": "h1",
      "kind": "heading"
     },
     "h1": {
-     "text": "Ekonomi Digital Dorong Investasi Baru",
+     "text": "Kecerdasan Buatan di Ruang Redaksi",
      "words": 5,
-     "lines": 2,
+     "lines": 1,
      "size": 42.2,
      "font": "Playfair"
     },
     "headings": [
-     {
-      "text": "Ekonomi Digital Dorong Investasi Baru",
-      "words": 5,
-      "chars": 37,
-      "lines": 2,
-      "size": 42.2,
-      "vw": 5.5,
-      "font": "Playfair",
-      "weight": 700,
-      "tracking": -0.02,
-      "leading": 1.03,
-      "upper": false,
-      "italic": false,
-      "mono": false,
-      "align": "left",
-      "position": "center",
-      "widthRatio": 0.86,
-      "top": 413,
-      "tag": "h1",
-      "kind": "heading"
-     },
      {
       "text": "Kecerdasan Buatan di Ruang Redaksi",
       "words": 5,
@@ -727,8 +715,8 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.86,
-      "top": 480,
-      "tag": "h2",
+      "top": 481,
+      "tag": "h1",
       "kind": "heading"
      },
      {
@@ -811,14 +799,14 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 4109,
+      "top": 3980,
       "tag": "h2",
       "kind": "heading"
      }
     ],
     "headingSummary": {
-     "count": 6,
-     "maxLines": 2,
+     "count": 5,
+     "maxLines": 1,
      "over2Lines": 0,
      "statements": 0,
      "centered": 0,
@@ -829,12 +817,12 @@
      "families": [
       {
        "family": "Instrument Sans",
-       "share": 0.79,
+       "share": 0.78,
        "mono": false
       },
       {
        "family": "Playfair",
-       "share": 0.21,
+       "share": 0.22,
        "mono": false
       }
      ],
@@ -862,7 +850,7 @@
       "size": 42.2,
       "vw": 5.5,
       "font": "Playfair",
-      "text": "Ekonomi Digital Dorong Investasi Baru"
+      "text": "Kecerdasan Buatan di Ruang Redaksi"
      },
      "monoShare": 0,
      "monoProseShare": 0,
@@ -924,7 +912,7 @@
       },
       {
        "color": "#0d2b4b",
-       "top": 4383,
+       "top": 4253,
        "hsl": {
         "h": 211,
         "s": 0.7,
@@ -935,11 +923,11 @@
      "textColors": [
       {
        "color": "#475569",
-       "share": 0.52
+       "share": 0.57
       },
       {
        "color": "#ffffff",
-       "share": 0.34
+       "share": 0.28
       },
       {
        "color": "#172b4d",
@@ -947,29 +935,29 @@
       },
       {
        "color": "#1769aa",
-       "share": 0.03
+       "share": 0.04
       },
       {
-       "color": "#08293f",
+       "color": "#123b66",
        "share": 0.01
       }
      ],
      "button": {
-      "bg": "#ffffff",
+      "bg": "#f3f7fb",
       "hsl": {
-       "h": 0,
-       "s": 0,
-       "l": 1
+       "h": 210,
+       "s": 0.5,
+       "l": 0.97
       },
-      "fg": "#475569"
+      "fg": "#172b4d"
      },
      "lowContrast": []
     },
     "buttons": {
-     "count": 20,
-     "inHero": 11,
+     "count": 10,
+     "inHero": 9,
      "radius": 0,
-     "height": 81,
+     "height": 34,
      "withShadow": 0,
      "withGradient": 0,
      "mono": 0,
@@ -977,7 +965,6 @@
      "heroLabels": [
       "Langsung ke artikel terbaru",
       "Langganan",
-      "Baca selengkapnya",
       "Baca selengkapnya"
      ]
     },
@@ -996,7 +983,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 9,
+     "squareMedia": 10,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -1012,7 +999,11 @@
     "heroMedia": [
      {
       "type": "img",
-      "ratio": 0.58
+      "ratio": 0.53
+     },
+     {
+      "type": "img",
+      "ratio": 0.53
      },
      {
       "type": "img",
@@ -1036,7 +1027,7 @@
      "w": 768,
      "h": 1024
     },
-    "pageH": 5008,
+    "pageH": 4878,
     "margins": {
      "left": 31,
      "right": 31
@@ -1047,16 +1038,16 @@
       "tag": "section",
       "top": 115,
       "height": 645,
-      "words": 33,
-      "media": 1,
+      "words": 27,
+      "media": 2,
       "middle": 0,
       "heading": {
        "text": "Kecerdasan Buatan di Ruang Redaksi",
        "size": 42,
-       "tag": "h2"
+       "tag": "h1"
       },
-      "left": 14,
-      "right": 14,
+      "left": 31,
+      "right": 31,
       "textLeft": 55,
       "textRight": 70,
       "fullBleed": false,
@@ -1115,19 +1106,19 @@
       "sel": "section#kategori.section",
       "tag": "section",
       "top": 3517,
-      "height": 522,
+      "height": 392,
       "words": 36,
       "media": 0,
-      "middle": 0,
+      "middle": 116,
       "heading": {
        "text": "Jelajahi Kategori",
        "size": 31,
        "tag": "h2"
       },
       "left": 31,
-      "right": 240,
+      "right": 31,
       "textLeft": 31,
-      "textRight": 240,
+      "textRight": 31,
       "fullBleed": false,
       "footer": false,
       "hero": false,
@@ -1137,7 +1128,7 @@
      {
       "sel": "section#newsletter.section",
       "tag": "section",
-      "top": 4039,
+      "top": 3909,
       "height": 344,
       "words": 28,
       "media": 0,
@@ -1160,7 +1151,7 @@
      {
       "sel": "footer#kontak.site-footer",
       "tag": "footer",
-      "top": 4383,
+      "top": 4253,
       "height": 626,
       "words": 67,
       "media": 1,
@@ -1182,7 +1173,14 @@
      }
     ],
     "gaps": [],
-    "h1s": [],
+    "h1s": [
+     {
+      "text": "Kecerdasan Buatan di Ruang Redaksi",
+      "size": 42,
+      "top": 481,
+      "firstScreen": true
+     }
+    ],
     "edgeText": [],
     "edges": [
      {
@@ -1229,13 +1227,13 @@
     0.85,
     0.87,
     0.48,
-    0.73,
-    0.96,
+    0.6,
+    0.92,
     0.99
    ],
    "motion": {
-    "elements": 31,
-    "css": 10,
+    "elements": 25,
+    "css": 4,
     "transitions": 21,
     "scripted": 0,
     "videos": 0,
@@ -1247,13 +1245,13 @@
      "h": 844
     },
     "page": {
-     "height": 7362,
-     "screens": 8.7,
-     "words": 436,
+     "height": 7092,
+     "screens": 8.4,
+     "words": 431,
      "img": 14,
      "video": 0,
      "canvas": 0,
-     "svg": 36,
+     "svg": 26,
      "sections": 5,
      "horizontalOverflow": 0,
      "overflowCulprits": [],
@@ -1295,13 +1293,13 @@
      "align": "left",
      "position": "center",
      "widthRatio": 0.82,
-     "top": 274,
-     "tag": "h2",
+     "top": 298,
+     "tag": "h1",
      "kind": "heading"
     },
     "h1": {
-     "text": "",
-     "words": 0,
+     "text": "Kecerdasan Buatan di Ruang Redaksi",
+     "words": 5,
      "lines": 2,
      "size": 32,
      "font": "Playfair"
@@ -1324,8 +1322,8 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.82,
-      "top": 274,
-      "tag": "h2",
+      "top": 298,
+      "tag": "h1",
       "kind": "heading"
      },
      {
@@ -1413,6 +1411,174 @@
       "kind": "heading"
      },
      {
+      "text": "Berita",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 5132,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Teknologi",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.26,
+      "top": 5188,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Pendidikan",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 5244,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Pemerintahan",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 5299,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Ekonomi",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 5355,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Kesehatan",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 5410,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Opini",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 5466,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Semua Topik",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 5522,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
       "text": "Berita Pagi, Langsung ke Kotak Masuk",
       "words": 6,
       "chars": 36,
@@ -1429,30 +1595,30 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.77,
-      "top": 5941,
+      "top": 5671,
       "tag": "h2",
       "kind": "heading"
      }
     ],
     "headingSummary": {
-     "count": 6,
+     "count": 14,
      "maxLines": 2,
      "over2Lines": 0,
      "statements": 0,
      "centered": 0,
-     "medianWords": 2,
+     "medianWords": 1,
      "mixedFontHeadings": 0
     },
     "type": {
      "families": [
       {
        "family": "Instrument Sans",
-       "share": 0.78,
+       "share": 0.77,
        "mono": false
       },
       {
        "family": "Playfair",
-       "share": 0.22,
+       "share": 0.23,
        "mono": false
       }
      ],
@@ -1533,7 +1699,7 @@
       },
       {
        "color": "#0d2b4b",
-       "top": 6333,
+       "top": 6063,
        "hsl": {
         "h": 211,
         "s": 0.7,
@@ -1544,15 +1710,15 @@
      "textColors": [
       {
        "color": "#475569",
-       "share": 0.57
+       "share": 0.58
       },
       {
        "color": "#ffffff",
-       "share": 0.29
+       "share": 0.27
       },
       {
        "color": "#172b4d",
-       "share": 0.08
+       "share": 0.09
       },
       {
        "color": "#1769aa",
@@ -1564,21 +1730,21 @@
       }
      ],
      "button": {
-      "bg": "#ffffff",
+      "bg": "#f3f7fb",
       "hsl": {
-       "h": 0,
-       "s": 0,
-       "l": 1
+       "h": 210,
+       "s": 0.5,
+       "l": 0.97
       },
-      "fg": "#475569"
+      "fg": "#172b4d"
      },
      "lowContrast": []
     },
     "buttons": {
-     "count": 19,
-     "inHero": 10,
+     "count": 9,
+     "inHero": 8,
      "radius": 0,
-     "height": 81,
+     "height": 34,
      "withShadow": 0,
      "withGradient": 0,
      "mono": 0,
@@ -1603,7 +1769,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 8,
+     "squareMedia": 10,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -1612,7 +1778,15 @@
     "heroMedia": [
      {
       "type": "img",
-      "ratio": 0.56
+      "ratio": 0.53
+     },
+     {
+      "type": "img",
+      "ratio": 0.53
+     },
+     {
+      "type": "img",
+      "ratio": 0.53
      }
     ],
     "nav": {
@@ -1632,7 +1806,7 @@
      "w": 390,
      "h": 844
     },
-    "pageH": 7362,
+    "pageH": 7092,
     "margins": {
      "left": 16,
      "right": 16
@@ -1643,18 +1817,18 @@
       "tag": "section",
       "top": 115,
       "height": 534,
-      "words": 33,
+      "words": 27,
       "media": 1,
       "middle": 0,
       "heading": {
        "text": "Kecerdasan Buatan di Ruang Redaksi",
        "size": 32,
-       "tag": "h2"
+       "tag": "h1"
       },
-      "left": 11,
-      "right": 11,
+      "left": 16,
+      "right": 16,
       "textLeft": 36,
-      "textRight": 54,
+      "textRight": 45,
       "fullBleed": false,
       "footer": false,
       "hero": true,
@@ -1711,19 +1885,19 @@
       "sel": "section#kategori.section",
       "tag": "section",
       "top": 4969,
-      "height": 904,
+      "height": 634,
       "words": 36,
       "media": 0,
-      "middle": 0,
+      "middle": 3,
       "heading": {
        "text": "Jelajahi Kategori",
        "size": 26,
        "tag": "h2"
       },
       "left": 16,
-      "right": 86,
+      "right": 16,
       "textLeft": 16,
-      "textRight": 86,
+      "textRight": 16,
       "fullBleed": false,
       "footer": false,
       "hero": false,
@@ -1733,7 +1907,7 @@
      {
       "sel": "section#newsletter.section",
       "tag": "section",
-      "top": 5873,
+      "top": 5603,
       "height": 460,
       "words": 28,
       "media": 0,
@@ -1756,7 +1930,7 @@
      {
       "sel": "footer#kontak.site-footer",
       "tag": "footer",
-      "top": 6333,
+      "top": 6063,
       "height": 1029,
       "words": 67,
       "media": 1,
@@ -1778,7 +1952,14 @@
      }
     ],
     "gaps": [],
-    "h1s": [],
+    "h1s": [
+     {
+      "text": "Kecerdasan Buatan di Ruang Redaksi",
+      "size": 32,
+      "top": 298,
+      "firstScreen": true
+     }
+    ],
     "edgeText": [],
     "edges": [
      {
@@ -1812,11 +1993,11 @@
  ],
  "findings": [
   {
-   "level": "FAIL",
-   "id": "icon-cards",
+   "level": "WARN",
+   "id": "card-rows",
    "width": 1440,
-   "message": "1 row(s) of identical cards each topped with a small icon (8 cards).",
-   "fix": "Replace with one composed section from the direction: a narrative split, a list set in large type, or real imagery per item."
+   "message": "2 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid."
   },
   {
    "level": "WARN",
@@ -1831,24 +2012,6 @@
    "width": 1440,
    "message": "The sheet dealt Archivo and Archivo, but the page renders Instrument Sans, Playfair.",
    "fix": "Load the dealt face (the link on the sheet) and put it first in font-family. A build that falls back to a default face lands on the default look."
-  },
-  {
-   "level": "FAIL",
-   "id": "no-title",
-   "width": 1440,
-   "message": "The page has no visible h1.",
-   "fix": "Give the first screen a clear title in an h1 that says what this is (a name with what it does, the product with what it is for, the event with its date and place).",
-   "alsoAt": [
-    768,
-    390
-   ]
-  },
-  {
-   "level": "FAIL",
-   "id": "reduced-hidden",
-   "width": 1440,
-   "message": "With reduced motion requested, 15 text block(s) on the first screen stay invisible: \"Warta Nusantara\", \"Beranda\", \"Artikel Terbaru\", \"Pilihan Redaksi\"",
-   "fix": "Put every hidden starting state inside @media (prefers-reduced-motion: no-preference); the reduced page is the finished page (references/motion.md §8)."
   }
  ],
  "images": [

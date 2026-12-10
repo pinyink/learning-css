@@ -197,18 +197,13 @@
       position: relative; overflow: hidden; background: var(--ink);
       min-height: clamp(420px, 58vh, 600px);
     }
-    .slide {
-      position: absolute; inset: 0; opacity: 0; visibility: hidden;
-      pointer-events: none; z-index: 1;
-      transition: opacity 0.65s ease, visibility 0s linear 0.65s;
+    .hero-photo {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; opacity: 0; transition: opacity 0.7s ease; z-index: 1;
     }
-    .slide.is-active {
-      opacity: 1; visibility: visible; pointer-events: auto; z-index: 2;
-      transition: opacity 0.65s ease, visibility 0s;
-    }
-    .slide-media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .slide-scrim { position: absolute; inset: 0; background: rgba(9,28,50,0.3); }
-    .slide-body { position: absolute; inset: 0; display: flex; align-items: flex-end; }
+    .hero-photo.is-on { opacity: 1; }
+    .slide-scrim { position: absolute; inset: 0; background: rgba(9,28,50,0.3); z-index: 2; }
+    .slide-body { position: absolute; inset: 0; display: flex; align-items: flex-end; z-index: 3; }
     .slide-inner {
       width: min(100%, 760px);
       padding: clamp(20px, 3.2vw, 44px);
@@ -234,14 +229,14 @@
     }
     .slide-cat::before { content: ""; width: 18px; height: 3px; background: var(--accent); }
     .s-arrow {
-      position: absolute; top: 50%; transform: translateY(-50%); z-index: 5;
-      width: 44px; height: 44px; border: 0;
+      position: absolute; top: 16px; z-index: 5;
+      width: 42px; height: 42px; border: 0;
       display: grid; place-items: center;
-      background: rgba(255,255,255,0.16); color: #fff;
+      background: rgba(9,28,50,0.55); color: #fff;
       transition: background 0.2s ease, color 0.2s ease;
     }
     .s-arrow:hover { background: var(--accent); color: #08293F; }
-    .s-arrow.prev { left: 16px; }
+    .s-arrow.prev { right: 68px; }
     .s-arrow.next { right: 16px; }
     .s-dots { position: absolute; right: clamp(18px, 3vw, 36px); bottom: clamp(16px, 2.4vw, 26px); z-index: 5; display: flex; align-items: center; gap: 0.45rem; }
     .s-dot {
@@ -251,6 +246,7 @@
     }
     .s-dot.is-on { width: 26px; border-radius: 5px; background: var(--accent); }
 
+section[id] { scroll-margin-top: 84px; }
     .section { padding-block: clamp(40px, 5vw, 72px); }
     .section.alt { background: var(--white); }
     .sec-head {
@@ -356,28 +352,19 @@
     .rowtitle:hover { color: var(--blue); }
     .pick-date { font-size: var(--step-small); color: var(--body); }
 
-    .cat-grid { display: grid; gap: clamp(10px, 1.3vw, 16px); grid-template-columns: 1fr; }
+    .cat-grid { display: grid; gap: 0 clamp(32px, 6vw, 80px); grid-template-columns: 1fr; }
     .cat-item {
-      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-      background: var(--white); padding: clamp(16px, 1.7vw, 22px);
-      transition: background 0.25s ease, color 0.25s ease;
+      display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+      padding-block: clamp(14px, 1.8vw, 20px);
     }
-    .cat-item .cat-name {
-      display: block; font-family: "Playfair", Georgia, serif; font-weight: 700;
-      font-size: var(--step-card); line-height: 1.15; color: var(--head);
-      transition: color 0.25s ease;
+    .cat-name {
+      display: inline-block; font-family: "Playfair", Georgia, serif; font-weight: 700;
+      font-size: var(--step-feature); line-height: 1.15; color: var(--head);
+      transition: color 0.25s ease, transform 0.25s ease;
     }
-    .cat-item .cat-count { display: block; font-size: var(--step-small); color: var(--body); margin-top: 0.2rem; transition: color 0.25s ease; }
-    .cat-item .cat-arrow { width: 18px; height: 18px; color: var(--blue); transition: color 0.25s ease, transform 0.25s ease; }
-    .cat-item:hover { background: var(--ink); }
-    .cat-item:hover .cat-name { color: #fff; }
-    .cat-item:hover .cat-count { color: rgba(255,255,255,0.78); }
-    .cat-item:hover .cat-arrow { color: var(--accent-soft); transform: translateX(3px); }
-    .cat-item.cat-all { background: var(--ink); }
-    .cat-item.cat-all .cat-name { color: #fff; }
-    .cat-item.cat-all .cat-count { color: rgba(255,255,255,0.78); }
-    .cat-item.cat-all .cat-arrow { color: var(--accent-soft); }
-    .cat-item.cat-all:hover { background: var(--blue); }
+    .cat-count { font-size: var(--step-small); color: var(--body); white-space: nowrap; }
+    .cat-item:hover .cat-name { color: var(--blue); transform: translateX(6px); }
+    .cat-item.cat-all .cat-name { color: var(--blue); }
 
     .newsletter { background: var(--ink); color: #fff; padding: clamp(28px, 4vw, 52px); }
     .news-grid { display: grid; gap: clamp(22px, 3vw, 40px); grid-template-columns: 1fr; }
@@ -447,14 +434,13 @@
 
     @media (min-width: 576px) {
       .articles-grid { grid-template-columns: repeat(2, 1fr); }
-      .cat-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (min-width: 768px) {
+      .cat-grid { grid-template-columns: repeat(2, 1fr); }
       .f-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (min-width: 992px) {
       .articles-grid { grid-template-columns: repeat(3, 1fr); }
-      .cat-grid { grid-template-columns: repeat(4, 1fr); }
       .pick-grid { grid-template-columns: 1.1fr 0.9fr; }
       .news-grid { grid-template-columns: 1.05fr 0.95fr; align-items: center; }
       .f-grid { grid-template-columns: 1.15fr 0.8fr 1fr 1.1fr; }
@@ -462,21 +448,18 @@
     }
 
     @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
-    @keyframes drift { from { transform: scale(1.05); } to { transform: scale(1); } }
 
     @media (prefers-reduced-motion: no-preference) {
       .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s cubic-bezier(0.16, 0.84, 0.3, 1), transform 0.7s cubic-bezier(0.16, 0.84, 0.3, 1); }
       .reveal.in { opacity: 1; transform: none; }
-      .slide.is-active .slide-title { animation: rise 0.8s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
-      .slide.is-active .slide-desc { animation: rise 0.8s cubic-bezier(0.16, 0.84, 0.3, 1) 0.08s both; }
-      .slide.is-active .slide-meta { animation: rise 0.8s cubic-bezier(0.16, 0.84, 0.3, 1) 0.14s both; }
-      .slide.is-active .slide-cta { animation: rise 0.8s cubic-bezier(0.16, 0.84, 0.3, 1) 0.2s both; }
-      .slide.is-active .slide-media { animation: drift 12s ease-out both; }
+      .hero-copy.is-in > * { animation: rise 0.8s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
+      .hero-copy.is-in > *:nth-child(2) { animation-delay: 0.08s; }
+      .hero-copy.is-in > *:nth-child(3) { animation-delay: 0.14s; }
+      .hero-copy.is-in > *:nth-child(4) { animation-delay: 0.2s; }
     }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .slide.is-active .slide-media { animation: none; }
     }
 
     @media (max-width: 575.98px) {
@@ -579,7 +562,7 @@
   </div>
 </header>
 
-<div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNav" aria-labelledby="mobileNavLabel">
+<div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNav" aria-labelledby="mobileNavLabel" aria-hidden="true">
   <div class="offcanvas-header">
     <span class="brand-name" id="mobileNavLabel">Warta Nusantara</span>
     <button class="icon-btn" type="button" data-bs-dismiss="offcanvas" aria-label="Tutup menu">
@@ -613,62 +596,24 @@
   <section class="lead" aria-label="Sorotan utama">
     <div class="container">
       <div class="lead-slider" id="hero-slider" role="region" aria-roledescription="carousel" aria-label="Berita utama pilihan">
-        <article class="slide is-active" data-slide-index="0" aria-hidden="false">
-          <img class="slide-media" src="https://picsum.photos/id/344/1600/950" alt="Kota besar berkabut saat matahari terbenam sebagai latar liputan ekonomi digital">
-          <div class="slide-scrim"></div>
-          <div class="slide-body">
-            <div class="slide-inner">
-              <h1 class="slide-title">Ekonomi Digital Dorong Investasi Baru</h1>
-              <p class="slide-desc">Integrasi pembayaran lintas batas dan penguatan infrastruktur cloud mempercepat ekspansi perusahaan rintisan maupun korporasi nasional sepanjang kuartal akhir tahun.</p>
-              <div class="slide-meta">
-                <span class="slide-cat">Ekonomi</span>
-                <span>9 Desember 2026</span>
-                <span>Tim Ekonomi</span>
-              </div>
-              <button class="btn btn-accent slide-cta open-article-btn" type="button" data-article-id="hero-1">
-                Baca selengkapnya <svg class="ic"><use href="#i-arrow"/></svg>
-              </button>
+        <img class="hero-photo is-on" src="https://picsum.photos/id/344/1600/950" alt="Kota besar berkabut saat matahari terbenam sebagai latar liputan ekonomi digital">
+        <img class="hero-photo" src="https://picsum.photos/id/366/1600/950" alt="Meja kerja redaksi dengan keyboard dan cangkir kopi" loading="lazy">
+        <img class="hero-photo" src="https://picsum.photos/id/288/1600/950" alt="Panorama kota tua dengan gedung pemerintahan di tepi perairan" loading="lazy">
+        <div class="slide-scrim"></div>
+        <div class="slide-body">
+          <div class="slide-inner hero-copy is-in">
+            <h1 class="slide-title" id="hero-title">Ekonomi Digital Dorong Investasi Baru</h1>
+            <p class="slide-desc" id="hero-desc">Pembayaran lintas batas dan infrastruktur cloud mendorong ekspansi rintisan di kuartal akhir.</p>
+            <div class="slide-meta">
+              <span class="slide-cat" id="hero-cat">Ekonomi</span>
+              <span id="hero-date">9 Desember 2026</span>
+              <span id="hero-author">Tim Ekonomi</span>
             </div>
+            <button class="btn btn-accent slide-cta open-article-btn" type="button" id="hero-cta" data-article-id="hero-1">
+              Baca selengkapnya <svg class="ic"><use href="#i-arrow"/></svg>
+            </button>
           </div>
-        </article>
-
-        <article class="slide" data-slide-index="1" aria-hidden="true">
-          <img class="slide-media" src="https://picsum.photos/id/366/1600/950" alt="Meja kerja redaksi dengan keyboard dan cangkir kopi" loading="lazy">
-          <div class="slide-scrim"></div>
-          <div class="slide-body">
-            <div class="slide-inner">
-              <h2 class="slide-title">Kecerdasan Buatan di Ruang Redaksi</h2>
-              <p class="slide-desc">Lembaga riset dan media nasional memanfaatkan model bahasa lokal untuk verifikasi fakta serta transparansi arsip dokumen negara.</p>
-              <div class="slide-meta">
-                <span class="slide-cat">Teknologi</span>
-                <span>8 Desember 2026</span>
-                <span>Bagus Prasetyo</span>
-              </div>
-              <button class="btn btn-accent slide-cta open-article-btn" type="button" data-article-id="hero-2">
-                Baca selengkapnya <svg class="ic"><use href="#i-arrow"/></svg>
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <article class="slide" data-slide-index="2" aria-hidden="true">
-          <img class="slide-media" src="https://picsum.photos/id/288/1600/950" alt="Panorama kota tua dengan gedung pemerintahan di tepi perairan" loading="lazy">
-          <div class="slide-scrim"></div>
-          <div class="slide-body">
-            <div class="slide-inner">
-              <h2 class="slide-title">Koridor Terpadu Kurangi Kepadatan</h2>
-              <p class="slide-desc">Integrasi tarif dan jadwal antar-moda angkutan massal mencatat kenaikan penumpang harian sebesar 28 persen dalam enam bulan terakhir.</p>
-              <div class="slide-meta">
-                <span class="slide-cat">Pemerintahan</span>
-                <span>7 Desember 2026</span>
-                <span>Arif Budiman</span>
-              </div>
-              <button class="btn btn-accent slide-cta open-article-btn" type="button" data-article-id="hero-3">
-                Baca selengkapnya <svg class="ic"><use href="#i-arrow"/></svg>
-              </button>
-            </div>
-          </div>
-        </article>
+        </div>
 
         <button class="s-arrow prev" id="hero-prev-btn" type="button" aria-label="Slide sebelumnya">
           <svg class="ic"><use href="#i-left"/></svg>
@@ -873,36 +818,28 @@
 
       <div class="cat-grid">
         <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Berita">
-          <span><span class="cat-name">Berita</span><span class="cat-count">128 artikel</span></span>
-          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+          <span class="cat-name">Berita</span><span class="cat-count">128 artikel</span>
         </a>
         <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Teknologi">
-          <span><span class="cat-name">Teknologi</span><span class="cat-count">64 artikel</span></span>
-          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+          <span class="cat-name">Teknologi</span><span class="cat-count">64 artikel</span>
         </a>
         <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Pendidikan">
-          <span><span class="cat-name">Pendidikan</span><span class="cat-count">49 artikel</span></span>
-          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+          <span class="cat-name">Pendidikan</span><span class="cat-count">49 artikel</span>
         </a>
         <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Pemerintahan">
-          <span><span class="cat-name">Pemerintahan</span><span class="cat-count">53 artikel</span></span>
-          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+          <span class="cat-name">Pemerintahan</span><span class="cat-count">53 artikel</span>
         </a>
         <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Ekonomi">
-          <span><span class="cat-name">Ekonomi</span><span class="cat-count">87 artikel</span></span>
-          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+          <span class="cat-name">Ekonomi</span><span class="cat-count">87 artikel</span>
         </a>
         <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Kesehatan">
-          <span><span class="cat-name">Kesehatan</span><span class="cat-count">41 artikel</span></span>
-          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+          <span class="cat-name">Kesehatan</span><span class="cat-count">41 artikel</span>
         </a>
         <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Opini">
-          <span><span class="cat-name">Opini</span><span class="cat-count">36 artikel</span></span>
-          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+          <span class="cat-name">Opini</span><span class="cat-count">36 artikel</span>
         </a>
         <a class="cat-item cat-all reveal" href="#artikel-terbaru" data-filter-category="Semua">
-          <span><span class="cat-name">Semua Topik</span><span class="cat-count">458 artikel</span></span>
-          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+          <span class="cat-name">Semua Topik</span><span class="cat-count">458 artikel</span>
         </a>
       </div>
     </div>
@@ -1025,24 +962,71 @@
   onScroll();
 
   var slider = document.getElementById('hero-slider');
-  var slides = Array.prototype.slice.call(document.querySelectorAll('#hero-slider .slide'));
+  var photos = Array.prototype.slice.call(document.querySelectorAll('#hero-slider .hero-photo'));
   var dots = Array.prototype.slice.call(document.querySelectorAll('#hero-slider .s-dot'));
+  var heroCopy = document.querySelector('#hero-slider .hero-copy');
+  var heroTitle = document.getElementById('hero-title');
+  var heroDesc = document.getElementById('hero-desc');
+  var heroCat = document.getElementById('hero-cat');
+  var heroDate = document.getElementById('hero-date');
+  var heroAuthor = document.getElementById('hero-author');
+  var heroCta = document.getElementById('hero-cta');
+  var heroStories = [
+    {
+      id: 'hero-1',
+      title: 'Ekonomi Digital Dorong Investasi Baru',
+      desc: 'Pembayaran lintas batas dan infrastruktur cloud mendorong ekspansi rintisan di kuartal akhir.',
+      cat: 'Ekonomi',
+      date: '9 Desember 2026',
+      author: 'Tim Ekonomi'
+    },
+    {
+      id: 'hero-2',
+      title: 'Kecerdasan Buatan di Ruang Redaksi',
+      desc: 'Model bahasa lokal dipakai untuk verifikasi fakta dan transparansi arsip dokumen negara.',
+      cat: 'Teknologi',
+      date: '8 Desember 2026',
+      author: 'Bagus Prasetyo'
+    },
+    {
+      id: 'hero-3',
+      title: 'Koridor Terpadu Kurangi Kepadatan',
+      desc: 'Integrasi tarif antar-moda menaikkan penumpang harian 28 persen dalam enam bulan terakhir.',
+      cat: 'Pemerintahan',
+      date: '7 Desember 2026',
+      author: 'Arif Budiman'
+    }
+  ];
+  var slideCount = Math.min(photos.length, heroStories.length);
   var current = 0;
   var timer = null;
 
-  function showSlide(index) {
-    if (!slides.length) return;
-    current = (index + slides.length) % slides.length;
-    slides.forEach(function (slide, i) {
-      var on = i === current;
-      slide.classList.toggle('is-active', on);
-      slide.setAttribute('aria-hidden', on ? 'false' : 'true');
-    });
+  function renderHero() {
+    var story = heroStories[current];
+    if (!story) return;
+    photos.forEach(function (img, i) { img.classList.toggle('is-on', i === current); });
+    if (heroTitle) heroTitle.textContent = story.title;
+    if (heroDesc) heroDesc.textContent = story.desc;
+    if (heroCat) heroCat.textContent = story.cat;
+    if (heroDate) heroDate.textContent = story.date;
+    if (heroAuthor) heroAuthor.textContent = story.author;
+    if (heroCta) heroCta.setAttribute('data-article-id', story.id);
     dots.forEach(function (dot, i) {
       var on = i === current;
       dot.classList.toggle('is-on', on);
       dot.setAttribute('aria-selected', on ? 'true' : 'false');
     });
+    if (heroCopy && !reduceMotion.matches) {
+      heroCopy.classList.remove('is-in');
+      void heroCopy.offsetWidth;
+      heroCopy.classList.add('is-in');
+    }
+  }
+
+  function showSlide(index) {
+    if (!slideCount) return;
+    current = (index + slideCount) % slideCount;
+    renderHero();
   }
 
   function stopAuto() {
@@ -1051,7 +1035,7 @@
 
   function startAuto() {
     stopAuto();
-    if (slides.length > 1) {
+    if (slideCount > 1) {
       timer = window.setInterval(function () { showSlide(current + 1); }, 5500);
     }
   }
@@ -1086,6 +1070,16 @@
   if (searchClose && searchPanel && window.bootstrap) {
     searchClose.addEventListener('click', function () {
       bootstrap.Collapse.getOrCreateInstance(searchPanel).hide();
+    });
+  }
+
+  var mobileNavEl = document.getElementById('mobileNav');
+  if (mobileNavEl) {
+    mobileNavEl.addEventListener('show.bs.offcanvas', function () {
+      mobileNavEl.removeAttribute('aria-hidden');
+    });
+    mobileNavEl.addEventListener('hidden.bs.offcanvas', function () {
+      mobileNavEl.setAttribute('aria-hidden', 'true');
     });
   }
 
@@ -1248,7 +1242,7 @@
       author: 'Arif Budiman',
       date: '7 Desember 2026',
       img: '288',
-      body: 'Integrasi tarif dan jadwal antar-moda angkutan massal mencatat kenaikan penumpang harian sebesar 28 persen dalam enam bulan terakhir. Pemerintah daerah menyiapkan penambahan armada dan fasilitas perpindahan antarmoda di simpul-simpul terpadat.'
+      body: 'Integrasi tarif antar-moda menaikkan penumpang harian 28 persen dalam enam bulan terakhir. Pemerintah daerah menyiapkan penambahan armada dan fasilitas perpindahan antarmoda di simpul-simpul terpadat.'
     },
     'art-1': {
       title: 'Kurikulum Literasi Data Masuk Kampus Negeri',
