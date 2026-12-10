@@ -1,0 +1,2030 @@
+{
+ "url": "index3.html",
+ "at": "2026-12-10T06:15:58.049Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.64,
+    0.77,
+    0.79,
+    0.37,
+    0.75
+   ],
+   "motion": {
+    "elements": 25,
+    "css": 4,
+    "transitions": 21,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 4231,
+     "screens": 4.7,
+     "words": 449,
+     "img": 14,
+     "video": 0,
+     "canvas": 0,
+     "svg": 26,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 10,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "950",
+      "950",
+      "950",
+      "500",
+      "500",
+      "500",
+      "500",
+      "500"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Kecerdasan Buatan di Ruang Redaksi",
+     "words": 5,
+     "chars": 34,
+     "lines": 2,
+     "size": 52,
+     "vw": 3.6,
+     "font": "Roboto",
+     "weight": 700,
+     "tracking": -0.02,
+     "leading": 1.03,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.47,
+     "top": 350,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Kecerdasan Buatan di Ruang Redaksi",
+     "words": 5,
+     "lines": 2,
+     "size": 52,
+     "font": "Roboto"
+    },
+    "headings": [
+     {
+      "text": "Kecerdasan Buatan di Ruang Redaksi",
+      "words": 5,
+      "chars": 34,
+      "lines": 2,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 350,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Artikel Terbaru",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 2.7,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 787,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pilihan Redaksi",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 2.7,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 2080,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Jelajahi Kategori",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 2.7,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 2930,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Berita Pagi, Langsung ke Kotak Masuk",
+      "words": 6,
+      "chars": 36,
+      "lines": 2,
+      "size": 38.4,
+      "vw": 2.7,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 3515,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 5,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Roboto",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      16,
+      20,
+      24,
+      38,
+      52
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Roboto",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 75,
+     "max": {
+      "size": 52,
+      "vw": 3.6,
+      "font": "Roboto",
+      "text": "Kecerdasan Buatan di Ruang Redaksi"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f7fb",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.5,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#123b66",
+       "top": 149,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.24
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 2008,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f3f7fb",
+       "top": 2191,
+       "hsl": {
+        "h": 210,
+        "s": 0.5,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#0d2b4b",
+       "top": 3786,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.17
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#475569",
+       "share": 0.58
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.28
+      },
+      {
+       "color": "#172b4d",
+       "share": 0.08
+      },
+      {
+       "color": "#1769aa",
+       "share": 0.04
+      },
+      {
+       "color": "#123b66",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#f3f7fb",
+      "hsl": {
+       "h": 210,
+       "s": 0.5,
+       "l": 0.97
+      },
+      "fg": "#172b4d"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 10,
+     "inHero": 9,
+     "radius": 0,
+     "height": 34,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Langsung ke artikel terbaru",
+      "Langganan",
+      "Baca selengkapnya"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 10,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 899
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 2191
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.49
+     },
+     {
+      "type": "img",
+      "ratio": 0.49
+     },
+     {
+      "type": "img",
+      "ratio": 0.49
+     }
+    ],
+    "nav": {
+     "links": 6,
+     "fixed": true,
+     "height": 74,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "roboto"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 4231,
+    "margins": {
+     "left": 108,
+     "right": 108
+    },
+    "sections": [
+     {
+      "sel": "section.lead",
+      "tag": "section",
+      "top": 115,
+      "height": 600,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Kecerdasan Buatan di Ruang Redaksi",
+       "size": 52,
+       "tag": "h1"
+      },
+      "left": 108,
+      "right": 108,
+      "textLeft": 152,
+      "textRight": 820,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#artikel-terbaru.section",
+      "tag": "section",
+      "top": 715,
+      "height": 1293,
+      "words": 196,
+      "media": 6,
+      "middle": 30,
+      "heading": {
+       "text": "Artikel Terbaru",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 108,
+      "right": 108,
+      "textLeft": 108,
+      "textRight": 130,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#pilihan-redaksi.section.alt",
+      "tag": "section",
+      "top": 2008,
+      "height": 850,
+      "words": 102,
+      "media": 1,
+      "middle": 40,
+      "heading": {
+       "text": "Pilihan Redaksi",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 108,
+      "right": 188,
+      "textLeft": 108,
+      "textRight": 188,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#kategori.section",
+      "tag": "section",
+      "top": 2858,
+      "height": 533,
+      "words": 36,
+      "media": 0,
+      "middle": 355,
+      "heading": {
+       "text": "Jelajahi Kategori",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 108,
+      "right": 108,
+      "textLeft": 108,
+      "textRight": 108,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter.section",
+      "tag": "section",
+      "top": 3391,
+      "height": 395,
+      "words": 28,
+      "media": 0,
+      "middle": 177,
+      "heading": {
+       "text": "Berita Pagi, Langsung ke Kotak Masuk",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 160,
+      "right": 160,
+      "textLeft": 160,
+      "textRight": 178,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#kontak.site-footer",
+      "tag": "footer",
+      "top": 3786,
+      "height": 445,
+      "words": 67,
+      "media": 1,
+      "middle": 163,
+      "heading": {
+       "text": "Tautan Cepat",
+       "size": 14,
+       "tag": "h3"
+      },
+      "left": 108,
+      "right": 108,
+      "textLeft": 108,
+      "textRight": 108,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Kecerdasan Buatan di Ruang Redaksi",
+      "size": 52,
+      "top": 350,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 130,
+      "n": 6
+     },
+     {
+      "x": 108,
+      "n": 5
+     },
+     {
+      "x": 152,
+      "n": 4
+     },
+     {
+      "x": 548,
+      "n": 4
+     },
+     {
+      "x": 966,
+      "n": 4
+     },
+     {
+      "x": 938,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 26,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.08,
+    "voidBox": {
+     "x": 600,
+     "y": 720,
+     "w": 840,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.85,
+    0.92,
+    0.79,
+    0.43,
+    0.89
+   ],
+   "motion": {
+    "elements": 25,
+    "css": 4,
+    "transitions": 21,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 4886,
+     "screens": 4.8,
+     "words": 442,
+     "img": 14,
+     "video": 0,
+     "canvas": 0,
+     "svg": 26,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 10,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "950",
+      "950",
+      "950",
+      "500",
+      "500",
+      "500",
+      "500",
+      "500"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Kecerdasan Buatan di Ruang Redaksi",
+     "words": 5,
+     "chars": 34,
+     "lines": 2,
+     "size": 42.2,
+     "vw": 5.5,
+     "font": "Roboto",
+     "weight": 700,
+     "tracking": -0.02,
+     "leading": 1.03,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.86,
+     "top": 437,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Kecerdasan Buatan di Ruang Redaksi",
+     "words": 5,
+     "lines": 2,
+     "size": 42.2,
+     "font": "Roboto"
+    },
+    "headings": [
+     {
+      "text": "Kecerdasan Buatan di Ruang Redaksi",
+      "words": 5,
+      "chars": 34,
+      "lines": 2,
+      "size": 42.2,
+      "vw": 5.5,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 437,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Artikel Terbaru",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 30.8,
+      "vw": 4,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.59,
+      "top": 800,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pilihan Redaksi",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 30.8,
+      "vw": 4,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.61,
+      "top": 2410,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Jelajahi Kategori",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 30.8,
+      "vw": 4,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.52,
+      "top": 3557,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Berita Pagi, Langsung ke Kotak Masuk",
+      "words": 6,
+      "chars": 36,
+      "lines": 1,
+      "size": 30.8,
+      "vw": 4,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.84,
+      "top": 3987,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 5,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Roboto",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      16,
+      20,
+      24,
+      31,
+      42
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Roboto",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 84,
+     "max": {
+      "size": 42.2,
+      "vw": 5.5,
+      "font": "Roboto",
+      "text": "Kecerdasan Buatan di Ruang Redaksi"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f7fb",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.5,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#123b66",
+       "top": 135,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.24
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 2370,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f3f7fb",
+       "top": 2500,
+       "hsl": {
+        "h": 210,
+        "s": 0.5,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#dfe7f0",
+       "top": 2500,
+       "hsl": {
+        "h": 212,
+        "s": 0.36,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#0d2b4b",
+       "top": 4260,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.17
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#475569",
+       "share": 0.57
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.28
+      },
+      {
+       "color": "#172b4d",
+       "share": 0.08
+      },
+      {
+       "color": "#1769aa",
+       "share": 0.04
+      },
+      {
+       "color": "#123b66",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#f3f7fb",
+      "hsl": {
+       "h": 210,
+       "s": 0.5,
+       "l": 0.97
+      },
+      "fg": "#172b4d"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 10,
+     "inHero": 9,
+     "radius": 0,
+     "height": 34,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Langsung ke artikel terbaru",
+      "Langganan",
+      "Baca selengkapnya"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 10,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 889
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.53
+     },
+     {
+      "type": "img",
+      "ratio": 0.53
+     },
+     {
+      "type": "img",
+      "ratio": 0.53
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 74,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "roboto"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 4886,
+    "margins": {
+     "left": 31,
+     "right": 31
+    },
+    "sections": [
+     {
+      "sel": "section.lead",
+      "tag": "section",
+      "top": 115,
+      "height": 645,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Kecerdasan Buatan di Ruang Redaksi",
+       "size": 42,
+       "tag": "h1"
+      },
+      "left": 31,
+      "right": 31,
+      "textLeft": 55,
+      "textRight": 245,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#artikel-terbaru.section",
+      "tag": "section",
+      "top": 760,
+      "height": 1611,
+      "words": 196,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Artikel Terbaru",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 47,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#pilihan-redaksi.section.alt",
+      "tag": "section",
+      "top": 2370,
+      "height": 1147,
+      "words": 102,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Pilihan Redaksi",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 70,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#kategori.section",
+      "tag": "section",
+      "top": 3517,
+      "height": 399,
+      "words": 36,
+      "media": 0,
+      "middle": 113,
+      "heading": {
+       "text": "Jelajahi Kategori",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter.section",
+      "tag": "section",
+      "top": 3916,
+      "height": 344,
+      "words": 28,
+      "media": 0,
+      "middle": 8,
+      "heading": {
+       "text": "Berita Pagi, Langsung ke Kotak Masuk",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 61,
+      "right": 61,
+      "textLeft": 61,
+      "textRight": 80,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#kontak.site-footer",
+      "tag": "footer",
+      "top": 4260,
+      "height": 626,
+      "words": 67,
+      "media": 1,
+      "middle": 45,
+      "heading": {
+       "text": "Tautan Cepat",
+       "size": 14,
+       "tag": "h3"
+      },
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Kecerdasan Buatan di Ruang Redaksi",
+      "size": 42,
+      "top": 437,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 47,
+      "n": 10
+     },
+     {
+      "x": 409,
+      "n": 6
+     },
+     {
+      "x": 31,
+      "n": 5
+     },
+     {
+      "x": 175,
+      "n": 3
+     },
+     {
+      "x": 61,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 26,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.72,
+    0.85,
+    0.8,
+    0.85,
+    0.87,
+    0.69,
+    0.36,
+    0.93,
+    0.99
+   ],
+   "motion": {
+    "elements": 25,
+    "css": 4,
+    "transitions": 21,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 7082,
+     "screens": 8.4,
+     "words": 430,
+     "img": 14,
+     "video": 0,
+     "canvas": 0,
+     "svg": 26,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 10,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "950",
+      "950",
+      "950",
+      "500",
+      "500",
+      "500",
+      "500",
+      "500"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Kecerdasan Buatan di Ruang Redaksi",
+     "words": 5,
+     "chars": 34,
+     "lines": 2,
+     "size": 32,
+     "vw": 8.2,
+     "font": "Roboto",
+     "weight": 700,
+     "tracking": -0.02,
+     "leading": 1.03,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.82,
+     "top": 298,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Kecerdasan Buatan di Ruang Redaksi",
+     "words": 5,
+     "lines": 2,
+     "size": 32,
+     "font": "Roboto"
+    },
+    "headings": [
+     {
+      "text": "Kecerdasan Buatan di Ruang Redaksi",
+      "words": 5,
+      "chars": 34,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.82,
+      "top": 298,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Artikel Terbaru",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 689,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pilihan Redaksi",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3844,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Transisi Industri 2027 dan Kesiapan SDM",
+      "words": 6,
+      "chars": 39,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.24,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 4172,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Jelajahi Kategori",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4984,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Berita",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.17,
+      "top": 5108,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Teknologi",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.27,
+      "top": 5165,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Pendidikan",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 5222,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Pemerintahan",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 5280,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Ekonomi",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 5337,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Kesehatan",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 5395,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Opini",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 5452,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Semua Topik",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 5509,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Berita Pagi, Langsung ke Kotak Masuk",
+      "words": 6,
+      "chars": 36,
+      "lines": 2,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Roboto",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 5661,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 14,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Roboto",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      16,
+      20,
+      24,
+      26,
+      32
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Roboto",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 40,
+     "max": {
+      "size": 32,
+      "vw": 8.2,
+      "font": "Roboto",
+      "text": "Kecerdasan Buatan di Ruang Redaksi"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f7fb",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.5,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#123b66",
+       "top": 133,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.24
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 836,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f3f7fb",
+       "top": 3953,
+       "hsl": {
+        "h": 210,
+        "s": 0.5,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#0d2b4b",
+       "top": 6053,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.17
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#475569",
+       "share": 0.58
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.27
+      },
+      {
+       "color": "#172b4d",
+       "share": 0.09
+      },
+      {
+       "color": "#1769aa",
+       "share": 0.04
+      },
+      {
+       "color": "#123b66",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#f3f7fb",
+      "hsl": {
+       "h": 210,
+       "s": 0.5,
+       "l": 0.97
+      },
+      "fg": "#172b4d"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 8,
+     "radius": 0,
+     "height": 34,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Langsung ke artikel terbaru",
+      "Baca selengkapnya"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 10,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.53
+     },
+     {
+      "type": "img",
+      "ratio": 0.53
+     },
+     {
+      "type": "img",
+      "ratio": 0.53
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 74,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "roboto"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 7082,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section.lead",
+      "tag": "section",
+      "top": 115,
+      "height": 534,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Kecerdasan Buatan di Ruang Redaksi",
+       "size": 32,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 36,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#artikel-terbaru.section",
+      "tag": "section",
+      "top": 649,
+      "height": 3155,
+      "words": 196,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Artikel Terbaru",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#pilihan-redaksi.section.alt",
+      "tag": "section",
+      "top": 3804,
+      "height": 1141,
+      "words": 102,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Pilihan Redaksi",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#kategori.section",
+      "tag": "section",
+      "top": 4944,
+      "height": 648,
+      "words": 36,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Jelajahi Kategori",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter.section",
+      "tag": "section",
+      "top": 5593,
+      "height": 460,
+      "words": 28,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Berita Pagi, Langsung ke Kotak Masuk",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 44,
+      "right": 44,
+      "textLeft": 44,
+      "textRight": 46,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#kontak.site-footer",
+      "tag": "footer",
+      "top": 6053,
+      "height": 1029,
+      "words": 67,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Tautan Cepat",
+       "size": 14,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Kecerdasan Buatan di Ruang Redaksi",
+      "size": 32,
+      "top": 298,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 32,
+      "n": 16
+     },
+     {
+      "x": 16,
+      "n": 5
+     },
+     {
+      "x": 136,
+      "n": 3
+     },
+     {
+      "x": 44,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 26,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 1440,
+   "message": "2 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "font-not-dealt",
+   "width": 1440,
+   "message": "The sheet dealt Archivo and Archivo, but the page renders Roboto.",
+   "fix": "Load the dealt face (the link on the sheet) and put it first in font-family. A build that falls back to a default face lands on the default look."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-roboto\\desktop-fold.jpg",
+   "pages": [
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-roboto\\desktop-page-01.jpg",
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-roboto\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-roboto\\tablet-fold.jpg",
+   "pages": [
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-roboto\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-roboto\\mobile-fold.jpg",
+   "pages": [
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-roboto\\mobile-page-01.jpg",
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-roboto\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
