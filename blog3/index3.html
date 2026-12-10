@@ -1,4 +1,6 @@
-<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+<!DOCTYPE html>
+<html lang="id">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Warta Nusantara — Portal Berita Digital &amp; Blog Editorial Modern</title>
@@ -7,1365 +9,1379 @@
   <meta property="og:description" content="Jurnalisme jernih dan perspektif terpercaya seputar isu nasional, ekonomi digital, teknologi, dan kebijakan publik.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="id_ID">
+  <meta name="theme-color" content="#123B66">
 
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config" data-stitch-original-src="a4d09ebbd9342118===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
-globalThis.tailwind = globalThis.tailwind || {};
-globalThis.tailwind.config = {
-  darkMode: 'class',
-  theme: {
-    extend: {
-      colors: {
-        'primary': '#123B66',
-        'on-primary': '#FFFFFF',
-        'primary-blue': '#1769AA',
-        'on-primary-blue': '#FFFFFF',
-        'primary-container': '#D3E3FF',
-        'on-primary-container': '#001C39',
-        'accent': '#36A9E1',
-        'on-accent': '#001E2D',
-        'accent-tint': '#E4F3FF',
-        'on-accent-tint': '#00344B',
-        'background': '#F3F7FB',
-        'on-background': '#172B4D',
-        'surface': '#FFFFFF',
-        'on-surface': '#172B4D',
-        'on-surface-variant': '#475569',
-        'surface-container': '#EDF1F5',
-        'outline': '#E2E8F0',
-        'outline-strong': '#CBD5E1',
-        'success': '#0F766E',
-        'on-success': '#FFFFFF',
-        'error': '#BA1A1A',
-        'on-error': '#FFFFFF',
-      },
-      borderRadius: {
-        'sm': '4px',
-        'DEFAULT': '8px',
-        'md': '12px',
-        'lg': '16px',
-        'xl': '24px',
-        'full': '9999px',
-      },
-      spacing: {
-        'xs': '4px',
-        'sm': '8px',
-        'md': '16px',
-        'lg': '24px',
-        'xl': '32px',
-        '2xl': '48px',
-        '3xl': '64px',
-      },
-      fontFamily: {
-        'display': ['"Playfair"', 'sans-serif'],
-        'headline': ['"Playfair"', 'sans-serif'],
-        'title': ['"Instrument Sans"', 'sans-serif'],
-        'body': ['"Instrument Sans"', 'sans-serif'],
-        'label': ['"Instrument Sans"', 'sans-serif'],
-        'mono': ['"Source Code Pro"', 'monospace'],
-      },
-      fontSize: {
-        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
-        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
-        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
-        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
-        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
-        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
-        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
-        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
-        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
-        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
-        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
-      },
-      transitionDuration: {
-        'state-change': '150ms',
-        'surface-enter': '250ms',
-        'slide-transition': '450ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'surface-enter': '0ms',
-        'slide-transition': '0ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'ease-out',
-        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
-        'slide-transition': 'cubic-bezier(0.22, 1, 0.36, 1)',
-      },
-    },
-  },
-};
-if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
-</script>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Playfair:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Playfair:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
   <style>
-    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
-      display: inline-block;
-      width: 1em;
-      height: 1em;
-      line-height: 1 !important;
-      box-sizing: content-box;
-      overflow: hidden;
-      white-space: nowrap;
-      direction: ltr;
-      vertical-align: middle;
+    :root {
+      --ink: #123B66;
+      --blue: #1769AA;
+      --accent: #36A9E1;
+      --accent-soft: #8ED4F2;
+      --bg: #F3F7FB;
+      --white: #FFFFFF;
+      --deep: #0D2B4B;
+      --head: #172B4D;
+      --body: #475569;
+      --step-display: clamp(2rem, 1.15rem + 3.1vw, 3.25rem);
+      --step-head: clamp(1.6rem, 1.25rem + 1.4vw, 2.4rem);
+      --step-feature: 1.5rem;
+      --step-card: 1.25rem;
+      --step-body: 1rem;
+      --step-small: 0.875rem;
+      --pad: clamp(16px, 4vw, 48px);
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: var(--step-body);
+      line-height: 1.6;
+      color: var(--body);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    h1, h2, h3, h4 {
+      font-family: "Playfair", Georgia, "Times New Roman", serif;
+      color: var(--head);
+      font-weight: 700;
+      letter-spacing: -0.012em;
+      margin: 0;
+      text-wrap: balance;
+    }
+    p { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    button { font-family: inherit; }
+    ::selection { background: #CDE6F5; color: var(--ink); }
+
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .container {
+      width: 100%;
+      max-width: 1320px;
+      margin-inline: auto;
+      padding-inline: var(--pad);
+    }
+
+    .skip {
+      position: absolute; left: -9999px; top: 0; z-index: 2100;
+      background: var(--white); color: var(--ink); padding: 0.65rem 1rem; font-weight: 600;
+    }
+    .skip:focus { left: 12px; top: 12px; }
+
+    .ic {
+      width: 1.15em; height: 1.15em; flex: 0 0 auto;
+      fill: none; stroke: currentColor; stroke-width: 1.8;
+      stroke-linecap: round; stroke-linejoin: round;
+      vertical-align: -0.125em;
+    }
+
+    .btn {
+      border: 0; border-radius: 0;
+      font-family: inherit; font-size: var(--step-small); font-weight: 600;
+      padding: 0.72rem 1.15rem;
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-ink { background: var(--ink); color: #fff; }
+    .btn-ink:hover { background: var(--blue); color: #fff; }
+    .btn-accent { background: var(--accent); color: #08293F; }
+    .btn-accent:hover { background: var(--white); color: var(--ink); }
+
+    .icon-btn {
+      width: 40px; height: 40px; border: 0;
+      display: grid; place-items: center;
+      background: var(--bg); color: var(--head);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .icon-btn:hover { background: var(--ink); color: #fff; }
+
+    .link-arrow {
+      border: 0; background: none; padding: 0;
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      font-size: var(--step-small); font-weight: 600; color: var(--blue);
+      transition: gap 0.2s ease, color 0.2s ease;
+    }
+    .link-arrow:hover { gap: 0.65rem; color: var(--ink); }
+
+    .soc { display: flex; align-items: center; gap: 0.5rem; }
+    .soc a {
+      width: 30px; height: 30px; display: grid; place-items: center;
+      color: rgba(255,255,255,0.86);
+      transition: color 0.2s ease, background 0.2s ease;
+    }
+    .soc a:hover { color: var(--accent-soft); }
+    .soc .ic { width: 15px; height: 15px; }
+
+    .topbar { background: var(--ink); color: rgba(255,255,255,0.82); }
+    .topbar .container {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.5rem 1.5rem; flex-wrap: wrap; min-height: 40px;
+      padding-block: 0.35rem; font-size: var(--step-small);
+    }
+    .tb-left { display: flex; align-items: center; gap: 0.55rem 1rem; flex-wrap: wrap; }
+    .tb-date { display: inline-flex; align-items: center; gap: 0.45rem; color: #fff; }
+    .tb-edition { color: rgba(255,255,255,0.8); }
+
+    .nav-wrap { position: sticky; top: 0; z-index: 1030; background: var(--white); transition: box-shadow 0.25s ease; }
+    .nav-wrap.stuck { box-shadow: 0 12px 30px rgba(18,59,102,0.12); /* taste-skill-ignore */ }
+    .nav-inner { display: flex; align-items: center; gap: 1.25rem; min-height: 74px; }
+
+    .brand { display: inline-flex; align-items: center; gap: 0.7rem; flex: 0 0 auto; }
+    .brand-mark {
+      width: 36px; height: 36px; display: grid; place-items: center;
+      background: var(--ink); color: #fff;
+      font-family: "Playfair", Georgia, serif; font-weight: 700;
+      font-size: var(--step-card); line-height: 1;
+    }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+    .brand-name {
+      font-family: "Playfair", Georgia, serif; font-weight: 700;
+      font-size: var(--step-card); color: var(--ink); letter-spacing: -0.015em;
+    }
+    .brand-tag { font-size: var(--step-small); color: var(--body); margin-top: 3px; }
+
+    .nav { display: flex; align-items: center; gap: 1.5rem; margin-left: auto; }
+    .navlink {
+      position: relative; border: 0; background: none; padding: 0.4rem 0;
+      font-size: var(--step-small); font-weight: 500; color: var(--body);
+      display: inline-flex; align-items: center; gap: 0.25rem;
+      transition: color 0.2s ease;
+    }
+    .navlink:hover, .navlink.active { color: var(--ink); }
+    .navlink.active::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: -2px;
+      height: 2px; background: var(--accent);
+    }
+    .navlink .ic { width: 14px; height: 14px; transition: transform 0.2s ease; }
+    .dropdown-toggle::after { display: none; }
+    .dropdown-menu {
+      border: 0; border-radius: 0; padding: 0.4rem 0;
+      box-shadow: 0 20px 45px rgba(18,59,102,0.16); /* taste-skill-ignore */ min-width: 12rem;
+      margin-top: 0.5rem;
+    }
+    .dropdown-item {
+      font-size: var(--step-small); font-weight: 500; color: var(--body);
+      padding: 0.55rem 1.1rem;
+    }
+    .dropdown-item:hover, .dropdown-item:focus { background: #E4F3FF; color: var(--ink); }
+
+    .nav-actions { display: flex; align-items: center; gap: 0.5rem; margin-left: auto; }
+    .nav .nav-actions { margin-left: 0.5rem; }
+    @media (min-width: 992px) { .nav-actions { margin-left: 0.75rem; } }
+
+    .search-panel { background: var(--bg); padding-block: 0.9rem 1.1rem; }
+    .search-form { display: flex; align-items: stretch; gap: 0.5rem; flex-wrap: wrap; }
+    .search-field {
+      flex: 1 1 240px; display: flex; align-items: center; gap: 0.6rem;
+      background: var(--white); padding: 0 0.9rem;
+    }
+    .search-field .ic { width: 17px; height: 17px; color: var(--body); }
+    .search-field input {
+      flex: 1; border: 0; background: none; padding: 0.75rem 0;
+      font-size: var(--step-body); color: var(--head);
+    }
+    .search-field input:focus { outline: none; }
+    .search-field:focus-within { outline: 2px solid var(--accent); outline-offset: 0; }
+    .search-field input::placeholder { color: #7A8CA3; }
+
+    .lead { padding-block: clamp(18px, 2.6vw, 34px) clamp(26px, 4vw, 44px); }
+    .lead-slider {
+      position: relative; overflow: hidden; background: var(--ink);
+      min-height: clamp(420px, 58vh, 600px);
+    }
+    .slide {
+      position: absolute; inset: 0; opacity: 0; visibility: hidden;
+      pointer-events: none; z-index: 1;
+      transition: opacity 0.65s ease, visibility 0s linear 0.65s;
+    }
+    .slide.is-active {
+      opacity: 1; visibility: visible; pointer-events: auto; z-index: 2;
+      transition: opacity 0.65s ease, visibility 0s;
+    }
+    .slide-media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .slide-scrim { position: absolute; inset: 0; background: rgba(9,28,50,0.3); }
+    .slide-body { position: absolute; inset: 0; display: flex; align-items: flex-end; }
+    .slide-inner {
+      width: min(100%, 760px);
+      padding: clamp(20px, 3.2vw, 44px);
+      padding-bottom: clamp(44px, 4.5vw, 52px);
+      background: rgba(9,28,50,0.76);
+    }
+    .slide-title {
+      color: #fff; font-size: var(--step-display); line-height: 1.03;
+      letter-spacing: -0.02em; margin-bottom: 0.8rem;
+    }
+    .slide-desc {
+      color: rgba(255,255,255,0.86); font-size: var(--step-body);
+      line-height: 1.5; max-width: 54ch; margin-bottom: 1rem;
+    }
+    .slide-meta {
+      display: flex; align-items: center; flex-wrap: wrap;
+      gap: 0.4rem 1rem; font-size: var(--step-small);
+      color: rgba(255,255,255,0.82); margin-bottom: 1.15rem;
+    }
+    .slide-cat {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      color: #fff; font-weight: 600;
+    }
+    .slide-cat::before { content: ""; width: 18px; height: 3px; background: var(--accent); }
+    .s-arrow {
+      position: absolute; top: 50%; transform: translateY(-50%); z-index: 5;
+      width: 44px; height: 44px; border: 0;
+      display: grid; place-items: center;
+      background: rgba(255,255,255,0.16); color: #fff;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .s-arrow:hover { background: var(--accent); color: #08293F; }
+    .s-arrow.prev { left: 16px; }
+    .s-arrow.next { right: 16px; }
+    .s-dots { position: absolute; right: clamp(18px, 3vw, 36px); bottom: clamp(16px, 2.4vw, 26px); z-index: 5; display: flex; align-items: center; gap: 0.45rem; }
+    .s-dot {
+      width: 9px; height: 9px; padding: 0; border: 0; border-radius: 50%;
+      background: rgba(255,255,255,0.5);
+      transition: width 0.3s ease, background 0.3s ease, border-radius 0.3s ease;
+    }
+    .s-dot.is-on { width: 26px; border-radius: 5px; background: var(--accent); }
+
+    .section { padding-block: clamp(40px, 5vw, 72px); }
+    .section.alt { background: var(--white); }
+    .sec-head {
+      display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+      gap: 1rem 1.5rem; margin-bottom: clamp(24px, 3vw, 38px);
+    }
+    .sec-title { font-size: var(--step-head); line-height: 1.08; }
+    .sec-sub { font-size: var(--step-body); margin-top: 0.4rem; max-width: 58ch; }
+    .sec-tools { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+
+    .filter-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: #DFF0FA; color: #0B4A6F; padding: 0.35rem 0.6rem;
+      font-size: var(--step-small); font-weight: 600;
+    }
+    .filter-badge .fb-x { border: 0; background: none; padding: 0; color: inherit; display: grid; place-items: center; }
+    .filter-badge .fb-x .ic { width: 14px; height: 14px; }
+
+    .articles-grid {
+      display: grid; gap: clamp(18px, 2.2vw, 30px);
+      grid-template-columns: 1fr;
+    }
+    .card-ed {
+      display: flex; flex-direction: column; height: 100%;
+      background: var(--white);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card-ed:hover { transform: translateY(-3px); box-shadow: 0 18px 34px rgba(18,59,102,0.1); /* taste-skill-ignore */ }
+    .card-media { aspect-ratio: 16 / 10; overflow: hidden; background: #DFE7F0; }
+    .card-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s ease; }
+    .card-ed:hover .card-media img { transform: scale(1.035); }
+    .card-body {
+      display: flex; flex-direction: column; gap: 0.55rem; flex: 1;
+      padding: clamp(16px, 1.8vw, 22px);
+    }
+    .card-title { font-size: var(--step-card); line-height: 1.24; }
+    .card-link {
+      border: 0; background: none; padding: 0; text-align: left;
+      font: inherit; color: inherit; cursor: pointer;
+    }
+    .card-link:hover { color: var(--blue); }
+    .card-cat {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: var(--step-small); font-weight: 600; color: var(--blue);
+    }
+    .card-cat::before { content: ""; width: 14px; height: 2px; background: var(--accent); flex: 0 0 auto; }
+    .card-excerpt { font-size: var(--step-body); line-height: 1.55; }
+    .card-meta {
+      margin-top: auto; padding-top: 0.6rem;
+      display: flex; justify-content: space-between; gap: 0.75rem;
+      font-size: var(--step-small); color: var(--body);
+    }
+    .card-meta span:last-child { white-space: nowrap; }
+
+    .skel { background: var(--white); overflow: hidden; }
+    .skel-img { aspect-ratio: 16 / 10; background: #E3EAF3; animation: pulse 1.4s ease-in-out infinite; }
+    .skel-line { height: 12px; background: #E3EAF3; margin: 14px 18px 0; animation: pulse 1.4s ease-in-out infinite; }
+    .skel-line.s { width: 40%; }
+    .skel-line.m { width: 72%; margin-bottom: 22px; }
+    @keyframes pulse { 50% { opacity: 0.45; } }
+
+    .empty {
+      background: var(--white); padding: clamp(28px, 4vw, 48px);
+      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.6rem;
+    }
+    .empty .e-icon {
+      width: 54px; height: 54px; display: grid; place-items: center;
+      background: #E4F3FF; color: var(--blue); margin-bottom: 0.3rem;
+    }
+    .empty .e-icon .ic { width: 24px; height: 24px; }
+    .empty h3 { font-size: var(--step-card); }
+    .empty p { max-width: 46ch; }
+    .empty .btn { margin-top: 0.5rem; }
+
+    .pick-grid { display: grid; gap: clamp(18px, 2.2vw, 28px); grid-template-columns: 1fr; }
+    .section.alt .card-ed { background: var(--bg); }
+    .pick-main .card-media { aspect-ratio: 16 / 9; }
+    .pick-main .card-body { gap: 0.7rem; padding: clamp(18px, 2.4vw, 30px); }
+    .pick-title { font-size: var(--step-feature); line-height: 1.24; }
+    .pick-foot {
+      margin-top: auto; padding-top: 1rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+    }
+    .pick-meta {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 0.4rem 0.9rem;
+      font-size: var(--step-small);
+    }
+    .pick-side { display: flex; flex-direction: column; gap: clamp(12px, 1.6vw, 18px); }
+    .pick-row {
+      display: flex; align-items: center; gap: 1rem;
+      background: var(--bg); padding: 0.75rem;
+      transition: background 0.25s ease, transform 0.25s ease;
+    }
+    .pick-row:hover { background: #E6EEF7; transform: translateY(-2px); }
+    .pick-thumb { width: 116px; height: 88px; flex: 0 0 auto; overflow: hidden; background: #DFE7F0; }
+    .pick-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .pick-row-body { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; }
+    .pick-row-body h3 { font-size: var(--step-body); line-height: 1.35; }
+    .rowtitle {
+      border: 0; background: none; padding: 0; text-align: left;
+      font: inherit; color: inherit; cursor: pointer;
+    }
+    .rowtitle:hover { color: var(--blue); }
+    .pick-date { font-size: var(--step-small); color: var(--body); }
+
+    .cat-grid { display: grid; gap: clamp(10px, 1.3vw, 16px); grid-template-columns: 1fr; }
+    .cat-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      background: var(--white); padding: clamp(16px, 1.7vw, 22px);
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+    .cat-item .cat-name {
+      display: block; font-family: "Playfair", Georgia, serif; font-weight: 700;
+      font-size: var(--step-card); line-height: 1.15; color: var(--head);
+      transition: color 0.25s ease;
+    }
+    .cat-item .cat-count { display: block; font-size: var(--step-small); color: var(--body); margin-top: 0.2rem; transition: color 0.25s ease; }
+    .cat-item .cat-arrow { width: 18px; height: 18px; color: var(--blue); transition: color 0.25s ease, transform 0.25s ease; }
+    .cat-item:hover { background: var(--ink); }
+    .cat-item:hover .cat-name { color: #fff; }
+    .cat-item:hover .cat-count { color: rgba(255,255,255,0.78); }
+    .cat-item:hover .cat-arrow { color: var(--accent-soft); transform: translateX(3px); }
+    .cat-item.cat-all { background: var(--ink); }
+    .cat-item.cat-all .cat-name { color: #fff; }
+    .cat-item.cat-all .cat-count { color: rgba(255,255,255,0.78); }
+    .cat-item.cat-all .cat-arrow { color: var(--accent-soft); }
+    .cat-item.cat-all:hover { background: var(--blue); }
+
+    .newsletter { background: var(--ink); color: #fff; padding: clamp(28px, 4vw, 52px); }
+    .news-grid { display: grid; gap: clamp(22px, 3vw, 40px); grid-template-columns: 1fr; }
+    .news-title { color: #fff; font-size: var(--step-head); line-height: 1.1; }
+    .news-lead { color: rgba(255,255,255,0.84); margin-top: 0.7rem; max-width: 52ch; }
+    .news-form { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .news-form input {
+      flex: 1 1 220px; min-width: 0;
+      border: 0; background: var(--white); color: var(--head);
+      padding: 0.8rem 0.9rem; font-size: var(--step-body);
+    }
+    .news-form input::placeholder { color: #7A8CA3; }
+    .news-note { font-size: var(--step-small); color: rgba(255,255,255,0.82); margin-top: 0.6rem; min-height: 1.4em; }
+    .news-note.is-ok { color: var(--accent-soft); font-weight: 600; }
+    .news-note.is-error { color: #FFC2C2; font-weight: 600; }
+
+    .site-footer { background: var(--deep); color: rgba(255,255,255,0.76); padding-block: clamp(40px, 5vw, 64px) 0; }
+    .f-grid { display: grid; gap: clamp(26px, 3vw, 40px); grid-template-columns: 1fr; }
+    .f-col { display: flex; flex-direction: column; gap: 0.9rem; }
+    .f-brand { display: inline-flex; align-items: center; gap: 0.6rem; }
+    .f-brand .brand-mark { background: rgba(255,255,255,0.1); color: #fff; }
+    .f-brand .brand-name { color: #fff; font-size: var(--step-card); }
+    .f-desc { font-size: var(--step-body); line-height: 1.6; max-width: 36ch; }
+    .f-head { color: #fff; font-size: var(--step-small); font-weight: 600; letter-spacing: 0; }
+    .f-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+    .f-list a, .f-contact a, .f-directions { font-size: var(--step-small); color: rgba(255,255,255,0.76); transition: color 0.2s ease; }
+    .f-list a:hover, .f-contact a:hover, .f-directions:hover { color: var(--accent-soft); }
+    .f-contact { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.7rem; }
+    .f-contact li { display: flex; align-items: flex-start; gap: 0.6rem; font-size: var(--step-small); line-height: 1.5; }
+    .f-contact li .ic { width: 16px; height: 16px; color: var(--accent-soft); margin-top: 2px; }
+    .f-map { height: 190px; overflow: hidden; background: #0A2440; }
+    .f-map iframe { width: 100%; height: 100%; border: 0; display: block; filter: grayscale(0.25); }
+    .f-directions { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 600; }
+    .f-directions .ic { width: 15px; height: 15px; }
+    .f-bottom {
+      margin-top: clamp(28px, 4vw, 46px); padding-block: 1.4rem 2rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 0.7rem 1.5rem; flex-wrap: wrap;
+      font-size: var(--step-small); color: rgba(255,255,255,0.62);
+    }
+    .f-legal { display: flex; gap: 1.3rem; }
+    .f-legal a { color: rgba(255,255,255,0.7); }
+    .f-legal a:hover { color: #fff; }
+
+    .offcanvas { border: 0; --bs-offcanvas-width: min(88vw, 340px); }
+    .offcanvas-header { padding: 1rem 1.1rem; }
+    .offcanvas-body { padding: 0.5rem 1.1rem 1.4rem; display: flex; flex-direction: column; gap: 1.2rem; }
+    .mob-nav { display: flex; flex-direction: column; }
+    .mob-link { padding: 0.65rem 0; font-size: var(--step-body); font-weight: 500; color: var(--head); border-bottom: 0; }
+    .mob-link:hover { color: var(--blue); }
+    .mob-label { font-size: var(--step-small); font-weight: 600; color: var(--body); margin-bottom: 0.6rem; }
+    .mob-cats { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .mob-cat {
+      border: 0; background: var(--bg); color: var(--head);
+      padding: 0.35rem 0.65rem; font-size: var(--step-small); font-weight: 500;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .mob-cat:hover { background: var(--ink); color: #fff; }
+
+    .modal-content { border: 0; border-radius: 0; background: var(--white); box-shadow: 0 40px 90px rgba(9,28,50,0.35); /* taste-skill-ignore */ }
+    .am-img { aspect-ratio: 16 / 9; overflow: hidden; background: #DFE7F0; flex: 0 0 auto; }
+    .am-img img { width: 100%; height: 100%; object-fit: cover; }
+    .am-body { padding: clamp(18px, 2.6vw, 32px); }
+    .am-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.8rem; }
+    .am-title { font-size: var(--step-feature); line-height: 1.25; }
+    .am-meta { font-size: var(--step-small); margin: 0.35rem 0 1rem; color: var(--body); }
+    .am-text { font-size: var(--step-body); line-height: 1.7; }
+
+    @media (min-width: 576px) {
+      .articles-grid { grid-template-columns: repeat(2, 1fr); }
+      .cat-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 768px) {
+      .f-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 992px) {
+      .articles-grid { grid-template-columns: repeat(3, 1fr); }
+      .cat-grid { grid-template-columns: repeat(4, 1fr); }
+      .pick-grid { grid-template-columns: 1.1fr 0.9fr; }
+      .news-grid { grid-template-columns: 1.05fr 0.95fr; align-items: center; }
+      .f-grid { grid-template-columns: 1.15fr 0.8fr 1fr 1.1fr; }
+      .slide-title { max-width: 24ch; }
+    }
+
+    @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    @keyframes drift { from { transform: scale(1.05); } to { transform: scale(1); } }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s cubic-bezier(0.16, 0.84, 0.3, 1), transform 0.7s cubic-bezier(0.16, 0.84, 0.3, 1); }
+      .reveal.in { opacity: 1; transform: none; }
+      .slide.is-active .slide-title { animation: rise 0.8s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
+      .slide.is-active .slide-desc { animation: rise 0.8s cubic-bezier(0.16, 0.84, 0.3, 1) 0.08s both; }
+      .slide.is-active .slide-meta { animation: rise 0.8s cubic-bezier(0.16, 0.84, 0.3, 1) 0.14s both; }
+      .slide.is-active .slide-cta { animation: rise 0.8s cubic-bezier(0.16, 0.84, 0.3, 1) 0.2s both; }
+      .slide.is-active .slide-media { animation: drift 12s ease-out both; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .slide.is-active .slide-media { animation: none; }
+    }
+
+    @media (max-width: 575.98px) {
+      .brand-tag { display: none; }
+      .slide-inner { width: 100%; }
+      .s-arrow { display: none; }
+      .pick-thumb { width: 92px; height: 72px; }
+      .f-bottom { flex-direction: column; align-items: flex-start; }
     }
   </style>
 </head>
-<body class="bg-background text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+<body id="beranda">
+<a class="skip" href="#artikel-terbaru">Langsung ke artikel terbaru</a>
 
-  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.6"/><path d="M20 20l-4.2-4.2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.4 7-11a7 7 0 1 0-14 0c0 4.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.4 3h3l1.6 4.2-2 1.6a13 13 0 0 0 6.2 6.2l1.6-2 4.2 1.6v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.4 5.2 2 2 0 0 1 6.4 3z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="M3.4 6.2 12 13l8.6-6.8"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.4 2"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 11h6M9 15h6"/></symbol>
+  <symbol id="i-tw" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2m0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4zm8.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6"/></symbol>
+  <symbol id="i-li" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"/></symbol>
+</svg>
+<div class="topbar">
+  <div class="container">
+    <div class="tb-left">
+      <span class="tb-date"><svg class="ic"><use href="#i-cal"/></svg><span id="top-date">Rabu, 9 Desember 2026</span></span>
+      <span class="tb-edition d-none d-md-inline">Edisi Digital &mdash; Liputan Independen &amp; Terverifikasi</span>
+    </div>
+    <div class="soc">
+      <a href="#kontak" aria-label="X atau Twitter Warta Nusantara"><svg class="ic"><use href="#i-tw"/></svg></a>
+      <a href="#kontak" aria-label="Instagram Warta Nusantara"><svg class="ic"><use href="#i-ig"/></svg></a>
+      <a href="#kontak" aria-label="LinkedIn Warta Nusantara"><svg class="ic"><use href="#i-li"/></svg></a>
+    </div>
+  </div>
+</div>
 
-    <!-- 1. TOP INFORMATION BAR -->
-    <div class="bg-primary text-on-primary border-b border-primary-blue">
-      <div class="max-w-7xl mx-auto px-md md:px-lg py-sm flex flex-wrap items-center justify-between gap-sm">
-        <div class="flex items-center gap-md">
-          <span class="inline-flex items-center gap-xs font-mono text-mono-sm text-on-primary tabular-nums" data-design-text-token="mono-sm">
-            <span class="material-symbols-outlined text-body-md" aria-hidden="true">calendar_today</span>
-            <span id="top-date">Rabu, 9 Desember 2026</span>
-          </span>
-          <span class="hidden sm:inline-block text-accent" aria-hidden="true">|</span>
-          <span class="hidden sm:inline-block font-body text-body-md text-primary-container" data-design-text-token="body-md">
-            Edisi Digital • Liputan Independen &amp; Terverifikasi
-          </span>
+<header class="nav-wrap" id="siteNav">
+  <div class="container nav-inner">
+    <a class="brand" href="#beranda" aria-label="Warta Nusantara, kembali ke beranda">
+      <span class="brand-mark" aria-hidden="true">W</span>
+      <span class="brand-text">
+        <span class="brand-name">Warta Nusantara</span>
+        <span class="brand-tag">Jurnalisme Jernih, Perspektif Terpercaya</span>
+      </span>
+    </a>
+
+    <nav class="nav d-none d-lg-flex" aria-label="Navigasi utama">
+      <a class="navlink active" href="#beranda" aria-current="page">Beranda</a>
+      <a class="navlink" href="#artikel-terbaru">Artikel Terbaru</a>
+      <a class="navlink" href="#pilihan-redaksi">Pilihan Redaksi</a>
+      <div class="dropdown">
+        <button class="navlink dropdown-toggle" type="button" id="category-dropdown-btn" data-bs-toggle="dropdown" aria-expanded="false">
+          Kategori <svg class="ic"><use href="#i-down"/></svg>
+        </button>
+        <ul class="dropdown-menu" aria-labelledby="category-dropdown-btn">
+          <li><button class="dropdown-item" type="button" data-filter-category="Berita">Berita</button></li>
+          <li><button class="dropdown-item" type="button" data-filter-category="Teknologi">Teknologi</button></li>
+          <li><button class="dropdown-item" type="button" data-filter-category="Pendidikan">Pendidikan</button></li>
+          <li><button class="dropdown-item" type="button" data-filter-category="Pemerintahan">Pemerintahan</button></li>
+          <li><button class="dropdown-item" type="button" data-filter-category="Ekonomi">Ekonomi</button></li>
+          <li><button class="dropdown-item" type="button" data-filter-category="Kesehatan">Kesehatan</button></li>
+          <li><button class="dropdown-item" type="button" data-filter-category="Opini">Opini</button></li>
+        </ul>
+      </div>
+      <a class="navlink" href="#kontak">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" type="button" data-bs-toggle="collapse" data-bs-target="#searchBar" aria-expanded="false" aria-controls="searchBar" aria-label="Cari artikel">
+        <svg class="ic"><use href="#i-search"/></svg>
+      </button>
+      <a class="btn btn-ink d-none d-sm-inline-flex" href="#newsletter">Langganan</a>
+      <button class="icon-btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-controls="mobileNav" aria-label="Buka menu navigasi">
+        <svg class="ic"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="collapse" id="searchBar">
+    <div class="container search-panel">
+      <form class="search-form" id="search-form" role="search">
+        <div class="search-field">
+          <svg class="ic"><use href="#i-search"/></svg>
+          <input id="search-input" type="search" placeholder="Cari judul artikel, topik, atau nama penulis..." aria-label="Cari berita atau artikel">
         </div>
-        <div class="flex items-center gap-md">
-          <span class="hidden md:inline-block font-label text-label-md text-primary-container" data-design-text-token="label-md">Ikuti Redaksi:</span>
-          <div class="flex items-center gap-sm">
-            <a href="#kontak" aria-label="X / Twitter Warta Nusantara" class="w-7 h-7 rounded-full bg-primary-blue text-on-primary-blue hover:bg-accent hover:text-on-accent flex items-center justify-center transition-colors duration-state-change">
-              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
-            </a>
-            <a href="#kontak" aria-label="Instagram Warta Nusantara" class="w-7 h-7 rounded-full bg-primary-blue text-on-primary-blue hover:bg-accent hover:text-on-accent flex items-center justify-center transition-colors duration-state-change">
-              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2m0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4zm8.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6"></path></svg>
-            </a>
-            <a href="#kontak" aria-label="LinkedIn Warta Nusantara" class="w-7 h-7 rounded-full bg-primary-blue text-on-primary-blue hover:bg-accent hover:text-on-accent flex items-center justify-center transition-colors duration-state-change">
-              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"></path></svg>
-            </a>
+        <button class="btn btn-ink" type="submit">Cari</button>
+        <button class="btn btn-ink" type="button" id="search-close-btn" style="background:#fff;color:var(--ink)">Tutup</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNav" aria-labelledby="mobileNavLabel">
+  <div class="offcanvas-header">
+    <span class="brand-name" id="mobileNavLabel">Warta Nusantara</span>
+    <button class="icon-btn" type="button" data-bs-dismiss="offcanvas" aria-label="Tutup menu">
+      <svg class="ic"><use href="#i-x"/></svg>
+    </button>
+  </div>
+  <div class="offcanvas-body">
+    <nav class="mob-nav" aria-label="Navigasi seluler">
+      <a class="mob-link" href="#beranda" data-close-nav>Beranda</a>
+      <a class="mob-link" href="#artikel-terbaru" data-close-nav>Artikel Terbaru</a>
+      <a class="mob-link" href="#pilihan-redaksi" data-close-nav>Pilihan Redaksi</a>
+      <a class="mob-link" href="#kategori" data-close-nav>Kategori</a>
+      <a class="mob-link" href="#kontak" data-close-nav>Kontak &amp; Lokasi</a>
+    </nav>
+    <div>
+      <p class="mob-label">Topik populer</p>
+      <div class="mob-cats">
+        <button class="mob-cat" type="button" data-filter-category="Berita">Berita</button>
+        <button class="mob-cat" type="button" data-filter-category="Teknologi">Teknologi</button>
+        <button class="mob-cat" type="button" data-filter-category="Ekonomi">Ekonomi</button>
+        <button class="mob-cat" type="button" data-filter-category="Pemerintahan">Pemerintahan</button>
+        <button class="mob-cat" type="button" data-filter-category="Pendidikan">Pendidikan</button>
+        <button class="mob-cat" type="button" data-filter-category="Kesehatan">Kesehatan</button>
+        <button class="mob-cat" type="button" data-filter-category="Opini">Opini</button>
+      </div>
+    </div>
+    <a class="btn btn-ink w-100" href="#newsletter" data-close-nav>Berlangganan Newsletter</a>
+  </div>
+</div>
+<main>
+  <section class="lead" aria-label="Sorotan utama">
+    <div class="container">
+      <div class="lead-slider" id="hero-slider" role="region" aria-roledescription="carousel" aria-label="Berita utama pilihan">
+        <article class="slide is-active" data-slide-index="0" aria-hidden="false">
+          <img class="slide-media" src="https://picsum.photos/id/344/1600/950" alt="Kota besar berkabut saat matahari terbenam sebagai latar liputan ekonomi digital">
+          <div class="slide-scrim"></div>
+          <div class="slide-body">
+            <div class="slide-inner">
+              <h1 class="slide-title">Ekonomi Digital Dorong Investasi Baru</h1>
+              <p class="slide-desc">Integrasi pembayaran lintas batas dan penguatan infrastruktur cloud mempercepat ekspansi perusahaan rintisan maupun korporasi nasional sepanjang kuartal akhir tahun.</p>
+              <div class="slide-meta">
+                <span class="slide-cat">Ekonomi</span>
+                <span>9 Desember 2026</span>
+                <span>Tim Ekonomi</span>
+              </div>
+              <button class="btn btn-accent slide-cta open-article-btn" type="button" data-article-id="hero-1">
+                Baca selengkapnya <svg class="ic"><use href="#i-arrow"/></svg>
+              </button>
+            </div>
           </div>
+        </article>
+
+        <article class="slide" data-slide-index="1" aria-hidden="true">
+          <img class="slide-media" src="https://picsum.photos/id/366/1600/950" alt="Meja kerja redaksi dengan keyboard dan cangkir kopi" loading="lazy">
+          <div class="slide-scrim"></div>
+          <div class="slide-body">
+            <div class="slide-inner">
+              <h2 class="slide-title">Kecerdasan Buatan di Ruang Redaksi</h2>
+              <p class="slide-desc">Lembaga riset dan media nasional memanfaatkan model bahasa lokal untuk verifikasi fakta serta transparansi arsip dokumen negara.</p>
+              <div class="slide-meta">
+                <span class="slide-cat">Teknologi</span>
+                <span>8 Desember 2026</span>
+                <span>Bagus Prasetyo</span>
+              </div>
+              <button class="btn btn-accent slide-cta open-article-btn" type="button" data-article-id="hero-2">
+                Baca selengkapnya <svg class="ic"><use href="#i-arrow"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide" data-slide-index="2" aria-hidden="true">
+          <img class="slide-media" src="https://picsum.photos/id/288/1600/950" alt="Panorama kota tua dengan gedung pemerintahan di tepi perairan" loading="lazy">
+          <div class="slide-scrim"></div>
+          <div class="slide-body">
+            <div class="slide-inner">
+              <h2 class="slide-title">Koridor Terpadu Kurangi Kepadatan</h2>
+              <p class="slide-desc">Integrasi tarif dan jadwal antar-moda angkutan massal mencatat kenaikan penumpang harian sebesar 28 persen dalam enam bulan terakhir.</p>
+              <div class="slide-meta">
+                <span class="slide-cat">Pemerintahan</span>
+                <span>7 Desember 2026</span>
+                <span>Arif Budiman</span>
+              </div>
+              <button class="btn btn-accent slide-cta open-article-btn" type="button" data-article-id="hero-3">
+                Baca selengkapnya <svg class="ic"><use href="#i-arrow"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <button class="s-arrow prev" id="hero-prev-btn" type="button" aria-label="Slide sebelumnya">
+          <svg class="ic"><use href="#i-left"/></svg>
+        </button>
+        <button class="s-arrow next" id="hero-next-btn" type="button" aria-label="Slide berikutnya">
+          <svg class="ic"><use href="#i-right"/></svg>
+        </button>
+
+        <div class="s-dots" role="tablist" aria-label="Pilih slide berita utama">
+          <button class="s-dot is-on" type="button" role="tab" aria-selected="true" aria-label="Slide 1" data-dot-index="0"></button>
+          <button class="s-dot" type="button" role="tab" aria-selected="false" aria-label="Slide 2" data-dot-index="1"></button>
+          <button class="s-dot" type="button" role="tab" aria-selected="false" aria-label="Slide 3" data-dot-index="2"></button>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- 1B. STICKY NAVBAR -->
-    <header class="sticky top-0 z-40 bg-surface border-b border-outline shadow-sm">
-      <div class="max-w-7xl mx-auto px-md md:px-lg h-20 flex items-center justify-between gap-md">
-
-        <!-- Logo & Brand -->
-        <a href="#beranda" class="flex items-center gap-md shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded">
-          <div class="w-11 h-11 rounded bg-primary text-on-primary flex items-center justify-center shadow-sm">
-            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">newspaper</span>
-          </div>
-          <div class="flex flex-col">
-            <span class="font-headline text-headline-md text-primary leading-none" data-design-text-token="headline-md">Warta Nusantara</span>
-            <span class="font-label text-label-md text-on-surface-variant hidden sm:block mt-xs" data-design-text-token="label-md">Jurnalisme Jernih, Perspektif Terpercaya</span>
-          </div>
-        </a>
-
-        <!-- Desktop Horizontal Navigation -->
-        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-lg">
-          <a href="#beranda" class="font-label text-label-lg text-primary-blue border-b-2 border-primary-blue py-sm" aria-current="page" data-design-text-token="label-lg">Beranda</a>
-          <a href="#artikel-terbaru" class="font-label text-label-lg text-on-surface hover:text-primary-blue py-sm transition-colors duration-state-change" data-design-text-token="label-lg">Artikel Terbaru</a>
-          <a href="#pilihan-redaksi" class="font-label text-label-lg text-on-surface hover:text-primary-blue py-sm transition-colors duration-state-change" data-design-text-token="label-lg">Pilihan Redaksi</a>
-
-          <!-- Dropdown Submenu Kategori -->
-          <div class="relative" id="desktop-category-dropdown">
-            <button type="button" id="category-dropdown-btn" aria-expanded="false" aria-haspopup="true" class="inline-flex items-center gap-xs font-label text-label-lg text-on-surface hover:text-primary-blue py-sm transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded">
-              <span data-design-text-token="label-lg">Kategori</span>
-              <span class="material-symbols-outlined text-title-md transition-transform duration-state-change" id="category-dropdown-chevron" aria-hidden="true">expand_more</span>
+  <section class="section" id="artikel-terbaru">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <h2 class="sec-title">Artikel Terbaru</h2>
+          <p class="sec-sub">Laporan terkini, liputan lapangan, dan analisis mendalam dari meja redaksi.</p>
+        </div>
+        <div class="sec-tools">
+          <span class="filter-badge d-none" id="active-filter-badge">
+            <span id="active-filter-label">Semua</span>
+            <button class="fb-x" type="button" id="clear-filter-btn" aria-label="Hapus filter">
+              <svg class="ic"><use href="#i-x"/></svg>
             </button>
-            <div id="category-dropdown-menu" role="menu" class="hidden absolute left-0 top-full mt-sm w-56 bg-surface rounded-md border border-outline shadow-lg py-sm z-50">
-              <button type="button" role="menuitem" data-filter-category="Berita" class="w-full text-left px-md py-sm font-label text-label-lg text-on-surface hover:bg-accent-tint hover:text-on-accent-tint flex items-center gap-sm">
-                <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">breaking_news</span>
-                <span>Berita</span>
-              </button>
-              <button type="button" role="menuitem" data-filter-category="Teknologi" class="w-full text-left px-md py-sm font-label text-label-lg text-on-surface hover:bg-accent-tint hover:text-on-accent-tint flex items-center gap-sm">
-                <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">memory</span>
-                <span>Teknologi</span>
-              </button>
-              <button type="button" role="menuitem" data-filter-category="Pendidikan" class="w-full text-left px-md py-sm font-label text-label-lg text-on-surface hover:bg-accent-tint hover:text-on-accent-tint flex items-center gap-sm">
-                <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">school</span>
-                <span>Pendidikan</span>
-              </button>
-              <button type="button" role="menuitem" data-filter-category="Pemerintahan" class="w-full text-left px-md py-sm font-label text-label-lg text-on-surface hover:bg-accent-tint hover:text-on-accent-tint flex items-center gap-sm">
-                <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">account_balance</span>
-                <span>Pemerintahan</span>
-              </button>
-              <button type="button" role="menuitem" data-filter-category="Ekonomi" class="w-full text-left px-md py-sm font-label text-label-lg text-on-surface hover:bg-accent-tint hover:text-on-accent-tint flex items-center gap-sm">
-                <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">trending_up</span>
-                <span>Ekonomi</span>
-              </button>
-              <button type="button" role="menuitem" data-filter-category="Kesehatan" class="w-full text-left px-md py-sm font-label text-label-lg text-on-surface hover:bg-accent-tint hover:text-on-accent-tint flex items-center gap-sm">
-                <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">health_and_safety</span>
-                <span>Kesehatan</span>
-              </button>
-              <button type="button" role="menuitem" data-filter-category="Opini" class="w-full text-left px-md py-sm font-label text-label-lg text-on-surface hover:bg-accent-tint hover:text-on-accent-tint flex items-center gap-sm">
-                <span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">edit_note</span>
-                <span>Opini</span>
-              </button>
-            </div>
-          </div>
-
-          <a href="#kontak" class="font-label text-label-lg text-on-surface hover:text-primary-blue py-sm transition-colors duration-state-change" data-design-text-token="label-lg">Kontak</a>
-        </nav>
-
-        <!-- Right Actions: Search + CTA + Mobile Hamburger -->
-        <div class="flex items-center gap-sm">
-          <!-- COMPONENT: button-icon -->
-          <button id="search-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Cari artikel" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface hover:bg-primary-container hover:text-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors duration-state-change">
-            <span class="material-symbols-outlined text-title-md">search</span>
-          </button>
-
-          <!-- COMPONENT: button-primary -->
-          <a href="#newsletter" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-sm px-lg py-sm rounded bg-primary-blue text-on-primary-blue hover:bg-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors duration-state-change">
-            <span data-design-text-token="label-lg" class="font-label text-label-lg">Langganan</span>
-          </a>
-
-          <!-- Mobile Hamburger -->
-          <button id="mobile-menu-open-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
-            <span class="material-symbols-outlined text-headline-md">menu</span>
+          </span>
+          <button class="link-arrow" type="button" id="view-all-articles-btn">
+            Lihat semua <svg class="ic"><use href="#i-arrow"/></svg>
           </button>
         </div>
       </div>
 
-      <!-- Expandable Search Bar -->
-      <div id="search-bar-panel" class="hidden border-t border-outline bg-background">
-        <div class="max-w-7xl mx-auto px-md md:px-lg py-md">
-          <form id="search-form" class="flex flex-col sm:flex-row items-stretch sm:items-center gap-sm" role="search">
-            <!-- COMPONENT: input-field-icon -->
-            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="search" class="relative flex-1 flex items-center">
-              <span class="sr-only">Cari berita atau artikel</span>
-              <span class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-md pointer-events-none" aria-hidden="true">search</span>
-              <input id="search-input" type="search" placeholder="Cari judul artikel, topik, atau nama penulis..." class="w-full pl-2xl pr-md py-sm rounded border border-outline-strong bg-surface text-on-surface placeholder:text-on-surface-variant focus:border-primary-blue focus:ring-2 focus:ring-accent focus:outline-none text-body-md">
-            </label>
-            <div class="flex items-center gap-sm">
-              <button type="submit" class="px-lg py-sm rounded bg-primary-blue text-on-primary-blue hover:bg-primary font-label text-label-lg transition-colors duration-state-change">
-                <span data-design-text-token="label-lg">Cari</span>
-              </button>
-              <button type="button" id="search-close-btn" class="px-md py-sm rounded bg-surface border border-outline-strong text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
-                <span data-design-text-token="label-lg">Tutup</span>
+      <div class="articles-grid d-none" id="articles-loading" aria-live="polite">
+        <div class="skel"><div class="skel-img"></div><div class="skel-line s"></div><div class="skel-line m"></div></div>
+        <div class="skel"><div class="skel-img"></div><div class="skel-line s"></div><div class="skel-line m"></div></div>
+        <div class="skel"><div class="skel-img"></div><div class="skel-line s"></div><div class="skel-line m"></div></div>
+      </div>
+
+      <div class="empty d-none" id="articles-empty">
+        <div class="e-icon"><svg class="ic"><use href="#i-doc"/></svg></div>
+        <h3>Artikel Tidak Ditemukan</h3>
+        <p>Belum ada artikel yang sesuai dengan kata kunci atau kategori yang dipilih. Coba kata kunci lain atau tampilkan semua artikel.</p>
+        <button class="btn btn-ink" type="button" id="empty-reset-btn">Tampilkan Semua Artikel</button>
+      </div>
+
+      <div class="articles-grid" id="articles-grid">
+        <article class="card-ed article-card" data-category="Pendidikan" data-title="Kurikulum Literasi Data Masuk Kampus Negeri" data-author="Dewi Kartika">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/119/800/500" alt="Laptop dan buku di meja belajar" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><button class="card-link open-article-btn" type="button" data-article-id="art-1">Kurikulum Literasi Data Masuk Kampus Negeri</button></h3>
+            <span class="card-cat">Pendidikan</span>
+            <p class="card-excerpt">Sejumlah kampus negeri menyelaraskan mata kuliah dasar dengan analisis data terapan untuk kebutuhan industri riset nasional.</p>
+            <div class="card-meta"><span>Dewi Kartika</span><span>9 Des 2026</span></div>
+          </div>
+        </article>
+
+        <article class="card-ed article-card" data-category="Kesehatan" data-title="Telemedisin Satelit Jangkau Puskesmas Timur" data-author="dr. Hendra Wijaya">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/160/800/500" alt="Ponsel pintar untuk layanan telemedisin" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><button class="card-link open-article-btn" type="button" data-article-id="art-2">Telemedisin Satelit Jangkau Puskesmas Timur</button></h3>
+            <span class="card-cat">Kesehatan</span>
+            <p class="card-excerpt">Koneksi satelit berkecepatan tinggi memungkinkan konsultasi dokter spesialis langsung bagi fasilitas kesehatan tingkat pertama.</p>
+            <div class="card-meta"><span>dr. Hendra Wijaya</span><span>8 Des 2026</span></div>
+          </div>
+        </article>
+
+        <article class="card-ed article-card" data-category="Teknologi" data-title="Pembangkit Surya Terapung Pasok Industri Hijau" data-author="Bagus Prasetyo">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/385/800/500" alt="Permukaan air tenang sebagai lokasi pembangkit surya terapung" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><button class="card-link open-article-btn" type="button" data-article-id="art-3">Pembangkit Surya Terapung Pasok Industri Hijau</button></h3>
+            <span class="card-cat">Teknologi</span>
+            <p class="card-excerpt">Kapasitas energi terbarukan nasional bertambah seiring beroperasinya instalasi surya dengan penyimpanan baterai skala besar.</p>
+            <div class="card-meta"><span>Bagus Prasetyo</span><span>8 Des 2026</span></div>
+          </div>
+        </article>
+
+        <article class="card-ed article-card" data-category="Pemerintahan" data-title="Insentif Fiskal untuk Riset dan Manufaktur" data-author="Arif Budiman">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/238/800/500" alt="Siluet gedung keuangan di pusat kota" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><button class="card-link open-article-btn" type="button" data-article-id="art-4">Insentif Fiskal untuk Riset dan Manufaktur</button></h3>
+            <span class="card-cat">Pemerintahan</span>
+            <p class="card-excerpt">Pemerintah menargetkan peningkatan nilai tambah industri pengolahan lewat keringanan pajak berbasis penciptaan lapangan kerja.</p>
+            <div class="card-meta"><span>Arif Budiman</span><span>7 Des 2026</span></div>
+          </div>
+        </article>
+
+        <article class="card-ed article-card" data-category="Ekonomi" data-title="Kopi Spesialti Nusantara Tembus Ritel Eropa" data-author="Ratna Kusuma">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/42/800/500" alt="Meja kafe dengan cangkir kopi" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><button class="card-link open-article-btn" type="button" data-article-id="art-5">Kopi Spesialti Nusantara Tembus Ritel Eropa</button></h3>
+            <span class="card-cat">Ekonomi</span>
+            <p class="card-excerpt">Petani kopi di dataran tinggi menembus pasar premium lewat sertifikasi mutu dan rantai pasok yang lebih ringkas.</p>
+            <div class="card-meta"><span>Ratna Kusuma</span><span>6 Des 2026</span></div>
+          </div>
+        </article>
+
+        <article class="card-ed article-card" data-category="Opini" data-title="Ruang Terbuka Hijau sebagai Infrastruktur Sosial" data-author="Nadia Larasati">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/570/800/500" alt="Cahaya pagi menembus pepohonan taman kota" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><button class="card-link open-article-btn" type="button" data-article-id="art-6">Ruang Terbuka Hijau sebagai Infrastruktur Sosial</button></h3>
+            <span class="card-cat">Opini</span>
+            <p class="card-excerpt">Ruangan hijau kota bukan sekadar estetika, melainkan ruang hidup bersama yang menentukan kesehatan kewargaan.</p>
+            <div class="card-meta"><span>Nadia Larasati</span><span>5 Des 2026</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section alt" id="pilihan-redaksi">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <h2 class="sec-title">Pilihan Redaksi</h2>
+          <p class="sec-sub">Liputan investigasi dan esai terpilih dari dewan redaksi minggu ini.</p>
+        </div>
+      </div>
+
+      <div class="pick-grid">
+        <article class="card-ed pick-main reveal">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/826/1200/700" alt="Kanal kota dengan bangunan bata industri" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="pick-title">Transisi Industri 2027 dan Kesiapan SDM</h3>
+            <p class="card-excerpt">Peta jalan transisi industri menuntut kesiapan keterampilan yang belum merata. Redaksi menelaah kesenjangan antara kebijakan insentif, kapasitas pelatihan vokasi, dan kebutuhan pabrik pintar di kawasan industri prioritas.</p>
+            <div class="pick-foot">
+              <span class="pick-meta">
+                <span class="card-cat">Laporan Khusus</span>
+                <span>9 Des 2026</span>
+                <span>8 menit baca</span>
+              </span>
+              <button class="link-arrow open-article-btn" type="button" data-article-id="feat-main">
+                Baca laporan <svg class="ic"><use href="#i-arrow"/></svg>
               </button>
             </div>
+          </div>
+        </article>
+
+        <div class="pick-side">
+          <article class="pick-row reveal">
+            <div class="pick-thumb">
+              <img src="https://picsum.photos/id/119/400/300" alt="Buku dan laptop di perpustakaan kampus" loading="lazy">
+            </div>
+            <div class="pick-row-body">
+              <h3><button class="rowtitle open-article-btn" type="button" data-article-id="feat-1">Beasiswa Riset Dorong Publikasi Kampus</button></h3>
+              <span class="card-cat">Pendidikan</span>
+              <span class="pick-date">7 Des 2026 &middot; Dewi Kartika</span>
+            </div>
+          </article>
+
+          <article class="pick-row reveal">
+            <div class="pick-thumb">
+              <img src="https://picsum.photos/id/160/400/300" alt="Ponsel untuk rekam medis elektronik" loading="lazy">
+            </div>
+            <div class="pick-row-body">
+              <h3><button class="rowtitle open-article-btn" type="button" data-article-id="feat-2">Standar Keamanan Rekam Medis Elektronik</button></h3>
+              <span class="card-cat">Kesehatan</span>
+              <span class="pick-date">8 Des 2026 &middot; dr. Hendra Wijaya</span>
+            </div>
+          </article>
+
+          <article class="pick-row reveal">
+            <div class="pick-thumb">
+              <img src="https://picsum.photos/id/445/400/300" alt="Komputer di ruang kendali jaringan listrik" loading="lazy">
+            </div>
+            <div class="pick-row-body">
+              <h3><button class="rowtitle open-article-btn" type="button" data-article-id="feat-3">Jaringan Listrik Pintar Mulai Diuji</button></h3>
+              <span class="card-cat">Teknologi</span>
+              <span class="pick-date">6 Des 2026 &middot; Bagus Prasetyo</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="kategori">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <h2 class="sec-title">Jelajahi Kategori</h2>
+          <p class="sec-sub">Pilih rubrik berita dan topik sesuai fokus informasi Anda.</p>
+        </div>
+      </div>
+
+      <div class="cat-grid">
+        <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Berita">
+          <span><span class="cat-name">Berita</span><span class="cat-count">128 artikel</span></span>
+          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Teknologi">
+          <span><span class="cat-name">Teknologi</span><span class="cat-count">64 artikel</span></span>
+          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Pendidikan">
+          <span><span class="cat-name">Pendidikan</span><span class="cat-count">49 artikel</span></span>
+          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Pemerintahan">
+          <span><span class="cat-name">Pemerintahan</span><span class="cat-count">53 artikel</span></span>
+          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Ekonomi">
+          <span><span class="cat-name">Ekonomi</span><span class="cat-count">87 artikel</span></span>
+          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Kesehatan">
+          <span><span class="cat-name">Kesehatan</span><span class="cat-count">41 artikel</span></span>
+          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-item reveal" href="#artikel-terbaru" data-filter-category="Opini">
+          <span><span class="cat-name">Opini</span><span class="cat-count">36 artikel</span></span>
+          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="cat-item cat-all reveal" href="#artikel-terbaru" data-filter-category="Semua">
+          <span><span class="cat-name">Semua Topik</span><span class="cat-count">458 artikel</span></span>
+          <svg class="ic cat-arrow"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="newsletter">
+    <div class="container">
+      <div class="newsletter reveal">
+        <div class="news-grid">
+          <div>
+            <h2 class="news-title">Berita Pagi, Langsung ke Kotak Masuk</h2>
+            <p class="news-lead">Kurasi berita utama, analisis ekonomi, dan sorotan kebijakan setiap pagi pukul 06.00 WIB.</p>
+          </div>
+          <form id="newsletter-form" novalidate>
+            <div class="news-form">
+              <input id="newsletter-email" type="email" inputmode="email" autocomplete="email" required aria-label="Alamat email" placeholder="nama@perusahaan.co.id">
+              <button class="btn btn-accent" type="submit">Berlangganan</button>
+            </div>
+            <p class="news-note" id="newsletter-feedback" role="status" aria-live="polite">Gratis. Anda dapat berhenti berlangganan kapan saja.</p>
           </form>
         </div>
       </div>
-    </header>
-
-    <!-- MOBILE NAVIGATION DRAWER -->
-    <div id="mobile-drawer" class="hidden fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu Navigasi Seluler">
-      <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-primary opacity-60"></div>
-      <aside class="relative ml-auto w-80 max-w-full min-h-[1024px] bg-surface text-on-surface shadow-xl flex flex-col justify-between p-lg overflow-y-auto" data-stitch-vh="min-h-[1024px]===min-h-screen">
-        <div class="flex flex-col gap-lg">
-          <div class="flex items-center justify-between border-b border-outline pb-md">
-            <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Warta Nusantara</span>
-            <button id="mobile-menu-close-btn" type="button" aria-label="Tutup menu" class="w-9 h-9 rounded-full bg-surface-container text-on-surface flex items-center justify-center hover:bg-primary-container">
-              <span class="material-symbols-outlined text-title-md">close</span>
-            </button>
-          </div>
-
-          <nav aria-label="Navigasi Seluler" class="flex flex-col gap-xs">
-            <a href="#beranda" class="mobile-nav-link px-md py-sm rounded bg-accent-tint text-primary-blue font-label text-label-lg" data-design-text-token="label-lg">Beranda</a>
-            <a href="#artikel-terbaru" class="mobile-nav-link px-md py-sm rounded text-on-surface hover:bg-surface-container font-label text-label-lg" data-design-text-token="label-lg">Artikel Terbaru</a>
-            <a href="#pilihan-redaksi" class="mobile-nav-link px-md py-sm rounded text-on-surface hover:bg-surface-container font-label text-label-lg" data-design-text-token="label-lg">Pilihan Redaksi</a>
-            <a href="#kategori" class="mobile-nav-link px-md py-sm rounded text-on-surface hover:bg-surface-container font-label text-label-lg" data-design-text-token="label-lg">Kategori Blog</a>
-            <a href="#kontak" class="mobile-nav-link px-md py-sm rounded text-on-surface hover:bg-surface-container font-label text-label-lg" data-design-text-token="label-lg">Kontak &amp; Lokasi</a>
-          </nav>
-
-          <div class="border-t border-outline pt-md">
-            <p class="font-label text-label-md text-on-surface-variant mb-sm" data-design-text-token="label-md">TOPIK POPULER</p>
-            <div class="flex flex-wrap gap-xs">
-              <button type="button" data-filter-category="Berita" class="mobile-cat-btn px-md py-xs rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-accent-tint hover:text-on-accent-tint">Berita</button>
-              <button type="button" data-filter-category="Teknologi" class="mobile-cat-btn px-md py-xs rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-accent-tint hover:text-on-accent-tint">Teknologi</button>
-              <button type="button" data-filter-category="Ekonomi" class="mobile-cat-btn px-md py-xs rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-accent-tint hover:text-on-accent-tint">Ekonomi</button>
-              <button type="button" data-filter-category="Pemerintahan" class="mobile-cat-btn px-md py-xs rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-accent-tint hover:text-on-accent-tint">Pemerintahan</button>
-              <button type="button" data-filter-category="Pendidikan" class="mobile-cat-btn px-md py-xs rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-accent-tint hover:text-on-accent-tint">Pendidikan</button>
-              <button type="button" data-filter-category="Kesehatan" class="mobile-cat-btn px-md py-xs rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-accent-tint hover:text-on-accent-tint">Kesehatan</button>
-              <button type="button" data-filter-category="Opini" class="mobile-cat-btn px-md py-xs rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-accent-tint hover:text-on-accent-tint">Opini</button>
-            </div>
-          </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="kontak">
+  <div class="container">
+    <div class="f-grid">
+      <div class="f-col">
+        <div class="f-brand">
+          <span class="brand-mark" aria-hidden="true">W</span>
+          <span class="brand-name">Warta Nusantara</span>
         </div>
-
-        <div class="pt-lg border-t border-outline mt-lg">
-          <a href="#newsletter" class="mobile-nav-link w-full inline-flex items-center justify-center px-lg py-sm rounded bg-primary-blue text-on-primary-blue font-label text-label-lg" data-design-text-token="label-lg">
-            Berlangganan Newsletter
-          </a>
+        <p class="f-desc">Media digital independen yang menyajikan berita akurat, analisis ekonomi, dan wawasan teknologi untuk pembaca Indonesia.</p>
+        <div class="soc">
+          <a href="#kontak" aria-label="X atau Twitter Warta Nusantara"><svg class="ic"><use href="#i-tw"/></svg></a>
+          <a href="#kontak" aria-label="Instagram Warta Nusantara"><svg class="ic"><use href="#i-ig"/></svg></a>
+          <a href="#kontak" aria-label="LinkedIn Warta Nusantara"><svg class="ic"><use href="#i-li"/></svg></a>
         </div>
-      </aside>
+      </div>
+
+      <div class="f-col">
+        <h3 class="f-head">Tautan Cepat</h3>
+        <ul class="f-list">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#artikel-terbaru">Artikel Terbaru</a></li>
+          <li><a href="#pilihan-redaksi">Pilihan Redaksi</a></li>
+          <li><a href="#kategori">Kategori</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h3 class="f-head">Informasi Kontak</h3>
+        <ul class="f-contact">
+          <li><svg class="ic"><use href="#i-pin"/></svg><span>Jl. Merdeka No. 12, Jakarta Pusat, DKI Jakarta 10110</span></li>
+          <li><svg class="ic"><use href="#i-phone"/></svg><a href="tel:+622112345678">+62 21 1234 5678</a></li>
+          <li><svg class="ic"><use href="#i-mail"/></svg><a href="mailto:redaksi@wartanusantara.id">redaksi@wartanusantara.id</a></li>
+          <li><svg class="ic"><use href="#i-clock"/></svg><span>Senin &ndash; Jumat, 08.00 &ndash; 17.00 WIB</span></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h3 class="f-head">Lokasi Kantor</h3>
+        <div class="f-map">
+          <iframe title="Peta lokasi kantor Warta Nusantara" src="https://www.openstreetmap.org/export/embed.html?bbox=106.822%2C-6.196%2C106.836%2C-6.186&amp;layer=mapnik&amp;marker=-6.191%2C106.829" loading="lazy"></iframe>
+        </div>
+        <a class="f-directions" href="https://www.openstreetmap.org/?mlat=-6.191&amp;mlon=106.829#map=16/-6.191/106.829" target="_blank" rel="noopener noreferrer">
+          Petunjuk arah <svg class="ic"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
     </div>
 
-    <!-- MAIN CONTENT -->
-    <main id="beranda" class="flex-1">
-
-      <!-- 2. HERO SECTION - IMAGE SLIDER -->
-      <section aria-label="Sorotan Utama" class="max-w-7xl mx-auto px-md md:px-lg pt-lg pb-xl">
-        <div id="hero-slider" class="relative rounded-lg overflow-hidden shadow-md bg-primary min-h-[460px] md:min-h-[520px] lg:min-h-[560px]" role="region" aria-roledescription="carousel" aria-label="Berita Utama Pilihan">
-          <!-- Slide 1 -->
-          <article class="hero-slide absolute inset-0 transition-opacity duration-slide-transition ease-slide-transition opacity-100 z-10" data-slide-index="0">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-U4K9L7UTCOlfPBzo8NPEMNLp6jzDq5qDuKnxUt0KV_SnjUORq-j5r8wv-D5RWMfqDF5b9fIef8GH8N1BXeOJwNee7nddGz8Vc6DbiyEGKg7bRtl43NHUF7MKqxPlOK1154soS9RlJcEdOHMNomxdObsnoz9Ue-JnZ2SDPxDpezrFAhbKlyO9PDO__wgYCvwszNoLZ-bQs0EEi07Mfd4YTKGnGkqhKFZNrDKPd3WBKnEfWx3I1QlP4OttfuWQ" alt="Kawasan pusat bisnis Jakarta pada senja hari mencerminkan pertumbuhan ekonomi digital nasional" class="w-full h-full object-cover" data-stitch-original-src="1771292605209ce9===../../images/hero_ekonomi_digital.jpg">
-            <div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/90 to-primary/65"></div>
-            <div class="absolute inset-0 flex items-end">
-              <div class="p-lg md:p-2xl max-w-3xl flex flex-col gap-md">
-                <div class="flex flex-wrap items-center gap-sm">
-                  <span data-component-id="badge-accent" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-md py-xs rounded-full bg-primary-blue text-on-primary-blue">
-                    <span data-design-text-token="label-md" class="font-label text-label-md">Ekonomi</span>
-                  </span>
-                  <span class="font-mono text-mono-sm text-on-primary tabular-nums" data-design-text-token="mono-sm">9 Desember 2026</span>
-                </div>
-                <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-on-primary text-balance" data-design-text-token="display-lg">
-                  Akselerasi Ekonomi Digital Mendorong Investasi Baru di Sektor Jasa Keuangan
-                </h1>
-                <p class="font-body text-body-lg text-primary-container text-pretty max-w-2xl" data-design-text-token="body-lg">
-                  Integrasi sistem pembayaran lintas batas dan penguatan infrastruktur cloud mempercepat ekspansi perusahaan rintisan maupun korporasi nasional sepanjang kuartal akhir tahun.
-                </p>
-                <div class="pt-xs">
-                  <button type="button" data-article-id="hero-1" class="open-article-btn inline-flex items-center gap-sm px-lg py-sm rounded bg-accent text-on-accent hover:bg-surface hover:text-primary font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface">
-                    <span data-design-text-token="label-lg">Baca Selengkapnya</span>
-                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Slide 2 -->
-          <article class="hero-slide absolute inset-0 transition-opacity duration-slide-transition ease-slide-transition opacity-0 pointer-events-none z-0" data-slide-index="1">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBL1wlpCwPJhsMwtzAOtMLuHK32kgJSWEZ3WSqFUUEHUBDzCLUpxUrqfvOnsim8zUJQnUqngdDaOhDYkAcMjupEbwBXttIWV1SgwP3k3iqqin-NbYTPuY-698ieug-JApcHUCDzSP0NLLvxgzZFu_iOvGvKLIs4FpjIKP2fPCE1_EwrGcYPOsA73kbU0qnBWNYrNHB53jDhD_wD4ksHX514-DinmTZBu0n71fsbeOnRNnT3bQbQIo4Lrewi" alt="Tim insinyur teknologi Indonesia berdiskusi di ruang kerja modern dengan layar analisis data" class="w-full h-full object-cover" data-stitch-original-src="715f3e0b4c83ef10===../../images/hero_teknologi_ai.jpg">
-            <div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/90 to-primary/65"></div>
-            <div class="absolute inset-0 flex items-end">
-              <div class="p-lg md:p-2xl max-w-3xl flex flex-col gap-md">
-                <div class="flex flex-wrap items-center gap-sm">
-                  <span data-component-id="badge-accent" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-md py-xs rounded-full bg-primary-blue text-on-primary-blue">
-                    <span data-design-text-token="label-md" class="font-label text-label-md">Teknologi</span>
-                  </span>
-                  <span class="font-mono text-mono-sm text-on-primary tabular-nums" data-design-text-token="mono-sm">8 Desember 2026</span>
-                </div>
-                <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-primary text-balance" data-design-text-token="display-lg">
-                  Penerapan Kecerdasan Buatan di Ruang Redaksi dan Tata Kelola Data Publik
-                </h2>
-                <p class="font-body text-body-lg text-primary-container text-pretty max-w-2xl" data-design-text-token="body-lg">
-                  Bagaimana lembaga riset dan media nasional memanfaatkan model bahasa lokal untuk verifikasi fakta serta transparansi arsip dokumen negara.
-                </p>
-                <div class="pt-xs">
-                  <button type="button" data-article-id="hero-2" class="open-article-btn inline-flex items-center gap-sm px-lg py-sm rounded bg-accent text-on-accent hover:bg-surface hover:text-primary font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface">
-                    <span data-design-text-token="label-lg">Baca Selengkapnya</span>
-                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Slide 3 -->
-          <article class="hero-slide absolute inset-0 transition-opacity duration-slide-transition ease-slide-transition opacity-0 pointer-events-none z-0" data-slide-index="2">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrACX3WYcSBNZGZWOThtyDTMz4LL6KV4H6O46msYW_e90IIYdBRGhlzfsjPP6LRDwYcqer2SaN6hym1j94I6b6buJTZ5ews0P14YtZB3ehLP3Yl0pwSuC_Ph-Uf9w9xgrwTVWcT18VMBrbAUXBOJB_qNG-Glq3xW8wjXtvJG2fog2MS75BDW-nqneDhxd94t9wAE8hiY6FfuLnm8-_nCADaYcw6VDSZz151BX4DvtmeDWxL156O_awBqP1au-LO6DwNRhZg" alt="Stasiun kereta layang modern di Indonesia pada pagi hari dengan penumpang komuter" class="w-full h-full object-cover" data-stitch-original-src="4c3ef391ba828a36===../../images/hero_infrastruktur_publik.jpg">
-            <div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/90 to-primary/65"></div>
-            <div class="absolute inset-0 flex items-end">
-              <div class="p-lg md:p-2xl max-w-3xl flex flex-col gap-md">
-                <div class="flex flex-wrap items-center gap-sm">
-                  <span data-component-id="badge-accent" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-md py-xs rounded-full bg-primary-blue text-on-primary-blue">
-                    <span data-design-text-token="label-md" class="font-label text-label-md">Pemerintahan</span>
-                  </span>
-                  <span class="font-mono text-mono-sm text-on-primary tabular-nums" data-design-text-token="mono-sm">7 Desember 2026</span>
-                </div>
-                <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-primary text-balance" data-design-text-token="display-lg">
-                  Koridor Transportasi Terpadu Mulai Mengurangi Kepadatan Komuter Jabodetabek
-                </h2>
-                <p class="font-body text-body-lg text-primary-container text-pretty max-w-2xl" data-design-text-token="body-lg">
-                  Integrasi tarif dan jadwal antar-moda angkutan massal mencatat kenaikan penumpang harian sebesar 28 persen dalam enam bulan terakhir.
-                </p>
-                <div class="pt-xs">
-                  <button type="button" data-article-id="hero-3" class="open-article-btn inline-flex items-center gap-sm px-lg py-sm rounded bg-accent text-on-accent hover:bg-surface hover:text-primary font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface">
-                    <span data-design-text-token="label-lg">Baca Selengkapnya</span>
-                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Slider Controls: Prev & Next Arrows -->
-          <button id="hero-prev-btn" type="button" aria-label="Slide sebelumnya" class="hidden sm:inline-flex absolute left-md top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-primary/80 text-on-primary hover:bg-primary-blue items-center justify-center transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface">
-            <span class="material-symbols-outlined text-headline-md">chevron_left</span>
-          </button>
-          <button id="hero-next-btn" type="button" aria-label="Slide berikutnya" class="hidden sm:inline-flex absolute right-md top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-primary/80 text-on-primary hover:bg-primary-blue items-center justify-center transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface">
-            <span class="material-symbols-outlined text-headline-md">chevron_right</span>
-          </button>
-
-          <!-- Pagination Dots -->
-          <div class="absolute bottom-lg right-lg z-20 flex items-center gap-sm" role="tablist" aria-label="Navigasi Slide">
-            <button type="button" role="tab" aria-selected="true" aria-label="Slide 1" data-dot-index="0" class="hero-dot w-8 h-2.5 rounded-full bg-accent transition-colors duration-state-change"></button>
-            <button type="button" role="tab" aria-selected="false" aria-label="Slide 2" data-dot-index="1" class="hero-dot w-2.5 h-2.5 rounded-full bg-surface/50 hover:bg-surface transition-colors duration-state-change"></button>
-            <button type="button" role="tab" aria-selected="false" aria-label="Slide 3" data-dot-index="2" class="hero-dot w-2.5 h-2.5 rounded-full bg-surface/50 hover:bg-surface transition-colors duration-state-change"></button>
-          </div>
-        </div>
-      </section>
-
-      <!-- 3. SECTION - LATEST BLOG / ARTIKEL TERBARU -->
-      <section id="artikel-terbaru" class="max-w-7xl mx-auto px-md md:px-lg py-2xl">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-md mb-xl border-b border-outline pb-md">
-          <div>
-            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Artikel Terbaru</h2>
-            <p class="font-body text-body-md text-on-surface-variant mt-xs" data-design-text-token="body-md">
-              Laporan terkini, liputan lapangan, dan analisis mendalam dari meja redaksi.
-            </p>
-          </div>
-          <div class="flex items-center gap-sm">
-            <span id="active-filter-badge" class="hidden inline-flex items-center gap-xs px-md py-xs rounded-full bg-accent-tint text-on-accent-tint font-label text-label-md">
-              <span id="active-filter-label">Semua</span>
-              <button type="button" id="clear-filter-btn" aria-label="Hapus filter" class="hover:text-primary">
-                <span class="material-symbols-outlined text-body-md">close</span>
-              </button>
-            </span>
-            <!-- COMPONENT: button-secondary -->
-            <button id="view-all-articles-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-xs px-lg py-sm rounded bg-surface text-primary border border-outline-strong hover:bg-accent-tint hover:text-on-accent-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors duration-state-change">
-              <span data-design-text-token="label-lg" class="font-label text-label-lg">Lihat Semua</span>
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Loading State (hidden by default, shown briefly on filter/search) -->
-        <div id="articles-loading" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg mb-lg" aria-live="polite">
-          <div class="bg-surface rounded-md border border-outline p-lg flex flex-col gap-md animate-pulse">
-            <div class="aspect-video w-full rounded bg-surface-container"></div>
-            <div class="h-4 w-24 rounded bg-surface-container"></div>
-            <div class="h-6 w-full rounded bg-surface-container"></div>
-            <div class="h-4 w-3/4 rounded bg-surface-container"></div>
-          </div>
-          <div class="bg-surface rounded-md border border-outline p-lg flex flex-col gap-md animate-pulse">
-            <div class="aspect-video w-full rounded bg-surface-container"></div>
-            <div class="h-4 w-24 rounded bg-surface-container"></div>
-            <div class="h-6 w-full rounded bg-surface-container"></div>
-            <div class="h-4 w-3/4 rounded bg-surface-container"></div>
-          </div>
-          <div class="bg-surface rounded-md border border-outline p-lg flex flex-col gap-md animate-pulse hidden lg:flex">
-            <div class="aspect-video w-full rounded bg-surface-container"></div>
-            <div class="h-4 w-24 rounded bg-surface-container"></div>
-            <div class="h-6 w-full rounded bg-surface-container"></div>
-            <div class="h-4 w-3/4 rounded bg-surface-container"></div>
-          </div>
-        </div>
-
-        <!-- Empty State (shown if search/filter returns 0 results) -->
-        <div id="articles-empty" class="hidden bg-surface rounded-md border border-outline p-2xl text-center flex-col items-center gap-md">
-          <div class="w-14 h-14 rounded-full bg-accent-tint text-primary-blue flex items-center justify-center mx-auto">
-            <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">article</span>
-          </div>
-          <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Artikel Tidak Ditemukan</h3>
-          <p class="font-body text-body-md text-on-surface-variant max-w-md mx-auto" data-design-text-token="body-md">
-            Belum ada artikel yang sesuai dengan kata kunci atau kategori yang dipilih. Coba kata kunci lain atau tampilkan semua artikel.
-          </p>
-          <button type="button" id="empty-reset-btn" class="px-lg py-sm rounded bg-primary-blue text-on-primary-blue hover:bg-primary font-label text-label-lg transition-colors duration-state-change">
-            <span data-design-text-token="label-lg">Tampilkan Semua Artikel</span>
-          </button>
-        </div>
-
-        <!-- 3-Column Desktop / 2-Column Tablet / 1-Column Mobile Grid -->
-        <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch">
-
-          <!-- Card 1 -->
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Pendidikan" data-title="Kurikulum Literasi Data Mulai Diterapkan di Perguruan Tinggi Negeri" data-author="Dewi Kartika" class="article-card bg-surface rounded-md border border-outline overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-[transform,box-shadow] duration-surface-enter ease-surface-enter flex flex-col">
-            <div class="aspect-video w-full overflow-hidden bg-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMwfdAU10VvMxZ-mnjlrbxb8zP-GEav6SkkxYzrc2K_Us6wzStcEq1KOHxWFKFY3o9sC85BzKsidbYw4zHS95h3nsAWy4O6e2h5EKP_afaFw5UWDMCOObUg6Qioa1Q3LGfqu2Mcd_5qaA0Ll52EPdZEUBL5c2ptGfA5CYzLBP9OAX7S3gINnOiuosCKBiZVayNfFpCowi0UAxlnlvLmu-H0pTsNDQ2ADvj-FD1wNzgviluSizFfg8T1gmqJA" alt="Mahasiswa belajar di perpustakaan universitas modern dengan fasilitas digital" loading="lazy" class="w-full h-full object-cover" data-stitch-original-src="741ab05eea76c8b4===../../images/artikel_pendidikan.jpg">
-            </div>
-            <div class="p-lg flex flex-col gap-sm flex-1">
-              <header class="flex flex-col gap-sm">
-                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex self-start px-md py-xs rounded-full bg-accent-tint text-on-accent-tint">
-                  <span data-design-text-token="label-md" class="font-label text-label-md">Pendidikan</span>
-                </span>
-                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface text-balance">
-                  Kurikulum Literasi Data Mulai Diterapkan di Perguruan Tinggi Negeri
-                </h3>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty flex-1">
-                Sejumlah kampus negeri menyelaraskan mata kuliah dasar dengan analisis data terapan guna menjawab kebutuhan industri riset nasional.
-              </p>
-              <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
-                <div class="flex flex-col">
-                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Dewi Kartika</span>
-                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">9 Des 2026</span>
-                </div>
-                <button type="button" data-article-id="art-1" class="open-article-btn inline-flex items-center gap-xs font-label text-label-lg text-primary-blue hover:text-primary shrink-0">
-                  <span data-design-text-token="label-lg">Baca Selengkapnya</span>
-                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
-                </button>
-              </footer>
-            </div>
-          </article>
-
-          <!-- Card 2 -->
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Kesehatan" data-title="Layanan Telemedisin Terintegrasi Menjangkau Puskesmas di Wilayah Timur" data-author="dr. Hendra Wijaya" class="article-card bg-surface rounded-md border border-outline overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-[transform,box-shadow] duration-surface-enter ease-surface-enter flex flex-col">
-            <div class="aspect-video w-full overflow-hidden bg-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCf08lpRnDzFw8Q2fZnhVNTzipeSofmMRn11jS8ww1Q7zVW6_YPdGi3qIeFIEd30YSKeM6dyYMBZWFbrHYpsSlfjQfHdhoVtbwknnen8rN4QIJ0YM4sUuGE7zoGgPoHKz_s7qfXsZwtnK8HYLb-RHKnSXsOhfvZc7cgvHY6wyi3u9qwWgpYIQIOJtKQr7AAqoFhM-4MNot9bdRLouhgGzqscF8DAYEK8iDT1B3dcRQvEhCmzQU5V1KOEiCRVg" alt="Dokter meninjau hasil pemindaian diagnostik digital di pusat riset medis" loading="lazy" class="w-full h-full object-cover" data-stitch-original-src="49c3c20b2c2f47f2===../../images/artikel_kesehatan.jpg">
-            </div>
-            <div class="p-lg flex flex-col gap-sm flex-1">
-              <header class="flex flex-col gap-sm">
-                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex self-start px-md py-xs rounded-full bg-accent-tint text-on-accent-tint">
-                  <span data-design-text-token="label-md" class="font-label text-label-md">Kesehatan</span>
-                </span>
-                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface text-balance">
-                  Layanan Telemedisin Terintegrasi Menjangkau Puskesmas di Wilayah Timur
-                </h3>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty flex-1">
-                Koneksi satelit berkecepatan tinggi memungkinkan konsultasi dokter spesialis secara langsung bagi fasilitas kesehatan tingkat pertama.
-              </p>
-              <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
-                <div class="flex flex-col">
-                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">dr. Hendra Wijaya</span>
-                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">8 Des 2026</span>
-                </div>
-                <button type="button" data-article-id="art-2" class="open-article-btn inline-flex items-center gap-xs font-label text-label-lg text-primary-blue hover:text-primary shrink-0">
-                  <span data-design-text-token="label-lg">Baca Selengkapnya</span>
-                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
-                </button>
-              </footer>
-            </div>
-          </article>
-
-          <!-- Card 3 -->
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Teknologi" data-title="Pembangkit Surya Terapung Baru Memasok Listrik Kawasan Industri Hijau" data-author="Bagus Prasetyo" class="article-card bg-surface rounded-md border border-outline overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-[transform,box-shadow] duration-surface-enter ease-surface-enter flex flex-col">
-            <div class="aspect-video w-full overflow-hidden bg-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFsXMesOpGQG_nYMIjLRDpi_rIVflCA6y0oHWvFVawzpFjZznuJYAluA1gH06AHFqzkTiTQCm38wdTBLDU-AAz3H36smIdkTqe_nM2QCDMsnhtoUtJf-_-B6p9PScPiNNpIO8OzQadyxlSDxX2J4v9yxKj81glZfZfVEYHhF636wzhMQBaPVhrOzS23SssFLJnfTX8Kou5O5McZ3CK7e2B2dehUvOdez8Lcn4vxuYg5_ZREFUWzNp4ZXp6u7a_BA" alt="Deretan panel surya di kawasan pesisir Indonesia di bawah langit biru cerah" loading="lazy" class="w-full h-full object-cover" data-stitch-original-src="f1d6397f2be6f609===../../images/artikel_energi_hijau.jpg">
-            </div>
-            <div class="p-lg flex flex-col gap-sm flex-1">
-              <header class="flex flex-col gap-sm">
-                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex self-start px-md py-xs rounded-full bg-accent-tint text-on-accent-tint">
-                  <span data-design-text-token="label-md" class="font-label text-label-md">Teknologi</span>
-                </span>
-                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface text-balance">
-                  Pembangkit Surya Terapung Baru Memasok Listrik Kawasan Industri Hijau
-                </h3>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty flex-1">
-                Kapasitas energi terbarukan nasional bertambah signifikan seiring beroperasinya instalasi surya berteknologi penyimpanan baterai skala besar.
-              </p>
-              <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
-                <div class="flex flex-col">
-                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Bagus Prasetyo</span>
-                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">8 Des 2026</span>
-                </div>
-                <button type="button" data-article-id="art-3" class="open-article-btn inline-flex items-center gap-xs font-label text-label-lg text-primary-blue hover:text-primary shrink-0">
-                  <span data-design-text-token="label-lg">Baca Selengkapnya</span>
-                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
-                </button>
-              </footer>
-            </div>
-          </article>
-
-          <!-- Card 4 -->
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Pemerintahan" data-title="Forum Kebijakan Fiskal Bahas Insentif Riset dan Manufaktur Daerah" data-author="Arif Budiman" class="article-card bg-surface rounded-md border border-outline overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-[transform,box-shadow] duration-surface-enter ease-surface-enter flex flex-col">
-            <div class="aspect-video w-full overflow-hidden bg-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIfNAZJJBj7E2It8fy6hSpziU3ITyaZuA-PqICyElEJkDNtu5OE0_h5WvY12H-KXx1lqhMFYz87_MDZ9IpHNYwlyEOhWn5ciOIEKLo3BTr04ZKXlfxiOtbdJI5YUwfcz9T8jqBNul-dxOFtYspwV-dFOY-wz6LLdbYqYCPN9eHzZxQiu2u0UKE8LJwy_xeDrVHtDut8JiqOnJ2CPSXRw0R5BFKzKkGGNHVqBPWhQEV4mm7E0C9PXvZ4xcnO8Zvh-Vo1gM" alt="Ruang konferensi kebijakan ekonomi nasional dengan pencahayaan arsitektural" loading="lazy" class="w-full h-full object-cover" data-stitch-original-src="9ca963d42b1abfde===../../images/artikel_kebijakan_publik.jpg">
-            </div>
-            <div class="p-lg flex flex-col gap-sm flex-1">
-              <header class="flex flex-col gap-sm">
-                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex self-start px-md py-xs rounded-full bg-accent-tint text-on-accent-tint">
-                  <span data-design-text-token="label-md" class="font-label text-label-md">Pemerintahan</span>
-                </span>
-                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface text-balance">
-                  Forum Kebijakan Fiskal Bahas Insentif Riset dan Manufaktur Daerah
-                </h3>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty flex-1">
-                Pemerintah menargetkan peningkatan nilai tambah industri pengolahan melalui skema keringanan pajak berbasis penciptaan lapangan kerja.
-              </p>
-              <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
-                <div class="flex flex-col">
-                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Arif Budiman</span>
-                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">7 Des 2026</span>
-                </div>
-                <button type="button" data-article-id="art-4" class="open-article-btn inline-flex items-center gap-xs font-label text-label-lg text-primary-blue hover:text-primary shrink-0">
-                  <span data-design-text-token="label-lg">Baca Selengkapnya</span>
-                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
-                </button>
-              </footer>
-            </div>
-          </article>
-
-          <!-- Card 5 -->
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Ekonomi" data-title="Kopi Spesialti Nusantara Tembus Jaringan Ritel Eropa dan Asia Timur" data-author="Ratna Kusuma" class="article-card bg-surface rounded-md border border-outline overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-[transform,box-shadow] duration-surface-enter ease-surface-enter flex flex-col">
-            <div class="aspect-video w-full overflow-hidden bg-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgtsaTkyyusW0iBE_0E5OmtPwzuK3k_WtG3dur67Gq-6ieXucpeiVPpfGt5FNeEmTkS4Kc7rLcdY_bzk3-IJpyqnZy4Le7mG22o5td7HeXCPUxvALpL8p-yVCsCrnnMgrj5DW_KKI4PfU8yqi-OVE7h-AiHHS9tXMdA0rz1ecGfbM7qVw0IkjYitWnf2AIzpvOfod7sCfQKcaad2rH4hVDAkHeMKPDzAhrutb6Kl0epfFlOH5NL2wCHy43vJ2-" alt="Rumah sangrai kopi spesialti Indonesia yang menyiapkan kemasan ekspor" loading="lazy" class="w-full h-full object-cover" data-stitch-original-src="d4a463690b9407dd===../../images/artikel_umkm_ekspor.jpg">
-            </div>
-            <div class="p-lg flex flex-col gap-sm flex-1">
-              <header class="flex flex-col gap-sm">
-                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex self-start px-md py-xs rounded-full bg-accent-tint text-on-accent-tint">
-                  <span data-design-text-token="label-md" class="font-label text-label-md">Ekonomi</span>
-                </span>
-                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface text-balance">
-                  Kopi Spesialti Nusantara Tembus Jaringan Ritel Eropa dan Asia Timur
-                </h3>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty flex-1">
-                Standardisasi pascapanen dan sertifikasi ketelusuran asal biji kopi membuka peluang kontrak ekspor jangka panjang bagi koperasi petani.
-              </p>
-              <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
-                <div class="flex flex-col">
-                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Ratna Kusuma</span>
-                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">6 Des 2026</span>
-                </div>
-                <button type="button" data-article-id="art-5" class="open-article-btn inline-flex items-center gap-xs font-label text-label-lg text-primary-blue hover:text-primary shrink-0">
-                  <span data-design-text-token="label-lg">Baca Selengkapnya</span>
-                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
-                </button>
-              </footer>
-            </div>
-          </article>
-
-          <!-- Card 6 -->
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Opini" data-title="Merancang Ruang Terbuka Hijau sebagai Infrastruktur Sosial Kota Modern" data-author="Nadia Larasati" class="article-card bg-surface rounded-md border border-outline overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-[transform,box-shadow] duration-surface-enter ease-surface-enter flex flex-col">
-            <div class="aspect-video w-full overflow-hidden bg-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6Mua0czSMvFnkPD4jxr-XUAWsglOCky7E73VoSYElvcn72j4g6oXFpPcOfGdc783IFytX4srYAhOUuA9S-CoxuyOkipAV7MREZAweBfK5KCnaFci7yD7plYcTPCJayD1oEZEkZUPyH7FSLAW0Ti58RuseDkl3qDIfJ6Emb2BjG7A_GsrEDmMSLG0Wizf4NJyfkFhk-ud6QXtDZBWSQJEeMJZNNqnV_ji_iqmf5pgs3pQKOTZEs9fNcvGi8Z4" alt="Taman kota ramah pejalan kaki yang rindang di kawasan perkantoran Jakarta" loading="lazy" class="w-full h-full object-cover" data-stitch-original-src="9e1dda947c534289===../../images/artikel_opini_kota.jpg">
-            </div>
-            <div class="p-lg flex flex-col gap-sm flex-1">
-              <header class="flex flex-col gap-sm">
-                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex self-start px-md py-xs rounded-full bg-accent-tint text-on-accent-tint">
-                  <span data-design-text-token="label-md" class="font-label text-label-md">Opini</span>
-                </span>
-                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface text-balance">
-                  Merancang Ruang Terbuka Hijau sebagai Infrastruktur Sosial Kota Modern
-                </h3>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty flex-1">
-                Revitalisasi trotoar dan taman kota bukan sekadar estetika, melainkan investasi kesehatan publik dan ketahanan iklim perkotaan.
-              </p>
-              <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
-                <div class="flex flex-col">
-                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nadia Larasati</span>
-                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">5 Des 2026</span>
-                </div>
-                <button type="button" data-article-id="art-6" class="open-article-btn inline-flex items-center gap-xs font-label text-label-lg text-primary-blue hover:text-primary shrink-0">
-                  <span data-design-text-token="label-lg">Baca Selengkapnya</span>
-                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
-                </button>
-              </footer>
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <!-- 4. SECTION - FEATURED / EDITOR'S CHOICE -->
-      <section id="pilihan-redaksi" class="bg-surface border-y border-outline py-2xl">
-        <div class="max-w-7xl mx-auto px-md md:px-lg">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-md mb-xl">
-            <div>
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Pilihan Redaksi</h2>
-              <p class="font-body text-body-md text-on-surface-variant mt-xs" data-design-text-token="body-md">
-                Liputan investigasi dan esai terpilih yang dikurasi oleh dewan redaksi minggu ini.
-              </p>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-stretch">
-            <!-- Main Featured Article (7 cols) -->
-            <article class="lg:col-span-7 bg-background rounded-md border border-outline overflow-hidden flex flex-col">
-              <div class="aspect-video w-full overflow-hidden bg-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIfNAZJJBj7E2It8fy6hSpziU3ITyaZuA-PqICyElEJkDNtu5OE0_h5WvY12H-KXx1lqhMFYz87_MDZ9IpHNYwlyEOhWn5ciOIEKLo3BTr04ZKXlfxiOtbdJI5YUwfcz9T8jqBNul-dxOFtYspwV-dFOY-wz6LLdbYqYCPN9eHzZxQiu2u0UKE8LJwy_xeDrVHtDut8JiqOnJ2CPSXRw0R5BFKzKkGGNHVqBPWhQEV4mm7E0C9PXvZ4xcnO8Zvh-Vo1gM" alt="Sidang forum ekonomi dan kebijakan publik tingkat nasional" loading="lazy" class="w-full h-full object-cover" data-stitch-original-src="9ca963d42b1abfde===../../images/artikel_kebijakan_publik.jpg">
-              </div>
-              <div class="p-lg md:p-xl flex flex-col gap-md flex-1">
-                <div class="flex items-center gap-sm">
-                  <span class="inline-flex px-md py-xs rounded-full bg-primary text-on-primary font-label text-label-md" data-design-text-token="label-md">Laporan Khusus</span>
-                  <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">9 Des 2026</span>
-                </div>
-                <h3 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">
-                  Peta Jalan Transisi Industri 2027: Menimbang Daya Saing dan Kesiapan SDM Nasional
-                </h3>
-                <p class="font-body text-body-lg text-on-surface-variant text-pretty flex-1" data-design-text-token="body-lg">
-                  Laporan mendalam mengenai bagaimana kawasan industri baru memadukan otomatisasi, pelatihan vokasi, dan pasokan energi bersih untuk menjaga laju ekspor non-migas.
-                </p>
-                <div class="pt-md border-t border-outline flex items-center justify-between gap-md">
-                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tim Redaksi Ekonomi • 8 menit baca</span>
-                  <button type="button" data-article-id="feat-main" class="open-article-btn inline-flex items-center gap-xs font-label text-label-lg text-primary-blue hover:text-primary">
-                    <span data-design-text-token="label-lg">Baca Selengkapnya</span>
-                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                  </button>
-                </div>
-              </div>
-            </article>
-
-            <!-- 3 Supporting Editorial Articles (5 cols) -->
-            <div class="lg:col-span-5 flex flex-col gap-md justify-between">
-
-              <article class="bg-background rounded-md border border-outline p-md flex gap-md items-center hover:border-primary-blue transition-colors duration-state-change">
-                <div class="w-28 h-24 rounded overflow-hidden shrink-0 bg-surface-container">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMwfdAU10VvMxZ-mnjlrbxb8zP-GEav6SkkxYzrc2K_Us6wzStcEq1KOHxWFKFY3o9sC85BzKsidbYw4zHS95h3nsAWy4O6e2h5EKP_afaFw5UWDMCOObUg6Qioa1Q3LGfqu2Mcd_5qaA0Ll52EPdZEUBL5c2ptGfA5CYzLBP9OAX7S3gINnOiuosCKBiZVayNfFpCowi0UAxlnlvLmu-H0pTsNDQ2ADvj-FD1wNzgviluSizFfg8T1gmqJA" alt="Perpustakaan digital mahasiswa" loading="lazy" class="w-full h-full object-cover" data-stitch-original-src="741ab05eea76c8b4===../../images/artikel_pendidikan.jpg">
-                </div>
-                <div class="flex flex-col gap-xs min-w-0 flex-1">
-                  <span class="font-label text-label-md text-primary-blue" data-design-text-token="label-md">Pendidikan</span>
-                  <h3 class="font-title text-title-md text-on-surface text-balance" data-design-text-token="title-md">
-                    <button type="button" data-article-id="feat-1" class="open-article-btn text-left hover:text-primary-blue transition-colors duration-state-change">
-                      Beasiswa Riset Kolaboratif Dorong Publikasi Ilmiah Kampus Daerah
-                    </button>
-                  </h3>
-                  <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">7 Des 2026 • Dewi Kartika</span>
-                </div>
-              </article>
-
-              <article class="bg-background rounded-md border border-outline p-md flex gap-md items-center hover:border-primary-blue transition-colors duration-state-change">
-                <div class="w-28 h-24 rounded overflow-hidden shrink-0 bg-surface-container">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCf08lpRnDzFw8Q2fZnhVNTzipeSofmMRn11jS8ww1Q7zVW6_YPdGi3qIeFIEd30YSKeM6dyYMBZWFbrHYpsSlfjQfHdhoVtbwknnen8rN4QIJ0YM4sUuGE7zoGgPoHKz_s7qfXsZwtnK8HYLb-RHKnSXsOhfvZc7cgvHY6wyi3u9qwWgpYIQIOJtKQr7AAqoFhM-4MNot9bdRLouhgGzqscF8DAYEK8iDT1B3dcRQvEhCmzQU5V1KOEiCRVg" alt="Laboratorium riset kesehatan" loading="lazy" class="w-full h-full object-cover" data-stitch-original-src="49c3c20b2c2f47f2===../../images/artikel_kesehatan.jpg">
-                </div>
-                <div class="flex flex-col gap-xs min-w-0 flex-1">
-                  <span class="font-label text-label-md text-primary-blue" data-design-text-token="label-md">Kesehatan</span>
-                  <h3 class="font-title text-title-md text-on-surface text-balance" data-design-text-token="title-md">
-                    <button type="button" data-article-id="feat-2" class="open-article-btn text-left hover:text-primary-blue transition-colors duration-state-change">
-                      Standar Keamanan Rekam Medis Elektronik Diperketat Awal Tahun Depan
-                    </button>
-                  </h3>
-                  <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">6 Des 2026 • dr. Hendra Wijaya</span>
-                </div>
-              </article>
-
-              <article class="bg-background rounded-md border border-outline p-md flex gap-md items-center hover:border-primary-blue transition-colors duration-state-change">
-                <div class="w-28 h-24 rounded overflow-hidden shrink-0 bg-surface-container">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFsXMesOpGQG_nYMIjLRDpi_rIVflCA6y0oHWvFVawzpFjZznuJYAluA1gH06AHFqzkTiTQCm38wdTBLDU-AAz3H36smIdkTqe_nM2QCDMsnhtoUtJf-_-B6p9PScPiNNpIO8OzQadyxlSDxX2J4v9yxKj81glZfZfVEYHhF636wzhMQBaPVhrOzS23SssFLJnfTX8Kou5O5McZ3CK7e2B2dehUvOdez8Lcn4vxuYg5_ZREFUWzNp4ZXp6u7a_BA" alt="Instalasi energi terbarukan" loading="lazy" class="w-full h-full object-cover" data-stitch-original-src="f1d6397f2be6f609===../../images/artikel_energi_hijau.jpg">
-                </div>
-                <div class="flex flex-col gap-xs min-w-0 flex-1">
-                  <span class="font-label text-label-md text-primary-blue" data-design-text-token="label-md">Berita</span>
-                  <h3 class="font-title text-title-md text-on-surface text-balance" data-design-text-token="title-md">
-                    <button type="button" data-article-id="feat-3" class="open-article-btn text-left hover:text-primary-blue transition-colors duration-state-change">
-                      Jaringan Transmisi Listrik Pintar Mulai Diuji Coba di Jawa Bagian Barat
-                    </button>
-                  </h3>
-                  <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">5 Des 2026 • Bagus Prasetyo</span>
-                </div>
-              </article>
-
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 5. SECTION - KATEGORI BLOG -->
-      <section id="kategori" class="max-w-7xl mx-auto px-md md:px-lg py-2xl">
-        <div class="mb-xl">
-          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Jelajahi Kategori</h2>
-          <p class="font-body text-body-md text-on-surface-variant mt-xs" data-design-text-token="body-md">
-            Pilih rubrik berita dan topik artikel sesuai fokus informasi yang Anda butuhkan.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md">
-          <a href="#artikel-terbaru" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-filter-category="Berita" class="category-card text-left bg-surface rounded-md border border-outline p-lg flex items-center gap-md hover:border-primary-blue hover:bg-accent-tint transition-colors duration-state-change">
-            <div class="w-12 h-12 rounded bg-accent-tint text-primary-blue flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">breaking_news</span>
-            </div>
-            <div class="min-w-0">
-              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Berita</h3>
-              <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">128 Artikel</p>
-            </div>
-          </a>
-
-          <a href="#artikel-terbaru" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-filter-category="Teknologi" class="category-card text-left bg-surface rounded-md border border-outline p-lg flex items-center gap-md hover:border-primary-blue hover:bg-accent-tint transition-colors duration-state-change">
-            <div class="w-12 h-12 rounded bg-accent-tint text-primary-blue flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">memory</span>
-            </div>
-            <div class="min-w-0">
-              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Teknologi</h3>
-              <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">64 Artikel</p>
-            </div>
-          </a>
-
-          <a href="#artikel-terbaru" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-filter-category="Pendidikan" class="category-card text-left bg-surface rounded-md border border-outline p-lg flex items-center gap-md hover:border-primary-blue hover:bg-accent-tint transition-colors duration-state-change">
-            <div class="w-12 h-12 rounded bg-accent-tint text-primary-blue flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
-            </div>
-            <div class="min-w-0">
-              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Pendidikan</h3>
-              <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">49 Artikel</p>
-            </div>
-          </a>
-
-          <a href="#artikel-terbaru" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-filter-category="Pemerintahan" class="category-card text-left bg-surface rounded-md border border-outline p-lg flex items-center gap-md hover:border-primary-blue hover:bg-accent-tint transition-colors duration-state-change">
-            <div class="w-12 h-12 rounded bg-accent-tint text-primary-blue flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance</span>
-            </div>
-            <div class="min-w-0">
-              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Pemerintahan</h3>
-              <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">53 Artikel</p>
-            </div>
-          </a>
-
-          <a href="#artikel-terbaru" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-filter-category="Ekonomi" class="category-card text-left bg-surface rounded-md border border-outline p-lg flex items-center gap-md hover:border-primary-blue hover:bg-accent-tint transition-colors duration-state-change">
-            <div class="w-12 h-12 rounded bg-accent-tint text-primary-blue flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">trending_up</span>
-            </div>
-            <div class="min-w-0">
-              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Ekonomi</h3>
-              <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">87 Artikel</p>
-            </div>
-          </a>
-
-          <a href="#artikel-terbaru" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-filter-category="Kesehatan" class="category-card text-left bg-surface rounded-md border border-outline p-lg flex items-center gap-md hover:border-primary-blue hover:bg-accent-tint transition-colors duration-state-change">
-            <div class="w-12 h-12 rounded bg-accent-tint text-primary-blue flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">health_and_safety</span>
-            </div>
-            <div class="min-w-0">
-              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Kesehatan</h3>
-              <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">41 Artikel</p>
-            </div>
-          </a>
-
-          <a href="#artikel-terbaru" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-filter-category="Opini" class="category-card text-left bg-surface rounded-md border border-outline p-lg flex items-center gap-md hover:border-primary-blue hover:bg-accent-tint transition-colors duration-state-change">
-            <div class="w-12 h-12 rounded bg-accent-tint text-primary-blue flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">edit_note</span>
-            </div>
-            <div class="min-w-0">
-              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Opini</h3>
-              <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">36 Artikel</p>
-            </div>
-          </a>
-
-          <a href="#artikel-terbaru" data-filter-category="Semua" class="category-card text-left bg-primary text-on-primary rounded-md border border-primary p-lg flex items-center gap-md hover:bg-primary-blue transition-colors duration-state-change">
-            <div class="w-12 h-12 rounded bg-primary-blue text-on-primary-blue flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">apps</span>
-            </div>
-            <div class="min-w-0">
-              <h3 class="font-title text-title-md text-on-primary" data-design-text-token="title-md">Semua Topik</h3>
-              <p class="font-body text-body-md text-primary-container tabular-nums" data-design-text-token="body-md">458 Artikel</p>
-            </div>
-          </a>
-        </div>
-      </section>
-
-      <!-- 6. SECTION - NEWSLETTER / CALL TO ACTION -->
-      <section id="newsletter" class="max-w-7xl mx-auto px-md md:px-lg pb-2xl">
-        <div class="bg-primary text-on-primary rounded-lg p-xl md:p-2xl shadow-md">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-center">
-            <div class="lg:col-span-6 flex flex-col gap-sm">
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
-                Ringkasan Berita Pagi Langsung ke Kotak Masuk Anda
-              </h2>
-              <p class="font-body text-body-lg text-primary-container text-pretty" data-design-text-token="body-lg">
-                Dapatkan kurasi berita utama, analisis ekonomi, dan sorotan kebijakan setiap hari kerja pukul 06.00 WIB tanpa gangguan iklan berlebih.
-              </p>
-            </div>
-
-            <div class="lg:col-span-6">
-              <form id="newsletter-form" novalidate class="flex flex-col gap-sm">
-                <div class="flex flex-col sm:flex-row gap-sm">
-                  <input id="newsletter-email" type="email" inputmode="email" required aria-label="Alamat email untuk berlangganan newsletter" placeholder="nama@perusahaan.co.id" class="flex-1 px-md py-md rounded border border-primary-blue bg-surface text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-accent text-body-md">
-                  <button type="submit" class="px-xl py-md rounded bg-accent text-on-accent hover:bg-surface hover:text-primary font-label text-label-lg transition-colors duration-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface">
-                    <span data-design-text-token="label-lg">Subscribe</span>
-                  </button>
-                </div>
-                <p id="newsletter-feedback" role="status" aria-live="polite" class="font-body text-body-md text-primary-container min-h-6">
-                  Gratis. Anda dapat berhenti berlangganan kapan saja.
-                </p>
-              </form>
-            </div>
-          </div>
-        </div>
-      </section>
-
-    </main>
-
-    <!-- 7. FOOTER - MODERN INFORMATION FOOTER -->
-    <footer id="kontak" class="bg-primary text-on-primary border-t border-primary-blue">
-      <div class="max-w-7xl mx-auto px-md md:px-lg py-2xl">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-xl">
-
-          <!-- KOLOM 1 - ABOUT -->
-          <div class="flex flex-col gap-md">
-            <div class="flex items-center gap-sm">
-              <div class="w-10 h-10 rounded bg-primary-blue text-on-primary-blue flex items-center justify-center">
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">newspaper</span>
-              </div>
-              <span class="font-headline text-headline-md text-on-primary" data-design-text-token="headline-md">Warta Nusantara</span>
-            </div>
-            <p class="font-body text-body-md text-primary-container text-pretty" data-design-text-token="body-md">
-              Media digital independen dan blog editorial korporat yang menyajikan berita akurat, analisis ekonomi, dan wawasan teknologi untuk pembaca Indonesia.
-            </p>
-            <div class="flex items-center gap-sm pt-xs">
-              <a href="#beranda" aria-label="X / Twitter" class="w-9 h-9 rounded-full bg-primary-blue text-on-primary-blue hover:bg-accent hover:text-on-accent flex items-center justify-center transition-colors duration-state-change">
-                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
-              </a>
-              <a href="#beranda" aria-label="Instagram" class="w-9 h-9 rounded-full bg-primary-blue text-on-primary-blue hover:bg-accent hover:text-on-accent flex items-center justify-center transition-colors duration-state-change">
-                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2m0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4zm8.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6"></path></svg>
-              </a>
-              <a href="#beranda" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-primary-blue text-on-primary-blue hover:bg-accent hover:text-on-accent flex items-center justify-center transition-colors duration-state-change">
-                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"></path></svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- KOLOM 2 - QUICK LINKS -->
-          <div class="flex flex-col gap-md">
-            <h3 class="font-title text-title-md text-on-primary" data-design-text-token="title-md">Tautan Cepat</h3>
-            <ul class="flex flex-col gap-sm">
-              <li><a href="#beranda" class="font-body text-body-md text-primary-container hover:text-accent transition-colors duration-state-change">Beranda</a></li>
-              <li><a href="#pilihan-redaksi" class="font-body text-body-md text-primary-container hover:text-accent transition-colors duration-state-change">Tentang Kami</a></li>
-              <li><a href="#artikel-terbaru" class="font-body text-body-md text-primary-container hover:text-accent transition-colors duration-state-change">Artikel</a></li>
-              <li><a href="#kategori" class="font-body text-body-md text-primary-container hover:text-accent transition-colors duration-state-change">Kategori</a></li>
-              <li><a href="#kontak" class="font-body text-body-md text-primary-container hover:text-accent transition-colors duration-state-change">Kontak</a></li>
-              <li><a href="#kebijakan-privasi" class="font-body text-body-md text-primary-container hover:text-accent transition-colors duration-state-change">Kebijakan Privasi</a></li>
-            </ul>
-          </div>
-
-          <!-- KOLOM 3 - CONTACT INFORMATION -->
-          <div class="flex flex-col gap-md">
-            <h3 class="font-title text-title-md text-on-primary" data-design-text-token="title-md">Informasi Kontak</h3>
-            <ul class="flex flex-col gap-md">
-              <li class="flex items-start gap-sm">
-                <span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">location_on</span>
-                <span id="office-address" class="font-body text-body-md text-primary-container">Jl. Kebon Sirih No. 48, Menteng, Jakarta Pusat 10340</span>
-              </li>
-              <li class="flex items-center gap-sm">
-                <span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">call</span>
-                <a href="tel:+622155501928" class="font-body text-body-md text-primary-container hover:text-accent tabular-nums">+62 21 5550 1928</a>
-              </li>
-              <li class="flex items-center gap-sm">
-                <span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">mail</span>
-                <a href="mailto:redaksi@wartanusantara.id" class="font-body text-body-md text-primary-container hover:text-accent">redaksi@wartanusantara.id</a>
-              </li>
-              <li class="flex items-start gap-sm">
-                <span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">schedule</span>
-                <span class="font-body text-body-md text-primary-container">Senin – Jumat, 08.00 – 17.00 WIB</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- KOLOM 4 - LOCATION MAP -->
-          <div class="flex flex-col gap-md">
-            <h3 class="font-title text-title-md text-on-primary" data-design-text-token="title-md">Lokasi Kantor</h3>
-            <div class="w-full h-44 rounded-md overflow-hidden border border-primary-blue bg-primary-blue">
-              <iframe title="Peta Lokasi Kantor Redaksi Warta Nusantara" src="https://www.openstreetmap.org/export/embed.html?bbox=106.8220%2C-6.1880%2C106.8360%2C-6.1790&amp;layer=mapnik&amp;marker=-6.1835%2C106.8294" class="w-full h-full border-0" loading="lazy"></iframe>
-            </div>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=-6.1835,106.8294" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm px-md py-sm rounded bg-primary-blue text-on-primary-blue hover:bg-accent hover:text-on-accent font-label text-label-lg transition-colors duration-state-change">
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
-              <span data-design-text-token="label-lg">Petunjuk Arah</span>
-            </a>
-          </div>
-
-        </div>
-
-        <!-- Bottom Bar -->
-        <div class="mt-2xl pt-lg border-t border-primary-blue flex flex-col sm:flex-row items-center justify-between gap-md">
-          <p class="font-body text-body-md text-primary-container tabular-nums" data-design-text-token="body-md">
-            © <span id="current-year">2026</span> Warta Nusantara. Hak cipta dilindungi undang-undang.
-          </p>
-          <div class="flex items-center gap-lg">
-            <a id="kebijakan-privasi" href="#kontak" class="font-body text-body-md text-primary-container hover:text-accent">Privacy Policy</a>
-            <a href="#kontak" class="font-body text-body-md text-primary-container hover:text-accent">Terms of Service</a>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-  </div>
-
-  <!-- ARTICLE PREVIEW MODAL (Interactive Reading Experience) -->
-  <div id="article-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-md" role="dialog" aria-modal="true" aria-labelledby="modal-article-title">
-    <div id="modal-backdrop" class="fixed inset-0 bg-primary opacity-75"></div>
-    <div class="relative bg-surface text-on-surface rounded-lg border border-outline shadow-xl max-w-2xl w-full max-h-[921px] overflow-y-auto z-10" data-stitch-vh="max-h-[921px]===max-h-[90vh]">
-      <div class="aspect-video w-full bg-surface-container overflow-hidden">
-        <img id="modal-article-img" src alt class="w-full h-full object-cover">
-      </div>
-      <div class="p-lg md:p-xl flex flex-col gap-md">
-        <div class="flex items-center justify-between gap-sm">
-          <span id="modal-article-category" class="px-md py-xs rounded-full bg-accent-tint text-on-accent-tint font-label text-label-md">Kategori</span>
-          <button id="modal-close-btn" type="button" aria-label="Tutup pratinjau artikel" class="w-9 h-9 rounded-full bg-surface-container text-on-surface hover:bg-primary-container flex items-center justify-center">
-            <span class="material-symbols-outlined text-title-md">close</span>
-          </button>
-        </div>
-        <h3 id="modal-article-title" class="font-headline text-headline-md md:text-headline-lg text-on-surface text-balance">Judul Artikel</h3>
-        <p id="modal-article-meta" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">Penulis • Tanggal</p>
-        <p id="modal-article-body" class="font-body text-body-lg text-on-surface-variant text-pretty">Isi ringkasan artikel.</p>
+    <div class="f-bottom">
+      <p>&copy; <span id="current-year">2026</span> Warta Nusantara. Hak cipta dilindungi.</p>
+      <div class="f-legal">
+        <a href="#kontak" id="kebijakan-privasi">Kebijakan Privasi</a>
+        <a href="#kontak">Ketentuan Layanan</a>
       </div>
     </div>
   </div>
+</footer>
 
-  <script data-stitch-original-script="1771292605209ce9===../../images/hero_ekonomi_digital.jpg|||715f3e0b4c83ef10===../../images/hero_teknologi_ai.jpg|||4c3ef391ba828a36===../../images/hero_infrastruktur_publik.jpg|||741ab05eea76c8b4===../../images/artikel_pendidikan.jpg|||49c3c20b2c2f47f2===../../images/artikel_kesehatan.jpg|||f1d6397f2be6f609===../../images/artikel_energi_hijau.jpg|||9ca963d42b1abfde===../../images/artikel_kebijakan_publik.jpg|||d4a463690b9407dd===../../images/artikel_umkm_ekspor.jpg|||9e1dda947c534289===../../images/artikel_opini_kota.jpg|||9ca963d42b1abfde===../../images/artikel_kebijakan_publik.jpg|||741ab05eea76c8b4===../../images/artikel_pendidikan.jpg|||49c3c20b2c2f47f2===../../images/artikel_kesehatan.jpg|||f1d6397f2be6f609===../../images/artikel_energi_hijau.jpg">
-    (function () {
-      // Dynamic current year & Indonesian date
-      var yearEl = document.getElementById('current-year');
-      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+<div class="modal fade" id="article-modal" tabindex="-1" aria-labelledby="modal-article-title" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="am-img"><img id="modal-article-img" alt=""></div>
+      <div class="modal-body am-body">
+        <div class="am-top">
+          <span class="card-cat" id="modal-article-category">Kategori</span>
+          <button class="icon-btn" type="button" data-bs-dismiss="modal" aria-label="Tutup artikel">
+            <svg class="ic"><use href="#i-x"/></svg>
+          </button>
+        </div>
+        <h3 class="am-title" id="modal-article-title">Judul Artikel</h3>
+        <p class="am-meta" id="modal-article-meta">Penulis &middot; Tanggal</p>
+        <p class="am-text" id="modal-article-body">Isi artikel.</p>
+      </div>
+    </div>
+  </div>
+</div>
 
-      // --- 1. HERO SLIDER ---
-      var slider = document.getElementById('hero-slider');
-      var slides = document.querySelectorAll('.hero-slide');
-      var dots = document.querySelectorAll('.hero-dot');
-      var prevBtn = document.getElementById('hero-prev-btn');
-      var nextBtn = document.getElementById('hero-next-btn');
-      var currentSlide = 0;
-      var autoplayTimer = null;
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+(function () {
+  'use strict';
 
-      function showSlide(index) {
-        currentSlide = (index + slides.length) % slides.length;
-        slides.forEach(function (slide, idx) {
-          if (idx === currentSlide) {
-            slide.classList.remove('opacity-0', 'pointer-events-none', 'z-0');
-            slide.classList.add('opacity-100', 'z-10');
-          } else {
-            slide.classList.remove('opacity-100', 'z-10');
-            slide.classList.add('opacity-0', 'pointer-events-none', 'z-0');
-          }
-        });
-        dots.forEach(function (dot, idx) {
-          if (idx === currentSlide) {
-            dot.classList.remove('w-2.5', 'bg-surface/50');
-            dot.classList.add('w-8', 'bg-accent');
-            dot.setAttribute('aria-selected', 'true');
-          } else {
-            dot.classList.remove('w-8', 'bg-accent');
-            dot.classList.add('w-2.5', 'bg-surface/50');
-            dot.setAttribute('aria-selected', 'false');
-          }
-        });
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  var yearEl = document.getElementById('current-year');
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  var siteNav = document.getElementById('siteNav');
+  function onScroll() {
+    if (!siteNav) return;
+    if (window.scrollY > 8) siteNav.classList.add('stuck');
+    else siteNav.classList.remove('stuck');
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  var slider = document.getElementById('hero-slider');
+  var slides = Array.prototype.slice.call(document.querySelectorAll('#hero-slider .slide'));
+  var dots = Array.prototype.slice.call(document.querySelectorAll('#hero-slider .s-dot'));
+  var current = 0;
+  var timer = null;
+
+  function showSlide(index) {
+    if (!slides.length) return;
+    current = (index + slides.length) % slides.length;
+    slides.forEach(function (slide, i) {
+      var on = i === current;
+      slide.classList.toggle('is-active', on);
+      slide.setAttribute('aria-hidden', on ? 'false' : 'true');
+    });
+    dots.forEach(function (dot, i) {
+      var on = i === current;
+      dot.classList.toggle('is-on', on);
+      dot.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+  }
+
+  function stopAuto() {
+    if (timer) { window.clearInterval(timer); timer = null; }
+  }
+
+  function startAuto() {
+    stopAuto();
+    if (slides.length > 1) {
+      timer = window.setInterval(function () { showSlide(current + 1); }, 5500);
+    }
+  }
+
+  var prevBtn = document.getElementById('hero-prev-btn');
+  var nextBtn = document.getElementById('hero-next-btn');
+  if (prevBtn) prevBtn.addEventListener('click', function () { showSlide(current - 1); });
+  if (nextBtn) nextBtn.addEventListener('click', function () { showSlide(current + 1); });
+  dots.forEach(function (dot) {
+    dot.addEventListener('click', function () {
+      showSlide(parseInt(dot.getAttribute('data-dot-index'), 10) || 0);
+    });
+  });
+  if (slider) {
+    slider.addEventListener('mouseenter', stopAuto);
+    slider.addEventListener('mouseleave', startAuto);
+    slider.addEventListener('focusin', stopAuto);
+    slider.addEventListener('focusout', startAuto);
+  }
+  startAuto();
+
+  var searchPanel = document.getElementById('searchBar');
+  var searchInput = document.getElementById('search-input');
+  var searchClose = document.getElementById('search-close-btn');
+  var searchForm = document.getElementById('search-form');
+
+  if (searchPanel) {
+    searchPanel.addEventListener('shown.bs.collapse', function () {
+      if (searchInput) searchInput.focus();
+    });
+  }
+  if (searchClose && searchPanel && window.bootstrap) {
+    searchClose.addEventListener('click', function () {
+      bootstrap.Collapse.getOrCreateInstance(searchPanel).hide();
+    });
+  }
+
+  function closeNav() {
+    var el = document.getElementById('mobileNav');
+    if (!el || !window.bootstrap) return;
+    var inst = bootstrap.Offcanvas.getInstance(el);
+    if (inst) inst.hide();
+  }
+
+  var grid = document.getElementById('articles-grid');
+  var loading = document.getElementById('articles-loading');
+  var emptyState = document.getElementById('articles-empty');
+  var badge = document.getElementById('active-filter-badge');
+  var badgeLabel = document.getElementById('active-filter-label');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var activeCategory = 'Semua';
+  var activeQuery = '';
+  var filterToken = 0;
+
+  function currentQuery() {
+    return (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+  }
+
+  function applyFilters(query) {
+    if (!grid) return;
+    activeQuery = typeof query === 'string' ? query.trim().toLowerCase() : activeQuery;
+    var token = ++filterToken;
+
+    if (loading) loading.classList.remove('d-none');
+    if (emptyState) emptyState.classList.add('d-none');
+    grid.classList.add('d-none');
+
+    window.setTimeout(function () {
+      if (token !== filterToken) return;
+      var visible = 0;
+
+      cards.forEach(function (card) {
+        var cat = card.getAttribute('data-category') || '';
+        var title = (card.getAttribute('data-title') || '').toLowerCase();
+        var author = (card.getAttribute('data-author') || '').toLowerCase();
+        var matchCat = activeCategory === 'Semua' || cat === activeCategory;
+        var matchQuery = !activeQuery ||
+          title.indexOf(activeQuery) !== -1 ||
+          author.indexOf(activeQuery) !== -1 ||
+          cat.toLowerCase().indexOf(activeQuery) !== -1;
+        var show = matchCat && matchQuery;
+        card.classList.toggle('d-none', !show);
+        if (show) visible += 1;
+      });
+
+      if (loading) loading.classList.add('d-none');
+      if (visible === 0) {
+        if (emptyState) emptyState.classList.remove('d-none');
+      } else {
+        grid.classList.remove('d-none');
       }
 
-      function startAutoplay() {
-        stopAutoplay();
-        autoplayTimer = setInterval(function () {
-          showSlide(currentSlide + 1);
-        }, 5500);
+      if (badge) {
+        var showBadge = activeCategory !== 'Semua' || !!activeQuery;
+        badge.classList.toggle('d-none', !showBadge);
+        if (badgeLabel) badgeLabel.textContent = activeCategory !== 'Semua' ? activeCategory : 'Pencarian';
       }
+    }, 200);
+  }
 
-      function stopAutoplay() {
-        if (autoplayTimer) {
-          clearInterval(autoplayTimer);
-          autoplayTimer = null;
+  function resetFilters() {
+    activeCategory = 'Semua';
+    activeQuery = '';
+    if (searchInput) searchInput.value = '';
+    if (badgeLabel) badgeLabel.textContent = 'Semua';
+    applyFilters('');
+  }
+
+  function scrollToArticles() {
+    var target = document.getElementById('artikel-terbaru');
+    if (!target) return;
+    target.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  var filterButtons = document.querySelectorAll('[data-filter-category]');
+  filterButtons.forEach(function (btn) {
+    btn.addEventListener('click', function (event) {
+      var value = btn.getAttribute('data-filter-category');
+      if (!value) return;
+      if (btn.tagName !== 'A') event.preventDefault();
+      activeCategory = value;
+      if (badgeLabel) badgeLabel.textContent = value;
+      closeNav();
+      applyFilters(activeQuery);
+      scrollToArticles();
+    });
+  });
+
+  if (searchForm) {
+    searchForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      applyFilters(currentQuery());
+      scrollToArticles();
+    });
+  }
+
+  var clearFilterBtn = document.getElementById('clear-filter-btn');
+  if (clearFilterBtn) clearFilterBtn.addEventListener('click', resetFilters);
+
+  var emptyResetBtn = document.getElementById('empty-reset-btn');
+  if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetFilters);
+
+  var viewAllBtn = document.getElementById('view-all-articles-btn');
+  if (viewAllBtn) {
+    viewAllBtn.addEventListener('click', function () {
+      resetFilters();
+      scrollToArticles();
+    });
+  }
+
+  var newsForm = document.getElementById('newsletter-form');
+  var newsEmail = document.getElementById('newsletter-email');
+  var newsFeedback = document.getElementById('newsletter-feedback');
+  if (newsForm && newsEmail) {
+    newsForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      var value = newsEmail.value.trim();
+      var valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value);
+      if (newsFeedback) {
+        newsFeedback.classList.remove('is-ok', 'is-error');
+        if (!valid) {
+          newsFeedback.classList.add('is-error');
+          newsFeedback.textContent = 'Mohon masukkan alamat email yang valid, contoh: nama@domain.com';
+        } else {
+          newsFeedback.classList.add('is-ok');
+          newsFeedback.textContent = 'Terima kasih. Konfirmasi langganan dikirim ke ' + value + '.';
         }
       }
+      newsEmail.setAttribute('aria-invalid', valid ? 'false' : 'true');
+      if (valid) newsForm.reset();
+    });
+  }
 
-      if (prevBtn) prevBtn.addEventListener('click', function () { showSlide(currentSlide - 1); });
-      if (nextBtn) nextBtn.addEventListener('click', function () { showSlide(currentSlide + 1); });
-      dots.forEach(function (dot) {
-        dot.addEventListener('click', function () {
-          var idx = parseInt(dot.getAttribute('data-dot-index'), 10);
-          showSlide(idx);
-        });
-      });
+  var articles = {
+    'hero-1': {
+      title: 'Ekonomi Digital Dorong Investasi Baru',
+      category: 'Ekonomi',
+      author: 'Tim Ekonomi',
+      date: '9 Desember 2026',
+      img: '344',
+      body: 'Integrasi sistem pembayaran lintas batas dan penguatan infrastruktur cloud mempercepat ekspansi perusahaan rintisan maupun korporasi nasional sepanjang kuartal akhir tahun. Pelaku industri jasa keuangan menilai kepastian regulasi dan ketersediaan talenta digital menjadi dua faktor penentu daya tarik investasi pada 2027.'
+    },
+    'hero-2': {
+      title: 'Kecerdasan Buatan di Ruang Redaksi',
+      category: 'Teknologi',
+      author: 'Bagus Prasetyo',
+      date: '8 Desember 2026',
+      img: '366',
+      body: 'Bagaimana lembaga riset dan media nasional memanfaatkan model bahasa lokal untuk verifikasi fakta serta transparansi arsip dokumen negara. Redaksi menempatkan pengawasan manusia pada setiap tahap, mulai dari pelabelan data hingga publikasi.'
+    },
+    'hero-3': {
+      title: 'Koridor Terpadu Kurangi Kepadatan',
+      category: 'Pemerintahan',
+      author: 'Arif Budiman',
+      date: '7 Desember 2026',
+      img: '288',
+      body: 'Integrasi tarif dan jadwal antar-moda angkutan massal mencatat kenaikan penumpang harian sebesar 28 persen dalam enam bulan terakhir. Pemerintah daerah menyiapkan penambahan armada dan fasilitas perpindahan antarmoda di simpul-simpul terpadat.'
+    },
+    'art-1': {
+      title: 'Kurikulum Literasi Data Masuk Kampus Negeri',
+      category: 'Pendidikan',
+      author: 'Dewi Kartika',
+      date: '9 Desember 2026',
+      img: '119',
+      body: 'Sejumlah kampus negeri menyelaraskan mata kuliah dasar dengan analisis data terapan guna menjawab kebutuhan industri riset nasional. Program studi lintas fakultas mulai mewajibkan mahasiswa menguasai alat pengolahan data sebelum menempuh tugas akhir.'
+    },
+    'art-2': {
+      title: 'Telemedisin Satelit Jangkau Puskesmas Timur',
+      category: 'Kesehatan',
+      author: 'dr. Hendra Wijaya',
+      date: '8 Desember 2026',
+      img: '160',
+      body: 'Koneksi satelit berkecepatan tinggi memungkinkan konsultasi dokter spesialis secara langsung bagi fasilitas kesehatan tingkat pertama. Uji coba di wilayah timur menunjukkan penurunan waktu rujukan pasien hingga 40 persen.'
+    },
+    'art-3': {
+      title: 'Pembangkit Surya Terapung Pasok Industri Hijau',
+      category: 'Teknologi',
+      author: 'Bagus Prasetyo',
+      date: '8 Desember 2026',
+      img: '385',
+      body: 'Kapasitas energi terbarukan nasional bertambah signifikan seiring beroperasinya instalasi surya berteknologi penyimpanan baterai skala besar. Kawasan industri hijau menjadi pembeli utama daya listrik bersih pada tahap awal operasi.'
+    },
+    'art-4': {
+      title: 'Insentif Fiskal untuk Riset dan Manufaktur',
+      category: 'Pemerintahan',
+      author: 'Arif Budiman',
+      date: '7 Desember 2026',
+      img: '238',
+      body: 'Pemerintah menargetkan peningkatan nilai tambah industri pengolahan melalui skema keringanan pajak berbasis penciptaan lapangan kerja. Forum kebijakan fiskal menekankan pentingnya evaluasi berkala agar insentif tepat sasaran.'
+    },
+    'art-5': {
+      title: 'Kopi Spesialti Nusantara Tembus Ritel Eropa',
+      category: 'Ekonomi',
+      author: 'Ratna Kusuma',
+      date: '6 Desember 2026',
+      img: '42',
+      body: 'Kopi spesialti dari dataran tinggi Nusantara menembus jaringan ritel Eropa dan Asia Timur lewat sertifikasi mutu serta rantai pasok yang lebih ringkas. Koperasi petani mendorong pengolahan pascapanen agar nilai tambah tetap berada di daerah.'
+    },
+    'art-6': {
+      title: 'Ruang Terbuka Hijau sebagai Infrastruktur Sosial',
+      category: 'Opini',
+      author: 'Nadia Larasati',
+      date: '5 Desember 2026',
+      img: '570',
+      body: 'Ruang terbuka hijau bukan sekadar estetika kota. Ia adalah infrastruktur sosial yang membentuk kebiasaan warga, kesehatan mental, dan ketahanan lingkungan. Perencana kota perlu memperlakukan taman sebagai layanan dasar, bukan pelengkap proyek properti.'
+    },
+    'feat-main': {
+      title: 'Transisi Industri 2027 dan Kesiapan SDM',
+      category: 'Laporan Khusus',
+      author: 'Redaksi',
+      date: '9 Desember 2026',
+      img: '826',
+      body: 'Peta jalan transisi industri menuntut kesiapan keterampilan yang belum merata. Redaksi menelaah kesenjangan antara kebijakan insentif, kapasitas pelatihan vokasi, dan kebutuhan pabrik pintar di kawasan industri prioritas, serta skenario yang paling realistis untuk 2027.'
+    },
+    'feat-1': {
+      title: 'Beasiswa Riset Dorong Publikasi Kampus',
+      category: 'Pendidikan',
+      author: 'Dewi Kartika',
+      date: '7 Desember 2026',
+      img: '119',
+      body: 'Skema beasiswa riset membantu peneliti muda menyelesaikan studi sekaligus meningkatkan jumlah publikasi terindeks. Kampus berharap program serupa diperluas ke bidang sains terapan dan ilmu sosial.'
+    },
+    'feat-2': {
+      title: 'Standar Keamanan Rekam Medis Elektronik',
+      category: 'Kesehatan',
+      author: 'dr. Hendra Wijaya',
+      date: '8 Desember 2026',
+      img: '160',
+      body: 'Digitalisasi rekam medis mempercepat layanan, tetapi membuka risiko kebocoran data pasien. Fasilitas kesehatan diminta menerapkan enkripsi, audit akses, dan pelatihan staf secara berkala.'
+    },
+    'feat-3': {
+      title: 'Jaringan Listrik Pintar Mulai Diuji',
+      category: 'Teknologi',
+      author: 'Bagus Prasetyo',
+      date: '6 Desember 2026',
+      img: '445',
+      body: 'Uji coba jaringan listrik pintar di Jawa Barat menyoroti integrasi sensor, pusat kendali, dan respons cepat saat beban melonjak. Hasil awal menunjukkan efisiensi transmisi yang lebih baik pada jam sibuk.'
+    }
+  };
 
-      if (slider) {
-        slider.addEventListener('mouseenter', stopAutoplay);
-        slider.addEventListener('mouseleave', startAutoplay);
-        slider.addEventListener('focusin', stopAutoplay);
-        slider.addEventListener('focusout', startAutoplay);
-      }
-      startAutoplay();
+  var modalEl = document.getElementById('article-modal');
+  var modalTitle = document.getElementById('modal-article-title');
+  var modalCat = document.getElementById('modal-article-category');
+  var modalMeta = document.getElementById('modal-article-meta');
+  var modalBody = document.getElementById('modal-article-body');
+  var modalImg = document.getElementById('modal-article-img');
+  var articleModal = null;
 
-      // --- 2. DESKTOP CATEGORY DROPDOWN ---
-      var dropdownBtn = document.getElementById('category-dropdown-btn');
-      var dropdownMenu = document.getElementById('category-dropdown-menu');
-      var dropdownChevron = document.getElementById('category-dropdown-chevron');
+  function openArticle(id) {
+    var data = articles[id];
+    if (!data) return;
+    if (modalTitle) modalTitle.textContent = data.title;
+    if (modalCat) modalCat.textContent = data.category;
+    if (modalMeta) modalMeta.textContent = data.author + ' \u00b7 ' + data.date;
+    if (modalBody) modalBody.textContent = data.body;
+    if (modalImg) {
+      modalImg.src = 'https://picsum.photos/id/' + data.img + '/1200/675';
+      modalImg.alt = data.title;
+    }
+    if (window.bootstrap && modalEl) {
+      articleModal = articleModal || bootstrap.Modal.getOrCreateInstance(modalEl);
+      articleModal.show();
+    }
+  }
 
-      function toggleDropdown(open) {
-        if (!dropdownMenu || !dropdownBtn) return;
-        var shouldOpen = typeof open === 'boolean' ? open : dropdownMenu.classList.contains('hidden');
-        dropdownMenu.classList.toggle('hidden', !shouldOpen);
-        dropdownBtn.setAttribute('aria-expanded', String(shouldOpen));
-        if (dropdownChevron) dropdownChevron.classList.toggle('rotate-180', shouldOpen);
-      }
+  document.querySelectorAll('.open-article-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      openArticle(btn.getAttribute('data-article-id'));
+    });
+  });
 
-      if (dropdownBtn) {
-        dropdownBtn.addEventListener('click', function (e) {
-          e.stopPropagation();
-          toggleDropdown();
-        });
-      }
-      document.addEventListener('click', function (e) {
-        var container = document.getElementById('desktop-category-dropdown');
-        if (container && !container.contains(e.target)) {
-          toggleDropdown(false);
+  document.querySelectorAll('[data-close-nav]').forEach(function (el) {
+    el.addEventListener('click', function () { closeNav(); });
+  });
+
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if ('IntersectionObserver' in window && !reduceMotion.matches) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
         }
       });
-
-      // --- 3. MOBILE NAVIGATION DRAWER ---
-      var mobileDrawer = document.getElementById('mobile-drawer');
-      var mobileOpenBtn = document.getElementById('mobile-menu-open-btn');
-      var mobileCloseBtn = document.getElementById('mobile-menu-close-btn');
-      var mobileBackdrop = document.getElementById('mobile-drawer-backdrop');
-
-      function setDrawerOpen(open) {
-        if (!mobileDrawer || !mobileOpenBtn) return;
-        mobileDrawer.classList.toggle('hidden', !open);
-        mobileOpenBtn.setAttribute('aria-expanded', String(open));
-      }
-
-      if (mobileOpenBtn) mobileOpenBtn.addEventListener('click', function () { setDrawerOpen(true); });
-      if (mobileCloseBtn) mobileCloseBtn.addEventListener('click', function () { setDrawerOpen(false); });
-      if (mobileBackdrop) mobileBackdrop.addEventListener('click', function () { setDrawerOpen(false); });
-      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
-        link.addEventListener('click', function () { setDrawerOpen(false); });
-      });
-
-      // --- 4. SEARCH & CATEGORY FILTERING WITH LOADING & EMPTY STATES ---
-      var searchToggleBtn = document.getElementById('search-toggle-btn');
-      var searchPanel = document.getElementById('search-bar-panel');
-      var searchCloseBtn = document.getElementById('search-close-btn');
-      var searchForm = document.getElementById('search-form');
-      var searchInput = document.getElementById('search-input');
-      var articlesGrid = document.getElementById('articles-grid');
-      var articlesLoading = document.getElementById('articles-loading');
-      var articlesEmpty = document.getElementById('articles-empty');
-      var activeFilterBadge = document.getElementById('active-filter-badge');
-      var activeFilterLabel = document.getElementById('active-filter-label');
-      var clearFilterBtn = document.getElementById('clear-filter-btn');
-      var emptyResetBtn = document.getElementById('empty-reset-btn');
-      var viewAllBtn = document.getElementById('view-all-articles-btn');
-
-      var activeCategory = 'Semua';
-      var activeQuery = '';
-
-      if (searchToggleBtn && searchPanel) {
-        searchToggleBtn.addEventListener('click', function () {
-          var isHidden = searchPanel.classList.contains('hidden');
-          searchPanel.classList.toggle('hidden', !isHidden);
-          searchToggleBtn.setAttribute('aria-expanded', String(isHidden));
-          if (isHidden && searchInput) searchInput.focus();
-        });
-      }
-      if (searchCloseBtn && searchPanel) {
-        searchCloseBtn.addEventListener('click', function () {
-          searchPanel.classList.add('hidden');
-          if (searchToggleBtn) searchToggleBtn.setAttribute('aria-expanded', 'false');
-        });
-      }
-
-      function applyFilters() {
-        if (!articlesGrid || !articlesLoading || !articlesEmpty) return;
-        articlesGrid.classList.add('hidden');
-        articlesEmpty.classList.add('hidden');
-        articlesEmpty.classList.remove('flex');
-        articlesLoading.classList.remove('hidden');
-
-        setTimeout(function () {
-          articlesLoading.classList.add('hidden');
-          var cards = document.querySelectorAll('.article-card');
-          var visibleCount = 0;
-          var q = activeQuery.trim().toLowerCase();
-
-          cards.forEach(function (card) {
-            var cat = card.getAttribute('data-category') || '';
-            var title = (card.getAttribute('data-title') || '').toLowerCase();
-            var author = (card.getAttribute('data-author') || '').toLowerCase();
-            var matchCat = activeCategory === 'Semua' || cat === activeCategory;
-            var matchQuery = !q || title.indexOf(q) !== -1 || author.indexOf(q) !== -1 || cat.toLowerCase().indexOf(q) !== -1;
-
-            if (matchCat && matchQuery) {
-              card.classList.remove('hidden');
-              visibleCount++;
-            } else {
-              card.classList.add('hidden');
-            }
-          });
-
-          if (activeCategory !== 'Semua' || q) {
-            activeFilterBadge.classList.remove('hidden');
-            activeFilterLabel.textContent = activeCategory !== 'Semua' && q
-              ? activeCategory + ' • "' + activeQuery + '"'
-              : (activeCategory !== 'Semua' ? activeCategory : '"' + activeQuery + '"');
-          } else {
-            activeFilterBadge.classList.add('hidden');
-          }
-
-          if (visibleCount === 0) {
-            articlesEmpty.classList.remove('hidden');
-            articlesEmpty.classList.add('flex');
-          } else {
-            articlesGrid.classList.remove('hidden');
-          }
-        }, 180);
-      }
-
-      function resetFilters() {
-        activeCategory = 'Semua';
-        activeQuery = '';
-        if (searchInput) searchInput.value = '';
-        applyFilters();
-      }
-
-      if (searchForm) {
-        searchForm.addEventListener('submit', function (e) {
-          e.preventDefault();
-          activeQuery = searchInput ? searchInput.value : '';
-          applyFilters();
-          var target = document.getElementById('artikel-terbaru');
-          if (target) target.scrollIntoView({ behavior: 'smooth' });
-        });
-      }
-
-      document.querySelectorAll('[data-filter-category]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          activeCategory = btn.getAttribute('data-filter-category') || 'Semua';
-          toggleDropdown(false);
-          setDrawerOpen(false);
-          applyFilters();
-          var target = document.getElementById('artikel-terbaru');
-          if (target) target.scrollIntoView({ behavior: 'smooth' });
-        });
-      });
-
-      if (clearFilterBtn) clearFilterBtn.addEventListener('click', resetFilters);
-      if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetFilters);
-      if (viewAllBtn) viewAllBtn.addEventListener('click', resetFilters);
-
-      // --- 5. NEWSLETTER FORM VALIDATION ---
-      var newsletterForm = document.getElementById('newsletter-form');
-      var newsletterEmail = document.getElementById('newsletter-email');
-      var newsletterFeedback = document.getElementById('newsletter-feedback');
-
-      if (newsletterForm && newsletterEmail && newsletterFeedback) {
-        newsletterForm.addEventListener('submit', function (e) {
-          e.preventDefault();
-          var val = newsletterEmail.value.trim();
-          var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-          if (!emailRegex.test(val)) {
-            newsletterEmail.setAttribute('aria-invalid', 'true');
-            newsletterFeedback.textContent = 'Mohon masukkan alamat email yang valid (contoh: nama@perusahaan.co.id).';
-            newsletterFeedback.className = 'font-body text-body-md text-accent min-h-[22px]';
-            newsletterEmail.focus();
-            return;
-          }
-          newsletterEmail.removeAttribute('aria-invalid');
-          newsletterFeedback.textContent = 'Terima kasih! Edisi perdana Buletin Pagi akan dikirim ke ' + val + '.';
-          newsletterFeedback.className = 'font-body text-body-md text-accent min-h-[22px] font-semibold';
-          newsletterEmail.value = '';
-        });
-      }
-
-      // --- 6. ARTICLE PREVIEW MODAL ---
-      var articleData = {
-        'hero-1': {
-          title: 'Akselerasi Ekonomi Digital Mendorong Investasi Baru di Sektor Jasa Keuangan',
-          category: 'Ekonomi',
-          meta: 'Tim Ekonomi • 9 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrD-U4K9L7UTCOlfPBzo8NPEMNLp6jzDq5qDuKnxUt0KV_SnjUORq-j5r8wv-D5RWMfqDF5b9fIef8GH8N1BXeOJwNee7nddGz8Vc6DbiyEGKg7bRtl43NHUF7MKqxPlOK1154soS9RlJcEdOHMNomxdObsnoz9Ue-JnZ2SDPxDpezrFAhbKlyO9PDO__wgYCvwszNoLZ-bQs0EEi07Mfd4YTKGnGkqhKFZNrDKPd3WBKnEfWx3I1QlP4OttfuWQ',
-          body: 'Integrasi sistem pembayaran lintas batas dan penguatan infrastruktur cloud mempercepat ekspansi perusahaan rintisan maupun korporasi nasional sepanjang kuartal akhir tahun. Para analis menilai kepastian regulasi dan adopsi transaksi nontunai di daerah menjadi pendorong utama pertumbuhan.'
-        },
-        'hero-2': {
-          title: 'Penerapan Kecerdasan Buatan di Ruang Redaksi dan Tata Kelola Data Publik',
-          category: 'Teknologi',
-          meta: 'Bagus Prasetyo • 8 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrBL1wlpCwPJhsMwtzAOtMLuHK32kgJSWEZ3WSqFUUEHUBDzCLUpxUrqfvOnsim8zUJQnUqngdDaOhDYkAcMjupEbwBXttIWV1SgwP3k3iqqin-NbYTPuY-698ieug-JApcHUCDzSP0NLLvxgzZFu_iOvGvKLIs4FpjIKP2fPCE1_EwrGcYPOsA73kbU0qnBWNYrNHB53jDhD_wD4ksHX514-DinmTZBu0n71fsbeOnRNnT3bQbQIo4Lrewi',
-          body: 'Lembaga riset dan media nasional kini memanfaatkan model bahasa lokal untuk membantu proses transkripsi wawancara, verifikasi data statistik, serta pengarsipan dokumen kebijakan publik agar lebih mudah diakses masyarakat.'
-        },
-        'hero-3': {
-          title: 'Koridor Transportasi Terpadu Mulai Mengurangi Kepadatan Komuter Jabodetabek',
-          category: 'Pemerintahan',
-          meta: 'Arif Budiman • 7 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrACX3WYcSBNZGZWOThtyDTMz4LL6KV4H6O46msYW_e90IIYdBRGhlzfsjPP6LRDwYcqer2SaN6hym1j94I6b6buJTZ5ews0P14YtZB3ehLP3Yl0pwSuC_Ph-Uf9w9xgrwTVWcT18VMBrbAUXBOJB_qNG-Glq3xW8wjXtvJG2fog2MS75BDW-nqneDhxd94t9wAE8hiY6FfuLnm8-_nCADaYcw6VDSZz151BX4DvtmeDWxL156O_awBqP1au-LO6DwNRhZg',
-          body: 'Integrasi tarif dan jadwal antar-moda angkutan massal mencatat kenaikan penumpang harian sebesar 28 persen dalam enam bulan terakhir, memangkas waktu tempuh rata-rata pekerja komuter.'
-        },
-        'art-1': {
-          title: 'Kurikulum Literasi Data Mulai Diterapkan di Perguruan Tinggi Negeri',
-          category: 'Pendidikan',
-          meta: 'Dewi Kartika • 9 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDMwfdAU10VvMxZ-mnjlrbxb8zP-GEav6SkkxYzrc2K_Us6wzStcEq1KOHxWFKFY3o9sC85BzKsidbYw4zHS95h3nsAWy4O6e2h5EKP_afaFw5UWDMCOObUg6Qioa1Q3LGfqu2Mcd_5qaA0Ll52EPdZEUBL5c2ptGfA5CYzLBP9OAX7S3gINnOiuosCKBiZVayNfFpCowi0UAxlnlvLmu-H0pTsNDQ2ADvj-FD1wNzgviluSizFfg8T1gmqJA',
-          body: 'Sejumlah kampus negeri menyelaraskan mata kuliah dasar dengan analisis data terapan guna menjawab kebutuhan industri riset nasional dan meningkatkan daya saing lulusan.'
-        },
-        'art-2': {
-          title: 'Layanan Telemedisin Terintegrasi Menjangkau Puskesmas di Wilayah Timur',
-          category: 'Kesehatan',
-          meta: 'dr. Hendra Wijaya • 8 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCf08lpRnDzFw8Q2fZnhVNTzipeSofmMRn11jS8ww1Q7zVW6_YPdGi3qIeFIEd30YSKeM6dyYMBZWFbrHYpsSlfjQfHdhoVtbwknnen8rN4QIJ0YM4sUuGE7zoGgPoHKz_s7qfXsZwtnK8HYLb-RHKnSXsOhfvZc7cgvHY6wyi3u9qwWgpYIQIOJtKQr7AAqoFhM-4MNot9bdRLouhgGzqscF8DAYEK8iDT1B3dcRQvEhCmzQU5V1KOEiCRVg',
-          body: 'Koneksi satelit berkecepatan tinggi memungkinkan konsultasi dokter spesialis secara langsung bagi fasilitas kesehatan tingkat pertama di wilayah kepulauan.'
-        },
-        'art-3': {
-          title: 'Pembangkit Surya Terapung Baru Memasok Listrik Kawasan Industri Hijau',
-          category: 'Teknologi',
-          meta: 'Bagus Prasetyo • 8 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCFsXMesOpGQG_nYMIjLRDpi_rIVflCA6y0oHWvFVawzpFjZznuJYAluA1gH06AHFqzkTiTQCm38wdTBLDU-AAz3H36smIdkTqe_nM2QCDMsnhtoUtJf-_-B6p9PScPiNNpIO8OzQadyxlSDxX2J4v9yxKj81glZfZfVEYHhF636wzhMQBaPVhrOzS23SssFLJnfTX8Kou5O5McZ3CK7e2B2dehUvOdez8Lcn4vxuYg5_ZREFUWzNp4ZXp6u7a_BA',
-          body: 'Kapasitas energi terbarukan nasional bertambah signifikan seiring beroperasinya instalasi surya berteknologi penyimpanan baterai skala besar.'
-        },
-        'art-4': {
-          title: 'Forum Kebijakan Fiskal Bahas Insentif Riset dan Manufaktur Daerah',
-          category: 'Pemerintahan',
-          meta: 'Arif Budiman • 7 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrAIfNAZJJBj7E2It8fy6hSpziU3ITyaZuA-PqICyElEJkDNtu5OE0_h5WvY12H-KXx1lqhMFYz87_MDZ9IpHNYwlyEOhWn5ciOIEKLo3BTr04ZKXlfxiOtbdJI5YUwfcz9T8jqBNul-dxOFtYspwV-dFOY-wz6LLdbYqYCPN9eHzZxQiu2u0UKE8LJwy_xeDrVHtDut8JiqOnJ2CPSXRw0R5BFKzKkGGNHVqBPWhQEV4mm7E0C9PXvZ4xcnO8Zvh-Vo1gM',
-          body: 'Pemerintah menargetkan peningkatan nilai tambah industri pengolahan melalui skema keringanan pajak berbasis penciptaan lapangan kerja.'
-        },
-        'art-5': {
-          title: 'Kopi Spesialti Nusantara Tembus Jaringan Ritel Eropa dan Asia Timur',
-          category: 'Ekonomi',
-          meta: 'Ratna Kusuma • 6 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDgtsaTkyyusW0iBE_0E5OmtPwzuK3k_WtG3dur67Gq-6ieXucpeiVPpfGt5FNeEmTkS4Kc7rLcdY_bzk3-IJpyqnZy4Le7mG22o5td7HeXCPUxvALpL8p-yVCsCrnnMgrj5DW_KKI4PfU8yqi-OVE7h-AiHHS9tXMdA0rz1ecGfbM7qVw0IkjYitWnf2AIzpvOfod7sCfQKcaad2rH4hVDAkHeMKPDzAhrutb6Kl0epfFlOH5NL2wCHy43vJ2-',
-          body: 'Standardisasi pascapanen dan sertifikasi ketelusuran asal biji kopi membuka peluang kontrak ekspor jangka panjang bagi koperasi petani.'
-        },
-        'art-6': {
-          title: 'Merancang Ruang Terbuka Hijau sebagai Infrastruktur Sosial Kota Modern',
-          category: 'Opini',
-          meta: 'Nadia Larasati • 5 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrA6Mua0czSMvFnkPD4jxr-XUAWsglOCky7E73VoSYElvcn72j4g6oXFpPcOfGdc783IFytX4srYAhOUuA9S-CoxuyOkipAV7MREZAweBfK5KCnaFci7yD7plYcTPCJayD1oEZEkZUPyH7FSLAW0Ti58RuseDkl3qDIfJ6Emb2BjG7A_GsrEDmMSLG0Wizf4NJyfkFhk-ud6QXtDZBWSQJEeMJZNNqnV_ji_iqmf5pgs3pQKOTZEs9fNcvGi8Z4',
-          body: 'Revitalisasi trotoar dan taman kota bukan sekadar estetika, melainkan investasi kesehatan publik dan ketahanan iklim perkotaan.'
-        },
-        'feat-main': {
-          title: 'Peta Jalan Transisi Industri 2027: Menimbang Daya Saing dan Kesiapan SDM Nasional',
-          category: 'Laporan Khusus',
-          meta: 'Tim Redaksi Ekonomi • 9 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrAIfNAZJJBj7E2It8fy6hSpziU3ITyaZuA-PqICyElEJkDNtu5OE0_h5WvY12H-KXx1lqhMFYz87_MDZ9IpHNYwlyEOhWn5ciOIEKLo3BTr04ZKXlfxiOtbdJI5YUwfcz9T8jqBNul-dxOFtYspwV-dFOY-wz6LLdbYqYCPN9eHzZxQiu2u0UKE8LJwy_xeDrVHtDut8JiqOnJ2CPSXRw0R5BFKzKkGGNHVqBPWhQEV4mm7E0C9PXvZ4xcnO8Zvh-Vo1gM',
-          body: 'Laporan mendalam mengenai bagaimana kawasan industri baru memadukan otomatisasi, pelatihan vokasi, dan pasokan energi bersih untuk menjaga laju ekspor non-migas.'
-        },
-        'feat-1': {
-          title: 'Beasiswa Riset Kolaboratif Dorong Publikasi Ilmiah Kampus Daerah',
-          category: 'Pendidikan',
-          meta: 'Dewi Kartika • 7 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDMwfdAU10VvMxZ-mnjlrbxb8zP-GEav6SkkxYzrc2K_Us6wzStcEq1KOHxWFKFY3o9sC85BzKsidbYw4zHS95h3nsAWy4O6e2h5EKP_afaFw5UWDMCOObUg6Qioa1Q3LGfqu2Mcd_5qaA0Ll52EPdZEUBL5c2ptGfA5CYzLBP9OAX7S3gINnOiuosCKBiZVayNfFpCowi0UAxlnlvLmu-H0pTsNDQ2ADvj-FD1wNzgviluSizFfg8T1gmqJA',
-          body: 'Program hibah penelitian lintas universitas membuka akses laboratorium terpadu bagi dosen dan mahasiswa pascasarjana di luar Pulau Jawa.'
-        },
-        'feat-2': {
-          title: 'Standar Keamanan Rekam Medis Elektronik Diperketat Awal Tahun Depan',
-          category: 'Kesehatan',
-          meta: 'dr. Hendra Wijaya • 6 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCf08lpRnDzFw8Q2fZnhVNTzipeSofmMRn11jS8ww1Q7zVW6_YPdGi3qIeFIEd30YSKeM6dyYMBZWFbrHYpsSlfjQfHdhoVtbwknnen8rN4QIJ0YM4sUuGE7zoGgPoHKz_s7qfXsZwtnK8HYLb-RHKnSXsOhfvZc7cgvHY6wyi3u9qwWgpYIQIOJtKQr7AAqoFhM-4MNot9bdRLouhgGzqscF8DAYEK8iDT1B3dcRQvEhCmzQU5V1KOEiCRVg',
-          body: 'Kementerian terkait mewajibkan enkripsi berlapis dan audit berkala pada seluruh sistem informasi rumah sakit mitra layanan kesehatan nasional.'
-        },
-        'feat-3': {
-          title: 'Jaringan Transmisi Listrik Pintar Mulai Diuji Coba di Jawa Bagian Barat',
-          category: 'Berita',
-          meta: 'Bagus Prasetyo • 5 Desember 2026',
-          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCFsXMesOpGQG_nYMIjLRDpi_rIVflCA6y0oHWvFVawzpFjZznuJYAluA1gH06AHFqzkTiTQCm38wdTBLDU-AAz3H36smIdkTqe_nM2QCDMsnhtoUtJf-_-B6p9PScPiNNpIO8OzQadyxlSDxX2J4v9yxKj81glZfZfVEYHhF636wzhMQBaPVhrOzS23SssFLJnfTX8Kou5O5McZ3CK7e2B2dehUvOdez8Lcn4vxuYg5_ZREFUWzNp4ZXp6u7a_BA',
-          body: 'Sistem pemantauan beban listrik otomatis membantu menstabilkan pasokan energi dari pembangkit terbarukan saat cuaca berubah cepat.'
-        }
-      };
-
-      var modal = document.getElementById('article-modal');
-      var modalCloseBtn = document.getElementById('modal-close-btn');
-      var modalBackdrop = document.getElementById('modal-backdrop');
-      var modalTitle = document.getElementById('modal-article-title');
-      var modalCat = document.getElementById('modal-article-category');
-      var modalMeta = document.getElementById('modal-article-meta');
-      var modalBody = document.getElementById('modal-article-body');
-      var modalImg = document.getElementById('modal-article-img');
-
-      function openArticleModal(id) {
-        var data = articleData[id];
-        if (!data || !modal) return;
-        modalTitle.textContent = data.title;
-        modalCat.textContent = data.category;
-        modalMeta.textContent = data.meta;
-        modalBody.textContent = data.body;
-        modalImg.src = data.img;
-        modalImg.alt = data.title;
-        modal.classList.remove('hidden');
-      }
-
-      function closeArticleModal() {
-        if (modal) modal.classList.add('hidden');
-      }
-
-      document.querySelectorAll('.open-article-btn').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          openArticleModal(btn.getAttribute('data-article-id'));
-        });
-      });
-
-      if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeArticleModal);
-      if (modalBackdrop) modalBackdrop.addEventListener('click', closeArticleModal);
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') {
-          closeArticleModal();
-          setDrawerOpen(false);
-          toggleDropdown(false);
-        }
-      });
-    })();
-  </script>
-
-
-</body></html>
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>

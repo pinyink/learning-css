@@ -1,0 +1,2741 @@
+{
+ "url": "index3.html",
+ "at": "2026-12-10T03:31:50.718Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.7,
+    0.77,
+    0.83,
+    0.64,
+    0.93
+   ],
+   "motion": {
+    "elements": 4,
+    "css": 0,
+    "transitions": 4,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 4041,
+     "screens": 4.5,
+     "words": 629,
+     "img": 14,
+     "video": 0,
+     "canvas": 0,
+     "svg": 6,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [
+      "https://lh3.googleusercontent.com/aida/ALJJyrD-U4K9L7UTCOlfPBzo8NPEMNLp6jzDq5qDuKnxUt0KV_SnjUORq-j5r8wv-D5RWMfqDF5b9fIef",
+      "https://lh3.googleusercontent.com/aida/ALJJyrBL1wlpCwPJhsMwtzAOtMLuHK32kgJSWEZ3WSqFUUEHUBDzCLUpxUrqfvOnsim8zUJQnUqngdDaO",
+      "https://lh3.googleusercontent.com/aida/ALJJyrACX3WYcSBNZGZWOThtyDTMz4LL6KV4H6O46msYW_e90IIYdBRGhlzfsjPP6LRDwYcqer2SaN6hy",
+      "https://lh3.googleusercontent.com/aida/ALJJyrDMwfdAU10VvMxZ-mnjlrbxb8zP-GEav6SkkxYzrc2K_Us6wzStcEq1KOHxWFKFY3o9sC85BzKsi",
+      "https://lh3.googleusercontent.com/aida/ALJJyrCf08lpRnDzFw8Q2fZnhVNTzipeSofmMRn11jS8ww1Q7zVW6_YPdGi3qIeFIEd30YSKeM6dyYMBZ",
+      "https://lh3.googleusercontent.com/aida/ALJJyrCFsXMesOpGQG_nYMIjLRDpi_rIVflCA6y0oHWvFVawzpFjZznuJYAluA1gH06AHFqzkTiTQCm38",
+      "https://lh3.googleusercontent.com/aida/ALJJyrAIfNAZJJBj7E2It8fy6hSpziU3ITyaZuA-PqICyElEJkDNtu5OE0_h5WvY12H-KXx1lqhMFYz87",
+      "https://lh3.googleusercontent.com/aida/ALJJyrDgtsaTkyyusW0iBE_0E5OmtPwzuK3k_WtG3dur67Gq-6ieXucpeiVPpfGt5FNeEmTkS4Kc7rLcd"
+     ],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Akselerasi Ekonomi Digital Mendorong Investasi Baru di Sektor Jasa Keuangan",
+     "words": 10,
+     "chars": 75,
+     "lines": 3,
+     "size": 48,
+     "vw": 3.3,
+     "font": "Playfair",
+     "weight": 700,
+     "tracking": -0.01,
+     "leading": 1.17,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.47,
+     "top": 370,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Akselerasi Ekonomi Digital Mendorong Investasi Baru di Sektor Jasa Keuangan",
+     "words": 10,
+     "lines": 3,
+     "size": 48,
+     "font": "Playfair"
+    },
+    "headings": [
+     {
+      "text": "Akselerasi Ekonomi Digital Mendorong Investasi Baru di Sektor Jasa Keuangan",
+      "words": 10,
+      "chars": 75,
+      "lines": 3,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.17,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 370,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Penerapan Kecerdasan Buatan di Ruang Redaksi dan Tata Kelola Data Publik",
+      "words": 11,
+      "chars": 72,
+      "lines": 3,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.17,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 370,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Koridor Transportasi Terpadu Mulai Mengurangi Kepadatan Komuter Jabodetabek",
+      "words": 8,
+      "chars": 75,
+      "lines": 3,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.17,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 370,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Artikel Terbaru",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.007,
+      "leading": 1.22,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 790,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pilihan Redaksi",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.007,
+      "leading": 1.22,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 2018,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Jelajahi Kategori",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.007,
+      "leading": 1.22,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 2927,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ringkasan Berita Pagi Langsung ke Kotak Masuk Anda",
+      "words": 8,
+      "chars": 50,
+      "lines": 2,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.007,
+      "leading": 1.22,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 3337,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 3,
+     "over2Lines": 3,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Instrument Sans",
+       "share": 0.79,
+       "mono": false
+      },
+      {
+       "family": "Playfair",
+       "share": 0.09,
+       "mono": false
+      },
+      {
+       "family": "Material Symbols Outlined",
+       "share": 0.07,
+       "mono": true
+      },
+      {
+       "family": "Source Code Pro",
+       "share": 0.05,
+       "mono": true
+      }
+     ],
+     "familyCount": 4,
+     "sizes": [
+      12,
+      14,
+      16,
+      18,
+      24,
+      36,
+      48
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Instrument Sans",
+      "size": 14,
+      "leading": 1.57,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7
+     },
+     "measureChars": 84,
+     "max": {
+      "size": 48,
+      "vw": 3.3,
+      "font": "Playfair",
+      "text": "Akselerasi Ekonomi Digital Mendorong Inv"
+     },
+     "monoShare": 0.12,
+     "monoProseShare": 0.12,
+     "monoFamilies": [
+      "Material Symbols Outlined",
+      "Source Code Pro"
+     ],
+     "monoSamples": [
+      "calendar_today",
+      "Rabu, 9 Desember 2026",
+      "newspaper",
+      "expand_more",
+      "search",
+      "9 Desember 2026"
+     ],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.08,
+     "smallText": 19
+    },
+    "eyebrows": [
+     {
+      "text": "Ekonomi",
+      "above": "Akselerasi Ekonomi Digital Mendorong Inv",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 334
+     },
+     {
+      "text": "Ekonomi",
+      "above": "Penerapan Kecerdasan Buatan di Ruang Red",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 334
+     },
+     {
+      "text": "Ekonomi",
+      "above": "Koridor Transportasi Terpadu Mulai Mengu",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 334
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f7fb",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.5,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#123b66",
+       "top": 150,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.24
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 1969,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f3f7fb",
+       "top": 2120,
+       "hsl": {
+        "h": 210,
+        "s": 0.5,
+        "l": 0.97
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#475569",
+       "share": 0.32
+      },
+      {
+       "color": "#d3e3ff",
+       "share": 0.24
+      },
+      {
+       "color": "#172b4d",
+       "share": 0.21
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.12
+      },
+      {
+       "color": "#1769aa",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#36a9e1",
+      "hsl": {
+       "h": 200,
+       "s": 0.74,
+       "l": 0.55
+      },
+      "fg": "#001e2d"
+     },
+     "lowContrast": [
+      {
+       "text": "location_on",
+       "ratio": 4.3,
+       "need": 4.5,
+       "size": 18,
+       "fg": "#36a9e1",
+       "bg": "#123b66"
+      },
+      {
+       "text": "call",
+       "ratio": 4.3,
+       "need": 4.5,
+       "size": 18,
+       "fg": "#36a9e1",
+       "bg": "#123b66"
+      },
+      {
+       "text": "mail",
+       "ratio": 4.3,
+       "need": 4.5,
+       "size": 18,
+       "fg": "#36a9e1",
+       "bg": "#123b66"
+      },
+      {
+       "text": "schedule",
+       "ratio": 4.3,
+       "need": 4.5,
+       "size": 18,
+       "fg": "#36a9e1",
+       "bg": "#123b66"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 5,
+     "radius": 8,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Langganan",
+      "Baca Selengkapnya arrow_forward",
+      "Baca Selengkapnya arrow_forward",
+      "Baca Selengkapnya arrow_forward",
+      "Lihat Semua arrow_forward"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 2,
+     "shadowSamples": [
+      "div#hero-slider.relative.rounded-lg → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 3,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65))",
+      "div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65))",
+      "div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65))"
+     ],
+     "gradientText": 0,
+     "hairlines": 13,
+     "hairlineSamples": [
+      "div.bg-primary.text-on-primary 1440px",
+      "header.sticky.top-0 1440px",
+      "div.flex.flex-col 1232px",
+      "footer.pt-md.border-t 345px",
+      "footer.pt-md.border-t 345px"
+     ],
+     "outlinedBoxes": 19,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 21,
+     "boxRadius": 12,
+     "squareMedia": 0,
+     "roundedMedia": 10,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 909
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2120
+      },
+      {
+       "count": 8,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3029
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.53
+     },
+     {
+      "type": "img",
+      "ratio": 0.53
+     },
+     {
+      "type": "img",
+      "ratio": 0.53
+     }
+    ],
+    "nav": {
+     "links": 6,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "instrument sans",
+     "playfair",
+     "source code pro",
+     "material symbols outlined"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 4041,
+    "margins": {
+     "left": 104,
+     "right": 105
+    },
+    "sections": [
+     {
+      "sel": "section.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 126,
+      "height": 616,
+      "words": 43,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Penerapan Kecerdasan Buatan di Ruang Redaksi dan T",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 104,
+      "right": 104,
+      "textLeft": 130,
+      "textRight": 130,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#artikel-terbaru.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 742,
+      "height": 1227,
+      "words": 251,
+      "media": 6,
+      "middle": 26,
+      "heading": {
+       "text": "Artikel Terbaru",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 104,
+      "right": 104,
+      "textLeft": 104,
+      "textRight": 129,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#pilihan-redaksi.bg-surface.border-y",
+      "tag": "section",
+      "top": 1969,
+      "height": 910,
+      "words": 117,
+      "media": 1,
+      "middle": 42,
+      "heading": {
+       "text": "Pilihan Redaksi",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 104,
+      "right": 121,
+      "textLeft": 104,
+      "textRight": 148,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#kategori.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 2879,
+      "height": 410,
+      "words": 48,
+      "media": 0,
+      "middle": 165,
+      "heading": {
+       "text": "Jelajahi Kategori",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 104,
+      "right": 191,
+      "textLeft": 104,
+      "textRight": 191,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 3289,
+      "height": 292,
+      "words": 37,
+      "media": 0,
+      "middle": 75,
+      "heading": {
+       "text": "Ringkasan Berita Pagi Langsung ke Kotak Masuk Anda",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 152,
+      "right": 152,
+      "textLeft": 152,
+      "textRight": 184,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#kontak.bg-primary.text-on-primary",
+      "tag": "footer",
+      "top": 3581,
+      "height": 460,
+      "words": 80,
+      "media": 1,
+      "middle": 202,
+      "heading": {
+       "text": "Warta Nusantara",
+       "size": 24,
+       "tag": "span"
+      },
+      "left": 104,
+      "right": 104,
+      "textLeft": 104,
+      "textRight": 104,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 104,
+      "n": 6
+     },
+     {
+      "x": 129,
+      "n": 6
+     },
+     {
+      "x": 152,
+      "n": 4
+     },
+     {
+      "x": 548,
+      "n": 4
+     },
+     {
+      "x": 966,
+      "n": 4
+     },
+     {
+      "x": 982,
+      "n": 3
+     },
+     {
+      "x": 193,
+      "n": 2
+     },
+     {
+      "x": 505,
+      "n": 2
+     },
+     {
+      "x": 817,
+      "n": 2
+     },
+     {
+      "x": 1129,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 35,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.08,
+    "voidBox": {
+     "x": 600,
+     "y": 720,
+     "w": 540,
+     "h": 180
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.78,
+    0.92,
+    0.85,
+    0.54,
+    0.88,
+    0.98
+   ],
+   "motion": {
+    "elements": 4,
+    "css": 0,
+    "transitions": 4,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 5599,
+     "screens": 5.5,
+     "words": 622,
+     "img": 14,
+     "video": 0,
+     "canvas": 0,
+     "svg": 6,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [
+      "https://lh3.googleusercontent.com/aida/ALJJyrD-U4K9L7UTCOlfPBzo8NPEMNLp6jzDq5qDuKnxUt0KV_SnjUORq-j5r8wv-D5RWMfqDF5b9fIef",
+      "https://lh3.googleusercontent.com/aida/ALJJyrBL1wlpCwPJhsMwtzAOtMLuHK32kgJSWEZ3WSqFUUEHUBDzCLUpxUrqfvOnsim8zUJQnUqngdDaO",
+      "https://lh3.googleusercontent.com/aida/ALJJyrACX3WYcSBNZGZWOThtyDTMz4LL6KV4H6O46msYW_e90IIYdBRGhlzfsjPP6LRDwYcqer2SaN6hy",
+      "https://lh3.googleusercontent.com/aida/ALJJyrDMwfdAU10VvMxZ-mnjlrbxb8zP-GEav6SkkxYzrc2K_Us6wzStcEq1KOHxWFKFY3o9sC85BzKsi",
+      "https://lh3.googleusercontent.com/aida/ALJJyrCf08lpRnDzFw8Q2fZnhVNTzipeSofmMRn11jS8ww1Q7zVW6_YPdGi3qIeFIEd30YSKeM6dyYMBZ",
+      "https://lh3.googleusercontent.com/aida/ALJJyrCFsXMesOpGQG_nYMIjLRDpi_rIVflCA6y0oHWvFVawzpFjZznuJYAluA1gH06AHFqzkTiTQCm38",
+      "https://lh3.googleusercontent.com/aida/ALJJyrAIfNAZJJBj7E2It8fy6hSpziU3ITyaZuA-PqICyElEJkDNtu5OE0_h5WvY12H-KXx1lqhMFYz87",
+      "https://lh3.googleusercontent.com/aida/ALJJyrDgtsaTkyyusW0iBE_0E5OmtPwzuK3k_WtG3dur67Gq-6ieXucpeiVPpfGt5FNeEmTkS4Kc7rLcd"
+     ],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Akselerasi Ekonomi Digital Mendorong Investasi Baru di Sektor Jasa Keuangan",
+     "words": 10,
+     "chars": 75,
+     "lines": 3,
+     "size": 48,
+     "vw": 6.3,
+     "font": "Playfair",
+     "weight": 700,
+     "tracking": -0.01,
+     "leading": 1.17,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.81,
+     "top": 304,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Akselerasi Ekonomi Digital Mendorong Investasi Baru di Sektor Jasa Keuangan",
+     "words": 10,
+     "lines": 3,
+     "size": 48,
+     "font": "Playfair"
+    },
+    "headings": [
+     {
+      "text": "Akselerasi Ekonomi Digital Mendorong Investasi Baru di Sektor Jasa Keuangan",
+      "words": 10,
+      "chars": 75,
+      "lines": 3,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.17,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 304,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Penerapan Kecerdasan Buatan di Ruang Redaksi dan Tata Kelola Data Publik",
+      "words": 11,
+      "chars": 72,
+      "lines": 3,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.17,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 330,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Koridor Transportasi Terpadu Mulai Mengurangi Kepadatan Komuter Jabodetabek",
+      "words": 8,
+      "chars": 75,
+      "lines": 3,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.17,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 330,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Artikel Terbaru",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.007,
+      "leading": 1.22,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.62,
+      "top": 750,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pilihan Redaksi",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.007,
+      "leading": 1.22,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.66,
+      "top": 2519,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Jelajahi Kategori",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.007,
+      "leading": 1.22,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3881,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ringkasan Berita Pagi Langsung ke Kotak Masuk Anda",
+      "words": 8,
+      "chars": 50,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.007,
+      "leading": 1.22,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 4519,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 3,
+     "over2Lines": 3,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 8,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Instrument Sans",
+       "share": 0.79,
+       "mono": false
+      },
+      {
+       "family": "Playfair",
+       "share": 0.09,
+       "mono": false
+      },
+      {
+       "family": "Material Symbols Outlined",
+       "share": 0.07,
+       "mono": true
+      },
+      {
+       "family": "Source Code Pro",
+       "share": 0.05,
+       "mono": true
+      }
+     ],
+     "familyCount": 4,
+     "sizes": [
+      12,
+      14,
+      16,
+      18,
+      24,
+      36,
+      48
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Instrument Sans",
+      "size": 14,
+      "leading": 1.57,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7
+     },
+     "measureChars": 78,
+     "max": {
+      "size": 48,
+      "vw": 6.3,
+      "font": "Playfair",
+      "text": "Akselerasi Ekonomi Digital Mendorong Inv"
+     },
+     "monoShare": 0.12,
+     "monoProseShare": 0.12,
+     "monoFamilies": [
+      "Material Symbols Outlined",
+      "Source Code Pro"
+     ],
+     "monoSamples": [
+      "calendar_today",
+      "Rabu, 9 Desember 2026",
+      "newspaper",
+      "search",
+      "menu",
+      "9 Desember 2026"
+     ],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.08,
+     "smallText": 19
+    },
+    "eyebrows": [
+     {
+      "text": "Ekonomi",
+      "above": "Akselerasi Ekonomi Digital Mendorong Inv",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 268
+     },
+     {
+      "text": "Teknologi",
+      "above": "Penerapan Kecerdasan Buatan di Ruang Red",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 294
+     },
+     {
+      "text": "Teknologi",
+      "above": "Koridor Transportasi Terpadu Mulai Mengu",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 294
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f7fb",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.5,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#123b66",
+       "top": 150,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.24
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 2470,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f3f7fb",
+       "top": 2621,
+       "hsl": {
+        "h": 210,
+        "s": 0.5,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#edf1f5",
+       "top": 2622,
+       "hsl": {
+        "h": 210,
+        "s": 0.29,
+        "l": 0.95
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#475569",
+       "share": 0.32
+      },
+      {
+       "color": "#d3e3ff",
+       "share": 0.25
+      },
+      {
+       "color": "#172b4d",
+       "share": 0.2
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.12
+      },
+      {
+       "color": "#1769aa",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#36a9e1",
+      "hsl": {
+       "h": 200,
+       "s": 0.74,
+       "l": 0.55
+      },
+      "fg": "#001e2d"
+     },
+     "lowContrast": [
+      {
+       "text": "location_on",
+       "ratio": 4.3,
+       "need": 4.5,
+       "size": 18,
+       "fg": "#36a9e1",
+       "bg": "#123b66"
+      },
+      {
+       "text": "call",
+       "ratio": 4.3,
+       "need": 4.5,
+       "size": 18,
+       "fg": "#36a9e1",
+       "bg": "#123b66"
+      },
+      {
+       "text": "mail",
+       "ratio": 4.3,
+       "need": 4.5,
+       "size": 18,
+       "fg": "#36a9e1",
+       "bg": "#123b66"
+      },
+      {
+       "text": "schedule",
+       "ratio": 4.3,
+       "need": 4.5,
+       "size": 18,
+       "fg": "#36a9e1",
+       "bg": "#123b66"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 5,
+     "radius": 8,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Langganan",
+      "Baca Selengkapnya arrow_forward",
+      "Baca Selengkapnya arrow_forward",
+      "Baca Selengkapnya arrow_forward",
+      "Lihat Semua arrow_forward"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 2,
+     "shadowSamples": [
+      "div#hero-slider.relative.rounded-lg → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 3,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65))",
+      "div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65))",
+      "div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65))"
+     ],
+     "gradientText": 0,
+     "hairlines": 13,
+     "hairlineSamples": [
+      "div.bg-primary.text-on-primary 768px",
+      "header.sticky.top-0 768px",
+      "div.flex.flex-col 720px",
+      "footer.pt-md.border-t 298px",
+      "footer.pt-md.border-t 298px"
+     ],
+     "outlinedBoxes": 19,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 21,
+     "boxRadius": 12,
+     "squareMedia": 0,
+     "roundedMedia": 10,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 869
+      },
+      {
+       "count": 8,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3983
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.48
+     },
+     {
+      "type": "img",
+      "ratio": 0.48
+     },
+     {
+      "type": "img",
+      "ratio": 0.48
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "instrument sans",
+     "playfair",
+     "source code pro",
+     "material symbols outlined"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 5599,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "section.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 126,
+      "height": 576,
+      "words": 43,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Penerapan Kecerdasan Buatan di Ruang Redaksi dan T",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 50,
+      "textRight": 50,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#artikel-terbaru.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 702,
+      "height": 1768,
+      "words": 251,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Artikel Terbaru",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#pilihan-redaksi.bg-surface.border-y",
+      "tag": "section",
+      "top": 2470,
+      "height": 1363,
+      "words": 117,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Pilihan Redaksi",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 25,
+      "textLeft": 24,
+      "textRight": 57,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#kategori.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 3833,
+      "height": 638,
+      "words": 48,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Jelajahi Kategori",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 167,
+      "textLeft": 24,
+      "textRight": 167,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 4471,
+      "height": 412,
+      "words": 37,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Ringkasan Berita Pagi Langsung ke Kotak Masuk Anda",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 104,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#kontak.bg-primary.text-on-primary",
+      "tag": "footer",
+      "top": 4883,
+      "height": 716,
+      "words": 80,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Warta Nusantara",
+       "size": 24,
+       "tag": "span"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 49,
+      "n": 8
+     },
+     {
+      "x": 24,
+      "n": 6
+     },
+     {
+      "x": 421,
+      "n": 6
+     },
+     {
+      "x": 72,
+      "n": 4
+     },
+     {
+      "x": 113,
+      "n": 4
+     },
+     {
+      "x": 481,
+      "n": 4
+     },
+     {
+      "x": 169,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 35,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.72,
+    0.86,
+    0.92,
+    0.86,
+    0.88,
+    0.73,
+    0.66,
+    0.86,
+    0.92,
+    0.99
+   ],
+   "motion": {
+    "elements": 4,
+    "css": 0,
+    "transitions": 4,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 8260,
+     "screens": 9.8,
+     "words": 605,
+     "img": 14,
+     "video": 0,
+     "canvas": 0,
+     "svg": 6,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [
+      "https://lh3.googleusercontent.com/aida/ALJJyrD-U4K9L7UTCOlfPBzo8NPEMNLp6jzDq5qDuKnxUt0KV_SnjUORq-j5r8wv-D5RWMfqDF5b9fIef",
+      "https://lh3.googleusercontent.com/aida/ALJJyrBL1wlpCwPJhsMwtzAOtMLuHK32kgJSWEZ3WSqFUUEHUBDzCLUpxUrqfvOnsim8zUJQnUqngdDaO",
+      "https://lh3.googleusercontent.com/aida/ALJJyrACX3WYcSBNZGZWOThtyDTMz4LL6KV4H6O46msYW_e90IIYdBRGhlzfsjPP6LRDwYcqer2SaN6hy",
+      "https://lh3.googleusercontent.com/aida/ALJJyrDMwfdAU10VvMxZ-mnjlrbxb8zP-GEav6SkkxYzrc2K_Us6wzStcEq1KOHxWFKFY3o9sC85BzKsi",
+      "https://lh3.googleusercontent.com/aida/ALJJyrCf08lpRnDzFw8Q2fZnhVNTzipeSofmMRn11jS8ww1Q7zVW6_YPdGi3qIeFIEd30YSKeM6dyYMBZ",
+      "https://lh3.googleusercontent.com/aida/ALJJyrCFsXMesOpGQG_nYMIjLRDpi_rIVflCA6y0oHWvFVawzpFjZznuJYAluA1gH06AHFqzkTiTQCm38",
+      "https://lh3.googleusercontent.com/aida/ALJJyrAIfNAZJJBj7E2It8fy6hSpziU3ITyaZuA-PqICyElEJkDNtu5OE0_h5WvY12H-KXx1lqhMFYz87",
+      "https://lh3.googleusercontent.com/aida/ALJJyrDgtsaTkyyusW0iBE_0E5OmtPwzuK3k_WtG3dur67Gq-6ieXucpeiVPpfGt5FNeEmTkS4Kc7rLcd"
+     ],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Koridor Transportasi Terpadu Mulai Mengurangi Kepadatan Komuter Jabodetabek",
+     "words": 8,
+     "chars": 75,
+     "lines": 5,
+     "size": 32,
+     "vw": 8.2,
+     "font": "Playfair",
+     "weight": 700,
+     "tracking": -0.008,
+     "leading": 1.19,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.79,
+     "top": 220,
+     "tag": "h2",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Akselerasi Ekonomi Digital Mendorong Investasi Baru di Sektor Jasa Keuangan",
+     "words": 10,
+     "lines": 4,
+     "size": 32,
+     "font": "Playfair"
+    },
+    "headings": [
+     {
+      "text": "newspaper Warta Nusantara",
+      "words": 3,
+      "chars": 25,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.6,
+      "top": 63,
+      "mixedFonts": [
+       "Material Symbols Outlined",
+       "Playfair"
+      ],
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "menu",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.1,
+      "top": 65,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "Koridor Transportasi Terpadu Mulai Mengurangi Kepadatan Komuter Jabodetabek",
+      "words": 8,
+      "chars": 75,
+      "lines": 5,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.008,
+      "leading": 1.19,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 220,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Akselerasi Ekonomi Digital Mendorong Investasi Baru di Sektor Jasa Keuangan",
+      "words": 10,
+      "chars": 75,
+      "lines": 4,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.008,
+      "leading": 1.19,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 232,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Penerapan Kecerdasan Buatan di Ruang Redaksi dan Tata Kelola Data Publik",
+      "words": 11,
+      "chars": 72,
+      "lines": 4,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.008,
+      "leading": 1.19,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 258,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Artikel Terbaru",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.009,
+      "leading": 1.21,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 690,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pilihan Redaksi",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.009,
+      "leading": 1.21,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4068,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Peta Jalan Transisi Industri 2027: Menimbang Daya Saing dan Kesiapan SDM Nasional",
+      "words": 12,
+      "chars": 81,
+      "lines": 3,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 4447,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Jelajahi Kategori",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.009,
+      "leading": 1.21,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5460,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "breaking_news",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.12,
+      "top": 5599,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "memory",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.12,
+      "top": 5713,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "school",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.12,
+      "top": 5827,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "account_balance",
+      "words": 1,
+      "chars": 15,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.12,
+      "top": 5941,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "trending_up",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.12,
+      "top": 6055,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "health_and_safety",
+      "words": 1,
+      "chars": 17,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.12,
+      "top": 6169,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "edit_note",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.12,
+      "top": 6283,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "apps",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.12,
+      "top": 6397,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Ringkasan Berita Pagi Langsung ke Kotak Masuk Anda",
+      "words": 8,
+      "chars": 50,
+      "lines": 3,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": -0.009,
+      "leading": 1.21,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 6550,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "newspaper Warta Nusantara",
+      "words": 3,
+      "chars": 25,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 7093,
+      "mixedFonts": [
+       "Material Symbols Outlined",
+       "Playfair"
+      ],
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 19,
+     "maxLines": 5,
+     "over2Lines": 5,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 2,
+     "mixedFontHeadings": 2
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Instrument Sans",
+       "share": 0.79,
+       "mono": false
+      },
+      {
+       "family": "Playfair",
+       "share": 0.1,
+       "mono": false
+      },
+      {
+       "family": "Material Symbols Outlined",
+       "share": 0.07,
+       "mono": true
+      },
+      {
+       "family": "Source Code Pro",
+       "share": 0.05,
+       "mono": true
+      }
+     ],
+     "familyCount": 4,
+     "sizes": [
+      12,
+      14,
+      16,
+      18,
+      24,
+      28,
+      32
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Instrument Sans",
+      "size": 14,
+      "leading": 1.57,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7
+     },
+     "measureChars": 39,
+     "max": {
+      "size": 32,
+      "vw": 8.2,
+      "font": "Playfair",
+      "text": "Akselerasi Ekonomi Digital Mendorong Inv"
+     },
+     "monoShare": 0.12,
+     "monoProseShare": 0.12,
+     "monoFamilies": [
+      "Material Symbols Outlined",
+      "Source Code Pro"
+     ],
+     "monoSamples": [
+      "calendar_today",
+      "Rabu, 9 Desember 2026",
+      "newspaper",
+      "search",
+      "menu",
+      "9 Desember 2026"
+     ],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.08,
+     "smallText": 17
+    },
+    "eyebrows": [
+     {
+      "text": "Ekonomi",
+      "above": "Koridor Transportasi Terpadu Mulai Mengu",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 196
+     },
+     {
+      "text": "Ekonomi",
+      "above": "Akselerasi Ekonomi Digital Mendorong Inv",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 196
+     },
+     {
+      "text": "Laporan Khusus",
+      "above": "Peta Jalan Transisi Industri 2027: Menim",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 4407
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f7fb",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.5,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#123b66",
+       "top": 150,
+       "hsl": {
+        "h": 211,
+        "s": 0.7,
+        "l": 0.24
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 875,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f3f7fb",
+       "top": 4182,
+       "hsl": {
+        "h": 210,
+        "s": 0.5,
+        "l": 0.97
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#475569",
+       "share": 0.32
+      },
+      {
+       "color": "#d3e3ff",
+       "share": 0.24
+      },
+      {
+       "color": "#172b4d",
+       "share": 0.21
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.11
+      },
+      {
+       "color": "#1769aa",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#36a9e1",
+      "hsl": {
+       "h": 200,
+       "s": 0.74,
+       "l": 0.55
+      },
+      "fg": "#001e2d"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 4,
+     "radius": 8,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Baca Selengkapnya arrow_forward",
+      "Baca Selengkapnya arrow_forward",
+      "Baca Selengkapnya arrow_forward",
+      "Lihat Semua arrow_forward"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 2,
+     "shadowSamples": [
+      "div#hero-slider.relative.rounded-lg → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 3,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65))",
+      "div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65))",
+      "div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65))"
+     ],
+     "gradientText": 0,
+     "hairlines": 13,
+     "hairlineSamples": [
+      "div.bg-primary.text-on-primary 390px",
+      "header.sticky.top-0 390px",
+      "div.flex.flex-col 358px",
+      "footer.pt-md.border-t 308px",
+      "footer.pt-md.border-t 308px"
+     ],
+     "outlinedBoxes": 19,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 21,
+     "boxRadius": 12,
+     "squareMedia": 0,
+     "roundedMedia": 10,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.5
+     },
+     {
+      "type": "img",
+      "ratio": 0.5
+     },
+     {
+      "type": "img",
+      "ratio": 0.5
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "instrument sans",
+     "playfair",
+     "source code pro",
+     "material symbols outlined"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 8260,
+    "margins": {
+     "left": 16,
+     "right": 17
+    },
+    "sections": [
+     {
+      "sel": "section.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 126,
+      "height": 516,
+      "words": 41,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Penerapan Kecerdasan Buatan di Ruang Redaksi dan T",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 40,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.flex.flex-col",
+      "tag": "div",
+      "top": 690,
+      "height": 153,
+      "words": 16,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Artikel Terbaru",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 85,
+      "textLeft": 16,
+      "textRight": 85,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div#articles-grid.grid.grid-cols-1",
+      "tag": "div",
+      "top": 875,
+      "height": 3096,
+      "words": 235,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Kurikulum Literasi Data Mulai Diterapkan di Pergur",
+       "size": 18,
+       "tag": "h3"
+      },
+      "left": 17,
+      "right": 17,
+      "textLeft": 41,
+      "textRight": 41,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#pilihan-redaksi.bg-surface.border-y",
+      "tag": "section",
+      "top": 4019,
+      "height": 1393,
+      "words": 117,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Pilihan Redaksi",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 17,
+      "textLeft": 16,
+      "textRight": 33,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#kategori.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 5412,
+      "height": 1106,
+      "words": 48,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Jelajahi Kategori",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter.max-w-7xl.mx-auto",
+      "tag": "section",
+      "top": 6518,
+      "height": 526,
+      "words": 37,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Ringkasan Berita Pagi Langsung ke Kotak Masuk Anda",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 48,
+      "right": 48,
+      "textLeft": 48,
+      "textRight": 63,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#kontak.bg-primary.text-on-primary",
+      "tag": "footer",
+      "top": 7044,
+      "height": 1216,
+      "words": 80,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Warta Nusantara",
+       "size": 24,
+       "tag": "span"
+      },
+      "left": 16,
+      "right": 17,
+      "textLeft": 16,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 40,
+      "n": 18
+     },
+     {
+      "x": 105,
+      "n": 8
+     },
+     {
+      "x": 16,
+      "n": 6
+     },
+     {
+      "x": 161,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 35,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "3 headline(s) wrap past two lines at 1440px: \"Akselerasi Ekonomi Digital Mendorong Investasi B\" → 3 lines (10 words, 48px); \"Penerapan Kecerdasan Buatan di Ruang Redaksi dan\" → 3 lines (11 words, 48px); \"Koridor Transportasi Terpadu Mulai Mengurangi Ke\" → 3 lines (8 words, 48px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "3 eyebrow/kicker label(s) above headings: \"Ekonomi\" (pill) above \"Akselerasi Ekonomi Digital Mendorong Inv\"; \"Ekonomi\" (pill) above \"Penerapan Kecerdasan Buatan di Ruang Red\"; \"Ekonomi\" (pill) above \"Koridor Transportasi Terpadu Mulai Mengu\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "mono",
+   "width": 1440,
+   "message": "Monospace type outside code: Material Symbols Outlined, Source Code Pro — e.g. \"calendar_today\", \"Rabu, 9 Desember 2026\", \"newspaper\", \"expand_more\"",
+   "fix": "Set it in the text face. Monospace is for literal code inside <pre>/<code> only.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "3 gradient fill(s): div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65)) | div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65)) | div.absolute.inset-0 → linear-gradient(to top, rgb(18, 59, 102), rgba(18, 59, 102, 0.9), rgba(18, 59, 102, 0.65))",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "8 box-shadow(s) on elements at rest: div#hero-slider.relative.rounded-lg → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0 | article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0 | article.article-card.bg-surface → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "13 thin rule(s)/divider line(s): div.bg-primary.text-on-primary 1440px | header.sticky.top-0 1440px | div.flex.flex-col 1232px | footer.pt-md.border-t 345px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "19 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 1440,
+   "message": "3 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"location_on\" 4.3:1 needs 4.5:1; \"call\" 4.3:1 needs 4.5:1; \"mail\" 4.3:1 needs 4.5:1; \"schedule\" 4.3:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "font-count",
+   "width": 1440,
+   "message": "4 typefaces in use (Instrument Sans, Playfair, Material Symbols Outlined, Source Code Pro).",
+   "fix": "Two at most: one display, one text. Often one is enough.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "body-size",
+   "width": 1440,
+   "message": "Body text is 14px (the size most of the running text is set in).",
+   "fix": "Body copy 16–20px. Map small sizes from blueprints onto your body step.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 0 picture(s) on the page (0 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "19 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "broken-image",
+   "width": 1440,
+   "message": "Broken image(s): https://lh3.googleusercontent.com/aida/ALJJyrD-U4K9L7UTCOlfPBzo8NPEMNLp6jzDq5qDuKnxUt0KV_SnjUORq-j5r8wv-D5RWMfqDF5b9fIef, https://lh3.googleusercontent.com/aida/ALJJyrBL1wlpCwPJhsMwtzAOtMLuHK32kgJSWEZ3WSqFUUEHUBDzCLUpxUrqfvOnsim8zUJQnUqngdDaO, https://lh3.googleusercontent.com/aida/ALJJyrACX3WYcSBNZGZWOThtyDTMz4LL6KV4H6O46msYW_e90IIYdBRGhlzfsjPP6LRDwYcqer2SaN6hy, https://lh3.googleusercontent.com/aida/ALJJyrDMwfdAU10VvMxZ-mnjlrbxb8zP-GEav6SkkxYzrc2K_Us6wzStcEq1KOHxWFKFY3o9sC85BzKsi",
+   "fix": "Fix the URL or replace the asset.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-not-dealt",
+   "width": 1440,
+   "message": "The sheet dealt Archivo and Archivo, but the page renders Instrument Sans, Playfair.",
+   "fix": "Load the dealt face (the link on the sheet) and put it first in font-family. A build that falls back to a default face lands on the default look."
+  },
+  {
+   "level": "FAIL",
+   "id": "no-title",
+   "width": 1440,
+   "message": "The page has no visible h1.",
+   "fix": "Give the first screen a clear title in an h1 that says what this is (a name with what it does, the product with what it is for, the event with its date and place).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "ragged-edges",
+   "width": 1440,
+   "message": "Left-aligned text starts at 10 different lines (104px, 129px, 152px, 548px, 966px, 982px, 193px); the three most used hold only 46% of it.",
+   "fix": "Pick two or three anchor lines from the grid and start every heading and paragraph on one of them.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 1440,
+   "message": "Large text lies under another element at some scroll position: \"Penerapan Kecerdasan Buatan di Ruang Redaksi dan\" (screen 1, 100% hidden); \"Koridor Transportasi Terpadu Mulai Mengurangi Ke\" (screen 1, 100% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 4 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "3 headline(s) wrap past two lines at 768px: \"Akselerasi Ekonomi Digital Mendorong Investasi B\" → 3 lines (10 words, 48px); \"Penerapan Kecerdasan Buatan di Ruang Redaksi dan\" → 3 lines (11 words, 48px); \"Koridor Transportasi Terpadu Mulai Mengurangi Ke\" → 3 lines (8 words, 48px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "5 headline(s) wrap past two lines at 390px: \"Koridor Transportasi Terpadu Mulai Mengurangi Ke\" → 5 lines (8 words, 32px); \"Akselerasi Ekonomi Digital Mendorong Investasi B\" → 4 lines (10 words, 32px); \"Penerapan Kecerdasan Buatan di Ruang Redaksi dan\" → 4 lines (11 words, 32px); \"Peta Jalan Transisi Industri 2027: Menimbang Day\" → 3 lines (12 words, 24px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "mixed-font-headline",
+   "width": 390,
+   "message": "2 headline(s) switch typeface or to italic mid-line (the \"one italic serif word\" move).",
+   "fix": "Set the whole headline in one face. Emphasis comes from the words."
+  },
+  {
+   "level": "FAIL",
+   "id": "reduced-hidden",
+   "width": 1440,
+   "message": "With reduced motion requested, 10 text block(s) on the first screen stay invisible: \"Teknologi\", \"8 Desember 2026\", \"Penerapan Kecerdasan Buatan di Ruang Red\", \"Bagaimana lembaga riset dan media nasion\"",
+   "fix": "Put every hidden starting state inside @media (prefers-reduced-motion: no-preference); the reduced page is the finished page (references/motion.md §8)."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-before\\desktop-fold.jpg",
+   "pages": [
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-before\\desktop-page-01.jpg",
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-before\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-before\\tablet-fold.jpg",
+   "pages": [
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-before\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-before\\mobile-fold.jpg",
+   "pages": [
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-before\\mobile-page-01.jpg",
+    "D:\\laragon\\www\\github\\learning-css\\blog3\\.taste-skill\\index3-before\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
